@@ -4,4 +4,4 @@ COPY package*.json ./
 RUN npm ci --omit=dev
 COPY . .
 EXPOSE 8080
-CMD ["node", "--max-old-space-size=512", "server.js"]
+CMD ["node", "--max-old-space-size=192", "server.js"]
