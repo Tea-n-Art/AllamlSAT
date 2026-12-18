@@ -1,0 +1,10 @@
+node_modules
+logs
+.git
+.amazonq
+*.log
+start_sat.ps1
+sat-tunnel-config.yml
+ecosystem.config.js
+full-length-sat-paper-practice-test_*.zip
+sat-practice-essays*.zip

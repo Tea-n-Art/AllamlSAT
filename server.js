@@ -3,7 +3,6 @@ const express = require('express');
 const path = require('path');
 const fs = require('fs');
 const http = require('http');
-const net = require('net');
 const { exec } = require('child_process');
 const PDFParser = require('pdf2json');
 
@@ -436,42 +435,22 @@ app.get('/mode', (req, res) => {
   res.json({ local: !isPublic });
 });
 
-// ── Port helpers ──────────────────────────────────────────────────────────────
-function isPortInUse(port) {
-  return new Promise(resolve => {
-    const srv = net.createServer();
-    srv.once('error', () => resolve(true));
-    srv.once('listening', () => { srv.close(); resolve(false); });
-    srv.listen(port, '0.0.0.0');
-  });
-}
-
 function openBrowser(url) { exec('start "" "' + url + '"'); }
 
 // ── Start ─────────────────────────────────────────────────────────────────────
-async function start() {
-  const port = parseInt(process.env.PORT || PORT_DEFAULT);
-  const inUse = await isPortInUse(port);
-  if (inUse) {
-    console.log('Port ' + port + ' in use, trying ' + (port + 1));
-  }
-  const finalPort = inUse ? port + 1 : port;
-  const server = http.createServer(app);
-  server.listen(finalPort, '0.0.0.0', () => {
-    const url = 'http://localhost:' + finalPort;
-    console.log('');
-    console.log('╔══════════════════════════════════════════════════════╗');
-    console.log('║   📚  AllaML SAT Practice Platform                  ║');
-    console.log('╠══════════════════════════════════════════════════════╣');
-    console.log('║   Local:  ' + url.padEnd(43) + '║');
-    console.log('║   Public: https://sat.allaml.ai                     ║');
-    console.log('╚══════════════════════════════════════════════════════╝');
-    console.log('');
-    openBrowser(url);
-    // Parse PDFs in background
-    console.log('Parsing SAT PDFs in background...');
-    buildQuestionBank().catch(e => console.error('Bank build error:', e.message));
-  });
-}
-
-start();
+const PORT = parseInt(process.env.PORT || PORT_DEFAULT);
+const server = http.createServer(app);
+server.listen(PORT, '0.0.0.0', () => {
+  const url = 'http://localhost:' + PORT;
+  console.log('');
+  console.log('╔══════════════════════════════════════════════════════╗');
+  console.log('║   📚  AllaML SAT Practice Platform                  ║');
+  console.log('╠══════════════════════════════════════════════════════╣');
+  console.log('║   Local:  ' + url.padEnd(43) + '║');
+  console.log('║   Public: https://sat.allaml.ai                     ║');
+  console.log('╚══════════════════════════════════════════════════════╝');
+  console.log('');
+  if (process.env.NODE_ENV !== 'production') openBrowser(url);
+  console.log('Parsing SAT PDFs in background...');
+  buildQuestionBank().catch(e => console.error('Bank build error:', e.message));
+});
