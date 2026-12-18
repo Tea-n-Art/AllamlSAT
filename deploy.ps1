@@ -20,4 +20,5 @@ Write-Host ""
 fly status -a allaml-sat
 Write-Host ""
 Write-Host " Done. Live at https://sat.allaml.ai" -ForegroundColor Green
+Write-Host " GitHub: https://github.com/Tea-n-Art/AllamlSAT" -ForegroundColor Gray
 Write-Host ""
