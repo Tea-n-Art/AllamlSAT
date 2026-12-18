@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AllaML SAT Practice — Digital SAT Prep (Bluebook Replica)</title>
+<meta name="description" content="Free Digital SAT practice platform replicating the official Bluebook app. Full-length tests, AI tutor, detailed explanations.">
+<link rel="canonical" href="https://sat.allaml.ai/">
+<style>
+:root {
+  --bg:#0f1117;--card:#1a1d27;--accent:#4f8ef7;--yellow:#f59e0b;
+  --green:#22c55e;--red:#ef4444;--muted:#64748b;--text:#e2e8f0;
+  --border:#2a2d3a;--radius:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}
+a{color:var(--accent);text-decoration:none}
+button{cursor:pointer;font-family:inherit}
+
+/* ── Layout ── */
+#app{display:flex;flex-direction:column;min-height:100vh}
+header{background:var(--card);border-bottom:1px solid var(--border);padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:56px;position:sticky;top:0;z-index:100}
+.logo{font-size:18px;font-weight:800;color:var(--text)}
+.logo span{color:var(--accent)}
+#headerRight{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted)}
+main{flex:1;max-width:900px;margin:0 auto;width:100%;padding:24px 16px}
+
+/* ── Cards ── */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+
+/* ── Buttons ── */
+.btn-primary{background:linear-gradient(135deg,#4f8ef7,#3b6fd4);color:#fff;border:none;border-radius:8px;padding:12px 24px;font-size:15px;font-weight:700;width:100%;transition:opacity .15s}
+.btn-primary:hover{opacity:.9}
+.btn-primary:disabled{opacity:.5;cursor:not-allowed}
+.btn-secondary{background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:10px 20px;font-size:14px;font-weight:600}
+.btn-secondary:hover{background:rgba(79,142,247,.08)}
+.action-btn{border:none;border-radius:8px;padding:10px 18px;font-size:13px;font-weight:600;transition:opacity .15s}
+.action-btn.primary{background:var(--green);color:#fff}
+.action-btn.secondary{background:transparent;color:var(--muted);border:1px solid var(--border)}
+.action-btn:hover{opacity:.85}
+
+/* ── Test selection ── */
+.test-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.test-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;cursor:pointer;transition:border-color .15s,transform .1s}
+.test-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.test-card h3{font-size:14px;font-weight:700;margin-bottom:6px}
+.test-card p{font-size:12px;color:var(--muted)}
+.section-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.section-btn{background:rgba(79,142,247,.1);border:1px solid rgba(79,142,247,.3);color:var(--accent);border-radius:6px;padding:6px 14px;font-size:12px;font-weight:600}
+.section-btn:hover{background:rgba(79,142,247,.2)}
+
+/* ── Test interface (Bluebook-like) ── */
+#testView{display:none}
+.test-header{background:var(--card);border-bottom:1px solid var(--border);padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:56px;z-index:90}
+.test-title{font-size:14px;font-weight:700}
+.timer{font-size:16px;font-weight:800;color:var(--yellow);font-variant-numeric:tabular-nums}
+.timer.warning{color:var(--red)}
+.progress-bar{height:3px;background:var(--border);border-radius:2px;margin-top:8px}
+.progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width .3s}
+
+/* ── Question layout ── */
+.question-area{display:flex;gap:20px;margin-top:16px}
+.passage-pane{flex:1;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;font-size:14px;line-height:1.7;max-height:60vh;overflow-y:auto}
+.question-pane{flex:1;display:flex;flex-direction:column;gap:12px}
+.question-num{font-size:12px;color:var(--muted);font-weight:600}
+.question-text{font-size:15px;line-height:1.6;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+.choices{display:flex;flex-direction:column;gap:8px}
+.choice{display:flex;align-items:flex-start;gap:12px;background:var(--card);border:2px solid var(--border);border-radius:10px;padding:12px 16px;cursor:pointer;transition:border-color .15s,background .15s;font-size:14px;line-height:1.5;text-align:left;width:100%}
+.choice:hover{border-color:var(--accent);background:rgba(79,142,247,.05)}
+.choice.selected{border-color:var(--accent);background:rgba(79,142,247,.1)}
+.choice.correct{border-color:var(--green);background:rgba(34,197,94,.1)}
+.choice.incorrect{border-color:var(--red);background:rgba(239,68,68,.1)}
+.choice-letter{width:28px;height:28px;border-radius:50%;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0;transition:background .15s,border-color .15s}
+.choice.selected .choice-letter{background:var(--accent);border-color:var(--accent);color:#fff}
+.choice.correct .choice-letter{background:var(--green);border-color:var(--green);color:#fff}
+.choice.incorrect .choice-letter{background:var(--red);border-color:var(--red);color:#fff}
+
+/* ── Nav bar ── */
+.nav-bar{display:flex;align-items:center;justify-content:space-between;padding:12px 0;margin-top:12px;flex-wrap:wrap;gap:8px}
+.nav-left,.nav-right{display:flex;gap:8px}
+.flag-btn{background:transparent;border:1px solid var(--border);border-radius:8px;padding:8px 14px;font-size:13px;color:var(--muted)}
+.flag-btn.flagged{border-color:var(--yellow);color:var(--yellow)}
+.flag-btn:hover{border-color:var(--accent)}
+
+/* ── Question map ── */
+.q-map{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0}
+.q-dot{width:32px;height:32px;border-radius:6px;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;cursor:pointer;transition:all .15s}
+.q-dot:hover{border-color:var(--accent)}
+.q-dot.answered{background:rgba(79,142,247,.15);border-color:rgba(79,142,247,.4);color:var(--accent)}
+.q-dot.current{border-color:var(--accent);background:var(--accent);color:#fff}
+.q-dot.flagged{border-color:var(--yellow);color:var(--yellow)}
+.q-dot.flagged.answered{background:rgba(245,158,11,.15)}
+
+/* ── Review screen ── */
+#reviewView{display:none}
+.score-banner{text-align:center;padding:32px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:20px}
+.score-big{font-size:64px;font-weight:900;color:var(--accent)}
+.score-label{font-size:14px;color:var(--muted);margin-top:4px}
+.result-row{display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid var(--border);font-size:14px}
+.result-row:last-child{border-bottom:none}
+.result-status{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.result-status.correct{background:rgba(34,197,94,.2);color:var(--green)}
+.result-status.incorrect{background:rgba(239,68,68,.2);color:var(--red)}
+.result-status.omitted{background:rgba(100,116,139,.2);color:var(--muted)}
+
+/* ── AI Chat ── */
+#chatPanel{position:fixed;bottom:20px;right:20px;width:360px;max-height:520px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);display:flex;flex-direction:column;z-index:200;box-shadow:0 8px 32px rgba(0,0,0,.4)}
+#chatPanel.hidden{display:none}
+.chat-header{padding:12px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.chat-header h3{font-size:14px;font-weight:700}
+.chat-close{background:none;border:none;color:var(--muted);font-size:18px;line-height:1}
+.chat-messages{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:200px;max-height:340px}
+.msg{padding:10px 12px;border-radius:10px;font-size:13px;line-height:1.5;max-width:90%;white-space:pre-wrap}
+.msg.user{background:rgba(79,142,247,.15);border:1px solid rgba(79,142,247,.3);align-self:flex-end}
+.msg.ai{background:rgba(255,255,255,.04);border:1px solid var(--border);align-self:flex-start}
+.chat-input-row{padding:10px;border-top:1px solid var(--border);display:flex;gap:8px}
+.chat-input-row input{flex:1;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:8px;padding:8px 12px;color:var(--text);font-size:13px;outline:none}
+.chat-input-row input:focus{border-color:var(--accent)}
+.chat-send{background:var(--accent);border:none;border-radius:8px;padding:8px 14px;color:#fff;font-size:13px;font-weight:700}
+#chatToggle{position:fixed;bottom:20px;right:20px;background:var(--accent);border:none;border-radius:50%;width:52px;height:52px;font-size:22px;color:#fff;box-shadow:0 4px 16px rgba(79,142,247,.4);z-index:199;display:flex;align-items:center;justify-content:center}
+
+/* ── Home screen ── */
+#homeView{}
+.hero{text-align:center;padding:40px 0 32px}
+.hero h1{font-size:32px;font-weight:900;margin-bottom:12px}
+.hero p{font-size:16px;color:var(--muted);max-width:560px;margin:0 auto 24px}
+.stats-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:32px}
+.stat-chip{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px 20px;font-size:13px;text-align:center}
+.stat-chip strong{display:block;font-size:20px;color:var(--accent)}
+
+/* ── Responsive ── */
+@media(max-width:640px){
+  .question-area{flex-direction:column}
+  .passage-pane{max-height:40vh}
+  #chatPanel{width:calc(100vw - 32px);right:16px}
+  .test-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+  <div class="logo">AllaML <span>SAT</span></div>
+  <div id="headerRight">
+    <span id="headerStatus"></span>
+    <button class="btn-secondary" style="padding:6px 14px;font-size:12px" onclick="showHome()">&#8962; Home</button>
+  </div>
+</header>
+<main id="mainContent">
+</main>
+</div>
+
+<!-- AI Chat Panel -->
+<div id="chatPanel" class="hidden">
+  <div class="chat-header">
+    <h3>&#129302; SAT AI Tutor</h3>
+    <button class="chat-close" onclick="toggleChat()">&#10005;</button>
+  </div>
+  <div class="chat-messages" id="chatMessages"></div>
+  <div class="chat-input-row">
+    <input id="chatInput" type="text" placeholder="Ask anything about the SAT..." onkeydown="if(event.key==='Enter')sendChat()">
+    <button class="chat-send" onclick="sendChat()">Send</button>
+  </div>
+</div>
+<button id="chatToggle" onclick="toggleChat()" title="SAT AI Tutor">&#129302;</button>
+
+<script>
+'use strict';
+// ── State ──────────────────────────────────────────────────────────────────
+var SID = sessionStorage.getItem('sat_sid') || (function(){var id=Math.random().toString(36).slice(2);sessionStorage.setItem('sat_sid',id);return id;})();
+var currentTest = null;
+var currentSection = null;
+var currentQuestions = [];
+var currentQ = 0;
+var answers = {};      // qId -> letter
+var flagged = new Set();
+var timerInterval = null;
+var timeLeft = 0;
+var reviewMode = false;
+var chatOpen = false;
+
+// ── Home ───────────────────────────────────────────────────────────────────
+function showHome() {
+  stopTimer();
+  reviewMode = false;
+  document.getElementById('mainContent').innerHTML = '';
+  renderHome();
+}
+
+function renderHome() {
+  var mc = document.getElementById('mainContent');
+  mc.innerHTML = '<div id="homeView">' +
+    '<div class="hero">' +
+    '<h1>&#128218; Digital SAT Practice</h1>' +
+    '<p>Full-length practice tests from official College Board Bluebook materials. Adaptive scoring, timed modules, and an AI tutor to explain every question.</p>' +
+    '<div class="stats-row">' +
+    '<div class="stat-chip"><strong>11</strong>Full Tests</div>' +
+    '<div class="stat-chip"><strong>1,000+</strong>Questions</div>' +
+    '<div class="stat-chip"><strong>AI</strong>Tutor</div>' +
+    '<div class="stat-chip"><strong>Free</strong>Always</div>' +
+    '</div>' +
+    '</div>' +
+    '<div class="card"><h2>&#128196; Select a Practice Test</h2>' +
+    '<div id="testGrid" class="test-grid"><div style="color:var(--muted);font-size:13px">Loading tests...</div></div>' +
+    '</div>' +
+    '<div class="card"><h2>&#129302; About the AI Tutor</h2>' +
+    '<p style="font-size:13px;color:var(--muted);line-height:1.6">The built-in AI tutor can explain SAT strategies, walk through question types, and answer your questions about the test. Click the &#129302; button in the bottom-right corner to open it. During a test, ask for hints on specific questions.</p>' +
+    '</div>' +
+    '</div>';
+  loadTests();
+}
+
+function loadTests() {
+  fetch('/tests').then(function(r){return r.json();}).then(function(data){
+    var grid = document.getElementById('testGrid');
+    if (!grid) return;
+    var html = '';
+    // Built-in parsed tests
+    data.tests.forEach(function(t) {
+      html += '<div class="test-card">' +
+        '<h3>&#128218; ' + t.testId.toUpperCase().replace('BBPT','BBPT #') + '</h3>' +
+        '<p>' + t.totalQ + ' questions parsed</p>' +
+        '<div class="section-btns">';
+      t.modules.forEach(function(m) {
+        html += '<button class="section-btn" onclick="startTest(\'' + t.testId + '\',\'' + m + '\')">' + m + '</button>';
+      });
+      html += '</div></div>';
+    });
+    // PDF-only tests (not yet parsed)
+    data.pdfTests.forEach(function(t) {
+      html += '<div class="test-card" style="opacity:.6">' +
+        '<h3>&#128196; ' + t.label.replace(/Digital SAT /i,'').slice(0,30) + '</h3>' +
+        '<p style="color:var(--muted)">Parsing...</p>' +
+        '</div>';
+    });
+    if (!html) html = '<p style="color:var(--muted);font-size:13px">No tests found. Place Bluebook PDF files in C:\\AllamlSAT\\ and restart the server.</p>';
+    grid.innerHTML = html;
+  }).catch(function(){
+    var grid = document.getElementById('testGrid');
+    if (grid) grid.innerHTML = '<p style="color:var(--red);font-size:13px">Could not load tests. Is the server running?</p>';
+  });
+}
+
+// ── Test ───────────────────────────────────────────────────────────────────
+function startTest(testId, section) {
+  currentTest = testId;
+  currentSection = section;
+  currentQ = 0;
+  answers = {};
+  flagged = new Set();
+  reviewMode = false;
+  fetch('/questions?testId=' + testId + '&section=' + encodeURIComponent(section))
+    .then(function(r){return r.json();})
+    .then(function(data){
+      if (data.error) { alert(data.error); return; }
+      currentQuestions = data.questions;
+      timeLeft = data.timeSeconds;
+      renderTestView();
+      startTimer();
+    }).catch(function(e){ alert('Failed to load questions: ' + e.message); });
+}
+
+function renderTestView() {
+  var mc = document.getElementById('mainContent');
+  mc.innerHTML =
+    '<div class="test-header">' +
+    '<div>' +
+    '<div class="test-title">&#128218; ' + currentTest.toUpperCase().replace('BBPT','BBPT #') + ' &mdash; ' + currentSection + '</div>' +
+    '<div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>' +
+    '</div>' +
+    '<div style="display:flex;align-items:center;gap:16px">' +
+    '<div class="timer" id="timerDisplay">--:--</div>' +
+    '<button class="action-btn secondary" onclick="showQMap()">&#9783; Map</button>' +
+    '</div>' +
+    '</div>' +
+    '<div id="questionContainer"></div>' +
+    '<div id="qMapContainer" style="display:none" class="card"><h2>&#9783; Question Map</h2><div class="q-map" id="qMapDots"></div>' +
+    '<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">' +
+    '<button class="action-btn secondary" onclick="hideQMap()">Close</button>' +
+    '<button class="btn-primary" style="width:auto;padding:10px 24px" onclick="finishTest()">Submit Test</button>' +
+    '</div></div>';
+  renderQuestion();
+}
+
+function renderQuestion() {
+  if (!currentQuestions.length) return;
+  var q = currentQuestions[currentQ];
+  var total = currentQuestions.length;
+  var pct = Math.round((currentQ / total) * 100);
+  var pf = document.getElementById('progressFill');
+  if (pf) pf.style.width = pct + '%';
+
+  var isFlagged = flagged.has(q.id);
+  var chosen = answers[q.id] || null;
+
+  // Detect if question has a passage (long text before the actual question)
+  var hasPassage = q.text.length > 300;
+  var passageText = '';
+  var questionText = q.text;
+  if (hasPassage) {
+    // Split at the last sentence that ends with '?' or looks like a question stem
+    var splitIdx = q.text.lastIndexOf('\n');
+    if (splitIdx > 100) {
+      passageText = q.text.slice(0, splitIdx).trim();
+      questionText = q.text.slice(splitIdx).trim();
+    }
+  }
+
+  var choicesHtml = '';
+  var letters = Object.keys(q.choices || {}).sort();
+  letters.forEach(function(letter) {
+    var cls = 'choice';
+    if (reviewMode) {
+      if (letter === q.correct) cls += ' correct';
+      else if (letter === chosen && chosen !== q.correct) cls += ' incorrect';
+    } else if (letter === chosen) {
+      cls += ' selected';
+    }
+    choicesHtml += '<button class="' + cls + '" onclick="selectChoice(\'' + q.id + '\',\'' + letter + '\')">' +
+      '<span class="choice-letter">' + letter + '</span>' +
+      '<span>' + (q.choices[letter] || '') + '</span>' +
+      '</button>';
+  });
+
+  var html = '<div class="question-area">';
+  if (hasPassage && passageText) {
+    html += '<div class="passage-pane"><div style="font-size:11px;color:var(--muted);margin-bottom:8px;font-weight:600">PASSAGE</div>' + passageText.replace(/\n/g,'<br>') + '</div>';
+  }
+  html += '<div class="question-pane">' +
+    '<div class="question-num">Question ' + (currentQ + 1) + ' of ' + total + '</div>' +
+    '<div class="question-text">' + questionText.replace(/\n/g,'<br>') + '</div>' +
+    '<div class="choices">' + choicesHtml + '</div>';
+
+  if (reviewMode && q.correct) {
+    html += '<div class="card" style="margin-top:0;background:rgba(34,197,94,.05);border-color:rgba(34,197,94,.3)">' +
+      '<div style="font-size:12px;font-weight:700;color:var(--green);margin-bottom:6px">&#10003; Correct Answer: ' + q.correct + '</div>' +
+      '<div style="font-size:13px;color:var(--muted)">' + (q.explanation || 'No explanation available for this question.') + '</div>' +
+      '<button class="action-btn secondary" style="margin-top:10px;font-size:12px" onclick="askHint(\'' + q.id + '\')">&#129302; Ask AI Tutor</button>' +
+      '</div>';
+  }
+
+  html += '<div class="nav-bar">' +
+    '<div class="nav-left">' +
+    '<button class="action-btn secondary" onclick="prevQ()" ' + (currentQ === 0 ? 'disabled' : '') + '>&larr; Prev</button>' +
+    '</div>' +
+    '<button class="flag-btn ' + (isFlagged ? 'flagged' : '') + '" onclick="toggleFlag(\'' + q.id + '\')">' +
+    (isFlagged ? '&#9873; Flagged' : '&#9873; Flag') + '</button>' +
+    '<div class="nav-right">' +
+    (currentQ < total - 1
+      ? '<button class="action-btn primary" onclick="nextQ()">Next &rarr;</button>'
+      : '<button class="btn-primary" style="width:auto;padding:10px 20px" onclick="finishTest()">Submit</button>') +
+    '</div></div>' +
+    '</div></div>';
+
+  var container = document.getElementById('questionContainer');
+  if (container) container.innerHTML = html;
+}
+
+function selectChoice(qId, letter) {
+  if (reviewMode) return;
+  answers[qId] = letter;
+  renderQuestion();
+}
+
+function toggleFlag(qId) {
+  if (flagged.has(qId)) flagged.delete(qId); else flagged.add(qId);
+  renderQuestion();
+}
+
+function nextQ() { if (currentQ < currentQuestions.length - 1) { currentQ++; renderQuestion(); } }
+function prevQ() { if (currentQ > 0) { currentQ--; renderQuestion(); } }
+
+function showQMap() {
+  var mc = document.getElementById('qMapContainer');
+  if (!mc) return;
+  mc.style.display = 'block';
+  var dots = '';
+  currentQuestions.forEach(function(q, i) {
+    var cls = 'q-dot';
+    if (i === currentQ) cls += ' current';
+    else if (answers[q.id]) cls += ' answered';
+    if (flagged.has(q.id)) cls += ' flagged';
+    dots += '<div class="' + cls + '" onclick="jumpTo(' + i + ')">' + (i + 1) + '</div>';
+  });
+  document.getElementById('qMapDots').innerHTML = dots;
+}
+
+function hideQMap() {
+  var mc = document.getElementById('qMapContainer');
+  if (mc) mc.style.display = 'none';
+}
+
+function jumpTo(idx) {
+  currentQ = idx;
+  hideQMap();
+  renderQuestion();
+}
+
+// ── Timer ──────────────────────────────────────────────────────────────────
+function startTimer() {
+  stopTimer();
+  timerInterval = setInterval(function() {
+    timeLeft--;
+    updateTimerDisplay();
+    if (timeLeft <= 0) { stopTimer(); finishTest(); }
+  }, 1000);
+  updateTimerDisplay();
+}
+
+function stopTimer() {
+  if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+}
+
+function updateTimerDisplay() {
+  var el = document.getElementById('timerDisplay');
+  if (!el) return;
+  var m = Math.floor(timeLeft / 60);
+  var s = timeLeft % 60;
+  el.textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  if (timeLeft <= 300) el.classList.add('warning'); else el.classList.remove('warning');
+}
+
+// ── Finish / Review ────────────────────────────────────────────────────────
+function finishTest() {
+  stopTimer();
+  reviewMode = true;
+  var answered = Object.keys(answers).length;
+  var total = currentQuestions.length;
+  var omitted = total - answered;
+
+  // Count correct (only if answers are known)
+  var correct = 0, incorrect = 0;
+  currentQuestions.forEach(function(q) {
+    if (!q.correct) return;
+    var chosen = answers[q.id];
+    if (!chosen) return;
+    if (chosen === q.correct) correct++; else incorrect++;
+  });
+
+  var mc = document.getElementById('mainContent');
+  var scoreHtml = '';
+  if (correct > 0 || incorrect > 0) {
+    var pct = Math.round(correct / (correct + incorrect) * 100);
+    scoreHtml = '<div class="score-big">' + pct + '%</div><div class="score-label">' + correct + ' correct of ' + (correct + incorrect) + ' answered</div>';
+  } else {
+    scoreHtml = '<div class="score-big">' + answered + '</div><div class="score-label">questions answered of ' + total + '</div>';
+  }
+
+  mc.innerHTML = '<div class="score-banner">' + scoreHtml +
+    '<div style="display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap">' +
+    '<button class="btn-secondary" onclick="reviewAnswers()">&#128269; Review Answers</button>' +
+    '<button class="btn-secondary" onclick="showHome()">&#8962; Back to Tests</button>' +
+    '</div></div>';
+}
+
+function reviewAnswers() {
+  currentQ = 0;
+  renderTestView();
+}
+
+// ── Chat ───────────────────────────────────────────────────────────────────
+function toggleChat() {
+  chatOpen = !chatOpen;
+  var panel = document.getElementById('chatPanel');
+  var toggle = document.getElementById('chatToggle');
+  if (chatOpen) {
+    panel.classList.remove('hidden');
+    toggle.style.display = 'none';
+    if (!document.getElementById('chatMessages').children.length) {
+      appendMsg('ai', 'Hi! I\'m your SAT AI Tutor. I can help with strategies, explain question types, and walk through solutions.\n\nTry asking:\n- "How do I approach Words in Context?"\n- "Explain the quadratic formula"\n- "What are the best strategies for Math?"');
+    }
+    document.getElementById('chatInput').focus();
+  } else {
+    panel.classList.add('hidden');
+    toggle.style.display = 'flex';
+  }
+}
+
+function appendMsg(role, text) {
+  var msgs = document.getElementById('chatMessages');
+  var div = document.createElement('div');
+  div.className = 'msg ' + role;
+  div.textContent = text;
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function sendChat() {
+  var input = document.getElementById('chatInput');
+  var msg = input.value.trim();
+  if (!msg) return;
+  input.value = '';
+  appendMsg('user', msg);
+
+  var context = {};
+  if (currentQuestions.length && currentQ < currentQuestions.length) {
+    var q = currentQuestions[currentQ];
+    context.questionText = q.text;
+    context.domain = q.domain;
+    context.testId = currentTest;
+    context.section = currentSection;
+  }
+
+  var _ac = new AbortController();
+  setTimeout(function(){_ac.abort();}, 15000);
+  fetch('/chat', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json'},
+    body: JSON.stringify({ message: msg, context: context, sid: SID }),
+    signal: _ac.signal
+  }).then(function(r){return r.json();}).then(function(data){
+    appendMsg('ai', data.reply || 'Sorry, I could not process that.');
+  }).catch(function(e){
+    if (e.name !== 'AbortError') appendMsg('ai', 'Connection error. Please try again.');
+  });
+}
+
+function askHint(qId) {
+  if (!chatOpen) toggleChat();
+  var q = currentQuestions.find(function(x){return x.id === qId;});
+  if (!q) return;
+  var msg = 'Can you explain question ' + (currentQ + 1) + '? The question is: ' + q.text.slice(0, 150);
+  document.getElementById('chatInput').value = msg;
+  sendChat();
+}
+
+// ── Init ───────────────────────────────────────────────────────────────────
+showHome();
+</script>
+</body>
+</html>

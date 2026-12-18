@@ -1,0 +1,7 @@
+tunnel: e322eb28-3c86-4e84-b073-2e5218f3fd8a
+credentials-file: C:\Users\Upstairs\.cloudflared\e322eb28-3c86-4e84-b073-2e5218f3fd8a.json
+
+ingress:
+  - hostname: sat.allaml.ai
+    service: http://localhost:7001
+  - service: http_status:404
