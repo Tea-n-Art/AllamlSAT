@@ -7,7 +7,7 @@
         {
           "id": "bbpt1_Math_2",
           "num": 2,
-          "text": "Which expression is equivalent to x² + 3a — 40?",
+          "text": "Which expression is equivalent to x? + 3a — 40?",
           "passage": "",
           "choices": {
             "A": "(e-4)(e +10)",
@@ -15,7 +15,7 @@
             "C": "(-s)(e+5)",
             "D": "(x-10)(e +4)"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -25,12 +25,12 @@
         {
           "id": "bbpt1_Math_3",
           "num": 3,
-          "text": "What is the area of a rectangle with a length of 17 centimeters (cm) and a width of 7 cm²",
+          "text": "What is the area of a rectangle with a length of 17 centimeters (cm) and a width of 7 cm?",
           "passage": "",
           "choices": {
-            "A": "24 cm²",
-            "B": "19cm²",
-            "C": "576 cm²"
+            "A": "24 cm?",
+            "B": "19cm\"",
+            "C": "576 cm?"
           },
           "answer": null,
           "explanation": null,
@@ -48,7 +48,7 @@
             "A": "29",
             "B": "33"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -64,7 +64,7 @@
             "A": "The average number of trees per hectare in the park",
             "B": "The total number of trees in the park"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -81,7 +81,7 @@
             "B": "It must decrease by 7 units.",
             "C": "It must increase by 7 units."
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -98,7 +98,7 @@
             "B": "16,750",
             "C": "31,750"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -108,11 +108,11 @@
         {
           "id": "bbpt1_Math_8",
           "num": 8,
-          "text": "For the function f, for each increase in the value of x by c, where cis a positive constant, the value of f(z) increases by a factor of 27. Which of the following equivalent forms of the function f displays 4 as a coefficient of x²",
+          "text": "For the function f, for each increase in the value of x by c, where cis a positive constant, the value of f(z) increases by a factor of 27. Which of the following equivalent forms of the function f displays 4 as a coefficient of x?",
           "passage": "",
           "choices": {
             "A": "f(w) = 48(3)?",
-            "B": "f(a) = 48(3ˣ)*",
+            "B": "f(a) = 48(3°)*",
             "C": "sla) = 48(9)*"
           },
           "answer": null,
@@ -132,7 +132,7 @@
             "B": "Increasing exponential",
             "C": "Increasing linear"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -163,7 +163,7 @@
             "C": "y=44,000(4)",
             "D": "y=44,000(2)'"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -219,7 +219,7 @@
             "B": "f(n) = 35n — 350",
             "C": "f(r) =14n+21"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -236,7 +236,7 @@
             "B": "The measures of angles M and S are 70° and 60°, respectively.",
             "C": "The measures of angles M and T are 70° and 50°, respectively."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -256,7 +256,7 @@
             "C": "retaliates",
             "D": "deviates"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -273,7 +273,7 @@
             "C": "significant",
             "D": "useful"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -290,7 +290,7 @@
             "C": "renunciation of",
             "D": "mastery over"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -307,7 +307,7 @@
             "C": "diverse",
             "D": "localized"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -324,7 +324,7 @@
             "C": "diverge",
             "D": "intersect"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -341,7 +341,7 @@
             "C": "nuanced",
             "D": "unoriginal"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -358,7 +358,7 @@
             "C": "approximate",
             "D": "peripheral"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -375,7 +375,7 @@
             "C": "generate those findings.",
             "D": "It presents a long-standing divergence in research findings that the text goes on"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -390,7 +390,7 @@
             "A": "He describes the crowd as being united, even though the crowd",
             "B": "clearly appears otherwise."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -407,7 +407,7 @@
             "C": "in oxygenation.",
             "D": "oxygenation in the Alboran Sea was higher before the decline in"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -424,7 +424,7 @@
             "C": "During his lifetime, Chambi was known and celebrated both within and outside",
             "D": "Some of the peoples and places Chambi photographed had long been popular"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -441,7 +441,7 @@
             "C": "“Having worked as a member of a collective for several years, it’s sometimes",
             "D": "“Sometimes an artist from outside the collective will choose to collaborate with"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -458,7 +458,7 @@
             "C": "Consumption of eastern oysters by cownose rays in the region substantially",
             "D": "decreased in regional abundance."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -475,7 +475,7 @@
             "C": "Most of the folklore that the ethnographers collected was previously unknown",
             "D": "to scholars."
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -490,7 +490,7 @@
             "A": "a male tanager’s appearance may function as a",
             "B": "dishonest signal of the individual’s overall fitness."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -505,7 +505,7 @@
             "A": "researchers can assume that the attraction to face-like stimuli that is seen in",
             "B": "stimuli than adult Testudo tortoises do."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -522,7 +522,7 @@
             "C": "compound, aluminum oxide,",
             "D": "compound aluminum oxide"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -538,7 +538,7 @@
             "B": "have been",
             "C": "were"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -555,7 +555,7 @@
             "C": "biologist Yuree Lee",
             "D": "biologist, Yuree Lee,"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -572,7 +572,7 @@
             "C": "food while",
             "D": "food"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -588,7 +588,7 @@
             "B": "were",
             "C": "have been"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -605,7 +605,7 @@
             "C": "equations. Though,",
             "D": "equations though"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -621,7 +621,7 @@
             "B": "Nevertheless,",
             "C": "Hence,"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -637,7 +637,7 @@
             "B": "In comparison,",
             "C": "For example,"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -653,7 +653,7 @@
             "B": "Nevertheless,",
             "C": "Thus,"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -670,7 +670,7 @@
             "C": "century.",
             "D": "Since 2003, Louise Miller Cohen and Vermelle Rodrigues have worked to"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -687,7 +687,7 @@
             "C": "We now know that lizards in higher-latitude environments may lay larger",
             "D": "Researchers obtained clutch-size and habitat data for over 3,900 lizard species"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -726,7 +726,7 @@
             "A": "8%",
             "B": "186"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -807,7 +807,7 @@
             "A": "wm",
             "B": "12,000 )"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -892,7 +892,7 @@
         {
           "id": "bbpt10_Math_18",
           "num": 18,
-          "text": "THIS IS A PRACTICE TEST , ote r y+12 y(x—8) 2 Which expression is equivalent to ==> + aay (a) zyty+4 aw y—16x2y+64ry x²y—82y+r—8 (c) xy’?+13ay—8y x²y—82ry (0) ry? +13ay—8y a y—1627y+64ay",
+          "text": "THIS IS A PRACTICE TEST , ote r y+12 y(x—8) 2 Which expression is equivalent to ==> + aay (a) zyty+4 aw y—16x2y+64ry x?y—82y+r—8 (c) xy’?+13ay—8y x?y—82ry (0) ry? +13ay—8y a y—1627y+64ay",
           "passage": "",
           "choices": {},
           "answer": "A",
@@ -960,7 +960,7 @@
             "A": "1.07",
             "B": "1.7"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -974,8 +974,11 @@
           "num": 1,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) prevail | succumb | (c) diverge | (D) intersect |",
           "passage": "d ay Critics have asserted that fine art and E fashion rarely sina world = where artists create timeless works W for exhibition and designers — periodically produce new styles for [ the public to buy. Luisefnio/Shoshone- Bannock beadwork artist and designer Jamie Okuma challenges f this view: her work can be seen in — the Metropolitan Museum of Art and f purchased through her online boutique. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "prevail",
+            "D": "intersect"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -986,8 +989,11 @@
           "num": 2,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) an imaginative | a superficial | (c) an exhaustive | (D) a questionable |",
           "passage": "d ay Barring major archaeological E discoveries, we are unlikely to ever = have account of ancient Egypt W under the female pharaoh Hatshepsut, as much of the evidence [ of her reign was deliberately destroyed by her successors. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "an imaginative",
+            "D": "a questionable"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -998,8 +1004,11 @@
           "num": 3,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) complementary | unknown | (c) disparate | (D) interchangeable |",
           "passage": "d ay The work of Kiowa painter T.C. E Cannon derives its power in part = from the tension among his W influences: classic European — portraiture, with its realistic [ treatment of faces; the American pop art movement, with its vivid colors; and flatstyle, the intertribal painting f style that rejects the effect of depth ~ typically achieved through shading f and perspective.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "complementary",
+            "D": "interchangeable"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1010,8 +1019,11 @@
           "num": 4,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) stymie | compound | (c) disparage | (D) outstrip |",
           "passage": "d ay Proposals to raise the age at which retirees begin receiving government = transfers of funds are generally W discussed in terms of the effects on — transfer recipients, but Andria [ Smythe has argued that delaying such transfers could _——_—s Wealth creation among working adults by f lengthening the period in which they ~ are providing financial support to f their nonworking parents.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "stymie",
+            "D": "outstrip"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1022,8 +1034,11 @@
           "num": 5,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) bounds helped | bounds, helping | (c) bounds that helped | (D) bounds to help |",
           "passage": "d ay In 1966, Emmett Ashford became the E first African American to umpire a = Major League Baseball game. His W energetic gestures announcing when — a player had struck out and his habit [ of barreling after a hit ball to see if it would land outof__—_—stransform the traditionally solemn umpire role f into a dynamic one. —",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "bounds helped",
+            "D": "bounds to help"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1038,7 +1053,7 @@
             "A": "It makes an assertion that the next sentence then expands on.",
             "B": "sentence."
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1067,9 +1082,11 @@
           "text": "—S>————_—— SEES hich quotation from “To You” most effectively illustrates the claim? (A) “Your true soul and body appear before me.” |",
           "passage": "d bs “To You” is an 1856 poem by Walt E Whitman. In the poem, Whitman = suggests that he deeply understands W the reader, whom he addresses directly, writing, [",
           "choices": {
-            "B": "“Whoever you are, now I place my hand upon you, that you be my poem.”"
+            "A": "“Your true soul and body appear before me.”",
+            "B": "“Whoever you are, now I place my hand upon you, that you be my poem.”",
+            "D": "“Whoever you are, I fear you are walking the walks of dreams.”"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1163,8 +1180,10 @@
           "num": 15,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) They’re | (c) Their |",
           "passage": "d ay British scientists James Watson and E Francis Crick won the Nobel Prize in —_ part for their 1953 paper announcing W the double helix structure of DNA, but it is misleading to say that [ Watson and Crick discovered the double helix. __ findings were based on a famous X-ray image of f DNA fibers, “Photo 51,” developed by ~ X-ray crystallographer Rosalind f Franklin and her graduate student Raymond Gosling. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "They’re"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1175,8 +1194,11 @@
           "num": 16,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) biologist, Yuree Lee | biologist Yuree Lee, | (c) biologist Yuree Lee | (D) biologist, Yuree Lee, |",
           "passage": "d ay Stomata, tiny pore structures in a E leaf that absorb gases needed for = plant growth, open when guard cells W surrounding each pore swell with — water. In a pivotal 2007 article, plant [ cell___—s showed that lipid molecules called phosphatidylinositol phosphates are f responsible for signaling guard cells ~ to open stomata. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "biologist, Yuree Lee",
+            "D": "biologist, Yuree Lee,"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1187,8 +1209,11 @@
           "num": 17,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) creates | (c) creating | (D) created |",
           "passage": "d ay In order to prevent nonnative fish E species from moving freely between = the Mediterranean and Red Seas, W marine biologist Bella Galil has — proposed that a saline lock system be [ installed along the Suez Canal in Egypt’s Great Bitter Lakes. The lock would increase the salinity of the f lakes and___ a natural barrier of ~ water most marine creatures would f be unable to cross.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "creates",
+            "D": "created"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1199,8 +1224,11 @@
           "num": 18,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) antiquity, however | antiquity, however, | (c) antiquity, however; | (D) antiquity; however, |",
           "passage": "d ay During the English neoclassical E period (1660-1789), many writers = imitated the epic poetry and satires W of ancient Greece and Rome. They — were not the first in England to adopt [ the literary modes of classical some of the most prominent figures of the earlier Renaissance period f were also influenced by ancient ~ Greek and Roman literature. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "antiquity, however",
+            "D": "antiquity; however,"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1211,8 +1239,11 @@
           "num": 19,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) conservation, though, | conservation; though | (c) conservation, though; | (D) conservation, though |",
           "passage": "d ay With the development of new E technologies that use natural = resources more efficiently, the W overall consumption of those — resources might be expected to [ decrease. Economists have observed that improvements in efficiency often correlate negatively with f resource__ efficiency gains, ~ lowering the cost of use, may f increase demand to the extent that resource consumption ultimately _ rises.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "conservation, though,",
+            "D": "conservation, though"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1240,8 +1271,11 @@
           "num": 21,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) still, | Therefore, | (c) Indeed, | (D) Furthermore, |",
           "passage": "d ay In November 1934, Amrita Sher-Gil E was living in what must have = seemed like the ideal city for a young W artist: Paris. She was studying — firsthand the color-saturated style of [ France’s modernist masters and beginning to make a name for herself asa painter.___—_—sSher-Gil f longed to return to her childhood ~ home of India; only there, she f believed, could her art truly flourish.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "still,",
+            "D": "Furthermore,"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1252,8 +1286,11 @@
           "num": 22,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) Similarly, | For this reason, | (c) Furthermore, | (D) Increasingly, |",
           "passage": "d ay Researchers Helena Mihaljevic- E Brandt, Lucia Santamaria, and = Marco Tullney report that while W mathematicians may have — traditionally worked alone, evidence [ points to a shift in the opposite direction. ____—sxmathematicians are choosing to collaborate with their f peers—a trend illustrated by a rise in ~ the number of mathematics f publications credited to multiple authors. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Similarly,",
+            "D": "Increasingly,"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1264,8 +1301,11 @@
           "num": 23,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) Specifically, | To that end, | (c) Again and again, | (D) Granted, |",
           "passage": "=a eo The prime meridian, the global E indicator of zero degrees longitude = established in 1884, was originally W determined using astronomically — derived coordinates. __—_—as [ decades passed, new calculations would reveal increasingly precise coordinates, yet the prime meridian f remained unchanged; it wasn’t until ~ the 1980s that, spurred by improved f geodetic data, the prime meridian was Officially moved—roughly one _ hundred meters east.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Specifically,",
+            "D": "Granted,"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1368,7 +1408,7 @@
             "A": "3,026 ®",
             "B": "8,026 Bp)"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1456,7 +1496,7 @@
             "A": "ww",
             "B": "i imc"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1472,7 +1512,7 @@
             "A": "4% \\®",
             "B": "4 le"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1500,7 +1540,7 @@
         {
           "id": "bbpt11_Math_14",
           "num": 14,
-          "text": "In a scale model of an office building, a length of 1 inch is equivalent to a length of a feet in the actual office building. If a length in the actual office building measures x feet, which expression represents the corresponding length, in inches, in the model in terms of x² [® wits le",
+          "text": "In a scale model of an office building, a length of 1 inch is equivalent to a length of a feet in the actual office building. If a length in the actual office building measures x feet, which expression represents the corresponding length, in inches, in the model in terms of x? [® wits le",
           "passage": "",
           "choices": {
             "A": "wits le",
@@ -1610,7 +1650,7 @@
           "text": "Which choice completes the text with the most logical and precise word or phrase? (@) replicate | ay | critique | By (©) import | ey | 0) suppress | Oy",
           "passage": "Although the government of the Soviet Union attempted to___— Georgi Vladimov’s novel Faithful Ruslan, copies 0 of the book circulated in secret among readers in several parts of the country.",
           "choices": {},
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt11",
@@ -1641,7 +1681,7 @@
             "A": "tangential",
             "B": "ay"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt11",
@@ -1684,11 +1724,11 @@
         {
           "id": "bbpt11_RW_7",
           "num": 7,
-          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely 0 disagree about the answer to which question about the portion of the Mount McRae Shale rock-core corresponding to 2.5 Ga² @ Does the increase in Mo in that portion suggest that atmospheric oxygen @ levels were not negligible before 2.5 Ga² Is the increase in Mo in that portion indicative of an increase in vo atmospheric oxygen dating to the same time? © Is the increase in Mo in that portion attributable to oxidative weathering @ of the material found in that portion? ® Did chemically analyzing bulk samples lead to a false impression that S there is an increase in Mo in that portion?",
+          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely 0 disagree about the answer to which question about the portion of the Mount McRae Shale rock-core corresponding to 2.5 Ga? @ Does the increase in Mo in that portion suggest that atmospheric oxygen @ levels were not negligible before 2.5 Ga? Is the increase in Mo in that portion indicative of an increase in vo atmospheric oxygen dating to the same time? © Is the increase in Mo in that portion attributable to oxidative weathering @ of the material found in that portion? ® Did chemically analyzing bulk samples lead to a false impression that S there is an increase in Mo in that portion?",
           "passage": "Text 1 Chemically analyzing bulk rock-core samples from Australia’s Mount McRae Shale, Ariel Anbar et al. found a transient but significant increase in molybdenum (Mo) at a point corresponding to roughly 2.5 billion years ago (Ga). On Earth, Mo is released mainly through oxidative weathering of minerals; Anbar et al. therefore concluded that atmospheric oxygen briefly increased 2.5 Ga, then returned to its earlier negligible level. Text 2 Sarah Slotznick et al. reexamined the Mount McRae Shale core. Since chemically analyzing bulk samples can occlude contextual details, Slotznick et al. also employed high- resolution microscopy, which revealed volcanic debris—a known Mo host—around 2.5 Ga and microfractures in the surrounding matrix. The researchers assert that fluid could have reached the debris through the microfractures and initiated oxidative weathering long after debris deposition.",
           "choices": {
             "A": "Does the increase in Mo in that portion suggest that atmospheric oxygen @",
-            "B": "levels were not negligible before 2.5 Ga²",
+            "B": "levels were not negligible before 2.5 Ga?",
             "C": "atmospheric oxygen dating to the same time?",
             "D": "Is the increase in Mo in that portion attributable to oxidative weathering @"
           },
@@ -2044,14 +2084,14 @@
         {
           "id": "bbpt2_Math_2",
           "num": 2,
-          "text": "Which expression is equivalent to 11a² — 5a*?",
+          "text": "Which expression is equivalent to 11a? — 5a*?",
           "passage": "",
           "choices": {
             "A": "o'",
             "B": "G2\"",
             "C": "162\""
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2068,7 +2108,7 @@
             "B": "Infinitely many",
             "C": "Zero"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2085,7 +2125,7 @@
             "B": "22,500",
             "C": "45,000"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2102,7 +2142,7 @@
             "B": "10086",
             "C": "68,921"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2132,7 +2172,7 @@
             "B": "The mean of data set A is equal to the mean of data set B.",
             "C": "There is not enough information to compare the means of the data sets."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2150,7 +2190,7 @@
             "C": "20)",
             "D": "2-4)"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2166,7 +2206,7 @@
             "A": "487.89",
             "B": "519.89"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2215,14 +2255,14 @@
         {
           "id": "bbpt2_Math_22",
           "num": 22,
-          "text": "f(x) =az²+42+¢ In the given quadratic function, a and c are constants. The graph of y = f(z) in the xy- plane is a parabola that opens upward and has a vertex at the point (h, k), where h and k are constants. If k < 0 and f(—9) = f(3), which of the following must be true? | @ Ionly | | II only | | © landu |",
+          "text": "f(x) =az?+42+¢ In the given quadratic function, a and c are constants. The graph of y = f(z) in the xy- plane is a parabola that opens upward and has a vertex at the point (h, k), where h and k are constants. If k < 0 and f(—9) = f(3), which of the following must be true? | @ Ionly | | II only | | © landu |",
           "passage": "",
           "choices": {
             "A": "Ionly",
             "B": "landu",
             "C": "Neither I nor II"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2260,7 +2300,7 @@
             "C": "secretive",
             "D": "ordinary"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2277,7 +2317,7 @@
             "C": "concern about",
             "D": "surprise at"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2294,7 +2334,7 @@
             "C": "illustrate",
             "D": "overcome"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2311,7 +2351,7 @@
             "C": "conditions",
             "D": "replenishes"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2327,7 +2367,7 @@
             "B": "image of a Wigner crystal.",
             "C": "honeycomb structure."
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2344,7 +2384,7 @@
             "C": "independent of",
             "D": "obtained from"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2361,7 +2401,7 @@
             "C": "arachnids and horseshoe crabs than previously thought.",
             "D": "The fossil helps establish a more accurate timeline of the evolution of"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2378,7 +2418,7 @@
             "C": "rapidly developing optical technologies.",
             "D": "The defining features of the picturesque landscape, including rugged terrains"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2395,7 +2435,7 @@
             "C": "“I saw, after that, she couldn’t stand this place a moment longer, and, indeed,",
             "D": "for the tea.”"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2412,7 +2452,7 @@
             "C": "To call attention to a certain writer’s careful and elaborately detailed writing",
             "D": "process"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2429,7 +2469,7 @@
             "C": "otter populations but no eelgrass meadows.",
             "D": "At several sites not included in the study, eelgrass meadows’ health correlates"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2446,7 +2486,7 @@
             "C": "The roots of B. tomentosa and B. macrantha carve new entry points into rocks",
             "D": "even when cracks in the surface are readily available."
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2463,7 +2503,7 @@
             "C": "and carried farming practices with them.",
             "D": "Indigenous peoples living in the Rio Grande Valley primarily planted crops and"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2492,7 +2532,7 @@
             "C": "human activity likely played no role in the introduction of the sweet",
             "D": "potato in Polynesia."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2509,7 +2549,7 @@
             "C": "playa’s sediment mark the rocks’",
             "D": "playas’ sediment mark the rocks’"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2525,7 +2565,7 @@
             "B": "Lagos, A Kind of Marriage:",
             "C": "Lagos; A Kind of Marriage"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2542,7 +2582,7 @@
             "C": "nearby waterways.",
             "D": "the bioswales’ mitigation of both street flooding and the resulting pollution of"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2559,7 +2599,7 @@
             "C": "quilts; the",
             "D": "quilts. The"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2576,7 +2616,7 @@
             "C": "disadvantage:",
             "D": "a significant disadvantage of silica glass is that its atomic arrangement is more"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2592,7 +2632,7 @@
             "B": "single-handedly however",
             "C": "<>"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2609,7 +2649,7 @@
             "C": "doubles",
             "D": "will double"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2626,7 +2666,7 @@
             "C": "had suggested",
             "D": "was suggesting"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2642,7 +2682,7 @@
             "B": "stil",
             "C": "However,"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2659,7 +2699,7 @@
             "C": "suitable for commercial growth.",
             "D": "As industrial agriculture rose to prominence in the mid-1900s, the number of"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2676,7 +2716,7 @@
             "C": "Faraway Women and the “Atlantic Monthly” features contributors to the",
             "D": "and literature."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2693,7 +2733,7 @@
             "C": "fish’s total food consumption.",
             "D": "According to the researchers, the growth rate of P. javanicus was affected not by"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2718,7 +2758,7 @@
             "C": "423",
             "D": "460"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2767,13 +2807,13 @@
         {
           "id": "bbpt3_Math_5",
           "num": 5,
-          "text": "—OOnneeee Which expression is equivalent to (m*4q*z-1) (mq®z’), where m, q, and z are positive? | oO) m'g%2-3 | | m°qoz² |",
+          "text": "—OOnneeee Which expression is equivalent to (m*4q*z-1) (mq®z’), where m, q, and z are positive? | oO) m'g%2-3 | | m°qoz? |",
           "passage": "",
           "choices": {
             "A": "mg8z",
             "B": "m20g!2z-2"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2796,7 +2836,7 @@
         {
           "id": "bbpt3_Math_7",
           "num": 7,
-          "text": "—OOnneeee The graphs of the given equations in the xy-plane intersect at the point (z, y). What is a possible value of x²",
+          "text": "—OOnneeee The graphs of the given equations in the xy-plane intersect at the point (z, y). What is a possible value of x?",
           "passage": "",
           "choices": {
             "A": "Mark for Review"
@@ -2832,7 +2872,7 @@
             "C": "-cates .",
             "D": "(a+1)(4x—5)"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2842,10 +2882,10 @@
         {
           "id": "bbpt3_Math_11",
           "num": 11,
-          "text": "¢ If you find more than one correct answer, enter only one answer. x e You can enter up to 5 characters for a positive s answer and up to 6 characters (including the negative sign) for a negative answer. ¢ If your answer is a fraction that doesn’t fit in the 110° provided space, enter the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter it by truncating or rounding at the fourth digit. ¢ If your answer is a mixed number (such as 34 ) or it as oar improper fraction (7/2) or its Note: Figure not drawn to scale. decimal equivalent (3.5). © Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x² comma, or dollar sign. Examples [|",
+          "text": "¢ If you find more than one correct answer, enter only one answer. x e You can enter up to 5 characters for a positive s answer and up to 6 characters (including the negative sign) for a negative answer. ¢ If your answer is a fraction that doesn’t fit in the 110° provided space, enter the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter it by truncating or rounding at the fourth digit. ¢ If your answer is a mixed number (such as 34 ) or it as oar improper fraction (7/2) or its Note: Figure not drawn to scale. decimal equivalent (3.5). © Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x? comma, or dollar sign. Examples [|",
           "passage": "",
           "choices": {
-            "A": "Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x²",
+            "A": "Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x?",
             "B": "comma, or dollar sign."
           },
           "answer": null,
@@ -2871,14 +2911,14 @@
         {
           "id": "bbpt3_Math_13",
           "num": 13,
-          "text": "—OOnneeee Which of the following expressions is(are) a factor of 3a² + 20x — 63? IL. 3a — 7",
+          "text": "—OOnneeee Which of the following expressions is(are) a factor of 3a? + 20x — 63? IL. 3a — 7",
           "passage": "",
           "choices": {
             "A": "Ionly",
             "B": "land",
             "C": "Neither I nor II"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2946,7 +2986,7 @@
             "A": "ake",
             "B": "12,000"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2963,7 +3003,7 @@
             "B": "f(x) = 60x +220",
             "C": "f(x) = 80x + 220"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2996,7 +3036,7 @@
             "C": "represented by",
             "D": "collected with"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3013,7 +3053,7 @@
             "C": "variable",
             "D": "dormant"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3030,7 +3070,7 @@
             "C": "confined to",
             "D": "repressed by"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3047,7 +3087,7 @@
             "C": "compelling",
             "D": "indecipherable"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3063,7 +3103,7 @@
             "B": "Imitated",
             "C": "Speculated"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3080,7 +3120,7 @@
             "C": "it with the fT",
             "D": "yaar predicts a profound change in society."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3095,7 +3135,7 @@
             "A": "It suggests that John longs to experience a larger life",
             "B": "outside the Florida woods."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3111,7 +3151,7 @@
             "B": "They studied how each cat physically interacted with its owner.",
             "C": "They tracked how each cat moved around the room."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3128,7 +3168,7 @@
             "C": "n each organisms",
             "D": "a relatively"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3144,7 +3184,7 @@
             "B": "It requires proper nourishment in order to thrive.",
             "C": "It perseveres despite challenging circumstances."
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3161,7 +3201,7 @@
             "C": "they held at the time of the election.",
             "D": "Subjects who voted in a given election held significantly more polarized"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3178,7 +3218,7 @@
             "C": "“Tl pay when I grow up—before",
             "D": "leave to look for work out on the other side"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3195,7 +3235,7 @@
             "C": "says of himself, “I will do such things— / What they are yet, I know not; but they",
             "D": "shall be / The terrors of the earth!”"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3212,7 +3252,7 @@
             "C": "information voters were.",
             "D": "vestigated a variety of factors"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3228,7 +3268,7 @@
             "B": "ELF3 enables A. thaliana to respond to increased temperatures.",
             "C": "temperatures of at least 22° Celsius are required for A. thaliana to flower."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3245,7 +3285,7 @@
             "C": "changes to the US tax code that result in capital expenditures on automation",
             "D": "that technology."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3261,7 +3301,7 @@
             "B": "Springs—to",
             "C": "Springs, to"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3277,7 +3317,7 @@
             "B": "nickname, however,",
             "C": "nickname; however,"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3293,7 +3333,7 @@
             "B": "varied, while",
             "C": "varied while"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3309,7 +3349,7 @@
             "B": "forged",
             "C": "and forging"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3325,7 +3365,7 @@
             "B": "continents; geological",
             "C": "continents. Geological"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3341,7 +3381,7 @@
             "B": "would survive",
             "C": "survives"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3357,7 +3397,7 @@
             "B": "with surface temperatures under 8,900°F.",
             "C": "While most of the stars within 10 parsecs of the Sun are classified as K, M, A, or"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3374,7 +3414,7 @@
             "C": "scholars as translators.",
             "D": "Writings from the Greek philosopher Aristotle and the Indian mathematician"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3391,7 +3431,7 @@
             "C": "Zhiming Yuan studied the physics behind the fact that by being pushed ina",
             "D": "forward direction by waves, ducklings save energy."
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3407,7 +3447,7 @@
             "B": "as kleptoparasitism.",
             "C": "In addition to snatching prey from the water with its hook-tipped bill, a"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3468,11 +3508,11 @@
         {
           "id": "bbpt4_Math_5",
           "num": 5,
-          "text": "eee eee For the quadratic function f, the table shows three values of x and their corresponding values of f(z). Which equation defines f? |® f(x) = 37+ 3x4 14 | f(x) =5a²+2+14 KO) f(z) =a² +5r+14 |",
+          "text": "eee eee For the quadratic function f, the table shows three values of x and their corresponding values of f(z). Which equation defines f? |® f(x) = 37+ 3x4 14 | f(x) =5a?+2+14 KO) f(z) =a? +5r+14 |",
           "passage": "",
           "choices": {
             "A": "f(x) = 37+ 3x4 14",
-            "B": "f(x) =5a²+2+14",
+            "B": "f(x) =5a?+2+14",
             "C": "f(x) =92?-2+14"
           },
           "answer": "B",
@@ -3485,7 +3525,7 @@
         {
           "id": "bbpt4_Math_6",
           "num": 6,
-          "text": "The function f is defined by f(x) = 241 | and f(a) = 10, where ais a constant. What is the value of a²",
+          "text": "The function f is defined by f(x) = 241 | and f(a) = 10, where ais a constant. What is the value of a?",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -3530,7 +3570,7 @@
             "A": "897",
             "B": "1,107"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt4",
@@ -3542,7 +3582,9 @@
           "num": 10,
           "text": "—OOnneeee The function P models the population, in thousands, of a certain city t years after 2005. According to the model, the population is predicted to increase by n% every 18 months. What is the value of n?",
           "passage": "",
-          "choices": {},
+          "choices": {
+            "A": "0.38"
+          },
           "answer": "A",
           "explanation": null,
           "domain": "math",
@@ -3579,7 +3621,7 @@
         {
           "id": "bbpt4_Math_13",
           "num": 13,
-          "text": "—OOnneeee The point (z, 53) is a solution to the system of inequalities in the xy-plane. Which of the following could be the value of x²",
+          "text": "—OOnneeee The point (z, 53) is a solution to the system of inequalities in the xy-plane. Which of the following could be the value of x?",
           "passage": "",
           "choices": {},
           "answer": "D",
@@ -3609,7 +3651,7 @@
         {
           "id": "bbpt4_Math_15",
           "num": 15,
-          "text": "tile The expression 4a² + ba — 45, where bis a constant, can be rewritten as (ha + k)(x + j), where h, k, and j are integer constants. Which of the following must be an integer?",
+          "text": "tile The expression 4a? + ba — 45, where bis a constant, can be rewritten as (ha + k)(x + j), where h, k, and j are integer constants. Which of the following must be an integer?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -3653,7 +3695,7 @@
         {
           "id": "bbpt4_Math_19",
           "num": 19,
-          "text": "—OOnneeee 57x² + (57b + a)a + ab=0 In the given equation, a and b are positive constants. The product of the solutions to the given equation is kab, where k is a constant. What is the value of k?",
+          "text": "—OOnneeee 57x? + (57b + a)a + ab=0 In the given equation, a and b are positive constants. The product of the solutions to the given equation is kab, where k is a constant. What is the value of k?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -3679,7 +3721,7 @@
         {
           "id": "bbpt4_Math_21",
           "num": 21,
-          "text": "—OOnneeee Two identical rectangular prisms each have a height of 90 centimeters (cm). The base of each prism is a square, and the surface area of each prism is K cm7. If the prisms are glued together along a square base, the resulting prism has a surface area of 2K cm². What is the side length, in cm, of each square base?",
+          "text": "—OOnneeee Two identical rectangular prisms each have a height of 90 centimeters (cm). The base of each prism is a square, and the surface area of each prism is K cm7. If the prisms are glued together along a square base, the resulting prism has a surface area of 2K cm?. What is the side length, in cm, of each square base?",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -3692,7 +3734,7 @@
         {
           "id": "bbpt4_Math_22",
           "num": 22,
-          "text": "—OOnneeee In the xy-plane, a parabola has vertex (9, —14) and intersects the z-axis at two points. If the equation of the parabola is written in the form y = ax² + bx + ¢, where a, 6, and c are constants, which of the following could be the value of",
+          "text": "—OOnneeee In the xy-plane, a parabola has vertex (9, —14) and intersects the z-axis at two points. If the equation of the parabola is written in the form y = ax? + bx + ¢, where a, 6, and c are constants, which of the following could be the value of",
           "passage": "",
           "choices": {
             "A": "-2",
@@ -3799,7 +3841,7 @@
           "text": "est Number of vier ar Which choice most effectively uses data from the graph to complete the text? oo @ Washington had between 600 and 800 organic a New York had fewer than 800 organic farms. | | © Wisconsin and Iowa each had between 1,200 and 1,400 organic farms. com 7 F RM ® Pennsylvania had more than 1,200 organic reduce environmental harm by rs made with synthetic materials. in the United States, but they have ment of Agriculture, in 2016",
           "passage": "US States with the Great Organic Farms i 2,800 2,600 FS 2,400 & 2,200 2,000 g 1,800 & 1,600 5 1,400 ‘5 1,200 5 1,000 £600 ra 400 A a oe & i Ya \\ O S re Se Organic farming is a method of growing food that tries to using natural forms of pest control and avoiding fertilize Organic farms are still a small fraction of the total farms been becoming more popular. According to the US Depart California had between 2,600 and 2,800 organic farms an",
           "choices": {},
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -3931,7 +3973,7 @@
             "B": "will study",
             "C": "was studying"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -3995,7 +4037,7 @@
             "B": "critic Stina Chyn claims",
             "C": "critic Stina Chyn, claims,"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -4101,7 +4143,7 @@
             "A": "20",
             "B": "202"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt5",
@@ -4190,7 +4232,7 @@
         {
           "id": "bbpt5_Math_9",
           "num": 9,
-          "text": "A solution to the given system of equations is (a, y). What is the greatest possible value of x²",
+          "text": "A solution to the given system of equations is (a, y). What is the greatest possible value of x?",
           "passage": "",
           "choices": {},
           "answer": "A",
@@ -4223,7 +4265,9 @@
           "num": 13,
           "text": "—OOnneeee The function f models the intensity of an X-ray beam, in number of particles in the X-ray beam, t millimeters below the surface of a sample of iron. According to the model, what is the estimated number of particles in the X-ray beam when it is at the surface of the sample of iron?",
           "passage": "",
-          "choices": {},
+          "choices": {
+            "A": "500"
+          },
           "answer": "D",
           "explanation": null,
           "domain": "math",
@@ -4260,7 +4304,7 @@
         {
           "id": "bbpt5_Math_18",
           "num": 18,
-          "text": "y = 4x e If you find more than one correct y= 2? —12 AE EEL TE, A solution to the given system of equations is (x, y), where x > 0. What is the value of x² e You can enter up to 5 characters for a positive answer and up to 6 characters (including the negative sign) for a [| negative answer. e If your answer is a fraction that doesn’t fit in the provided space, enter 4 ; : Answer Preview: the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter Show Keypad it by truncating or rounding at the fourth digit. e If your answer is a mixed number",
+          "text": "y = 4x e If you find more than one correct y= 2? —12 AE EEL TE, A solution to the given system of equations is (x, y), where x > 0. What is the value of x? e You can enter up to 5 characters for a positive answer and up to 6 characters (including the negative sign) for a [| negative answer. e If your answer is a fraction that doesn’t fit in the provided space, enter 4 ; : Answer Preview: the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter Show Keypad it by truncating or rounding at the fourth digit. e If your answer is a mixed number",
           "passage": "",
           "choices": {},
           "answer": "A",
@@ -4357,7 +4401,7 @@
           "text": "ma fa in rating for participants Which choice most effectively uses data from the table to in the control group complete the statement? 3.9 @) ranged from 5.0 to 92.00, indicating that well-being varied widely from participant to participant. were lower for two measures, with the rating for only one measure indicating greater well-being for 5.4 these participants. comes for patients taking ©) ranged from 3.9 to 46.00, with no rating indicating . Patients normally aren’t greater well-being in any measure for these a study to see if there participants. is measures to evaluate 1 each measure. Compared sroup, the mean ratings @) were higher for all three measures, indicating greater overall well-being for these participants.",
           "passage": "Mean Ratings for Patients after 21 Day Mean rating for participants Meg Measure aware of taking a placebo Symptom severit reduction uality of life improvement To test whether a medication is effective, scientists compare out it and patients taking a placebo (a medically inactive substance) told they’re receiving a placebo, but a research team conducted might be a medical benefit to telling them. The team used variot participants, with higher ratings indicating greater well-being it to the mean ratings after 21 days for participants in the control for participants who were aware of taking a placebo",
           "choices": {},
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt5",
@@ -4533,7 +4577,7 @@
             "A": "indiscriminate and",
             "B": "indiscriminate"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt5",
@@ -4706,9 +4750,11 @@
         {
           "id": "bbpt6_Math_11",
           "num": 11,
-          "text": "Seen ——————————— If 4V 2x = 16, what is the value of 6x²",
+          "text": "Seen ——————————— If 4V 2x = 16, what is the value of 6x?",
           "passage": "",
-          "choices": {},
+          "choices": {
+            "A": "24"
+          },
           "answer": "C",
           "explanation": null,
           "domain": "math",
@@ -4797,9 +4843,11 @@
         {
           "id": "bbpt6_Math_18",
           "num": 18,
-          "text": "SSF HP_v The positive number a is 2,241% of the sum of the positive numbers b and ¢, and b is 83% of c. What percent of b is a²",
+          "text": "SSF HP_v The positive number a is 2,241% of the sum of the positive numbers b and ¢, and b is 83% of c. What percent of b is a?",
           "passage": "",
-          "choices": {},
+          "choices": {
+            "A": "23.24%"
+          },
           "answer": "D",
           "explanation": null,
           "domain": "math",
@@ -4963,7 +5011,7 @@
           "text": "EE RM Which choice best describes data from the table that support Persad and her colleagues’ conclusion? hange in eee sed ® If baseline precipitation is somewhat concentrated, the amount of water SESEROn. being used for irrigation will increase 0.4% for surface water and 0.9% for groundwater, whereas the amount of water entering aquifers will increase 11.0% if baseline precipitation is evenly distributed. If baseline precipitation is somewhat concentrated, water use for irrigation will increase only slightly, whereas it will increase 9.0% for 19 surface water and 7.9% for groundwater if baseline precipitation is evenly distributed. otal annual senaill © If baseline precipitation is somewhat concentrated, the amount of water (s. University entering aquifers will increase 4.9%, while the amount being used for mathe irrigation will increase 0.4% for surface water and 0.9% for groundwater. sation > concluded (©) If baseline precipitation is somewhat concentrated, water use for higher irrigation will decline by a small amount, whereas it will increase 11.0% irrigation for surface water and 9.0% for groundwater if baseline precipitation is that evenly distributed.",
           "passage": "ee ee ee eee ee ne ee ee ee ee a ee eee ee ee ee Te ees Pee ee Concentration Increases as Climate Models Predict % change in % change in Baseline water surface water % C concentration of entering used for groun annual precipitation aquifers irrigation for} Precipitation is currently somewhat concentrated Precipitation is currently evenly 11.0 distributed Some climate models for the western United States predict that while t precipitation may remain unchanged from the present level, precipita become concentrated into fewer but more intense rain and snow even of Texas climate scientist Geeta Persad and her colleagues simulated h amount of water entering aquifers and the amount being used for irri; purposes would change if this were to occur. Persad and her colleague: that concentration of precipitation into fewer events would result in a number of dry days, triggering more irrigation, but that this change in output is highly sensitive to the baseline concentration of precipitation currently exists in an area.",
           "choices": {},
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -4996,7 +5044,7 @@
             "B": "epitomizes",
             "C": "was epitomizing"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5041,7 +5089,7 @@
             "A": "described, from hair to grass to sculptures",
             "B": "described—from hair to grass to sculptures,"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5056,7 +5104,7 @@
             "A": "Serra is intending",
             "B": "Serra, intending"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5215,7 +5263,7 @@
         {
           "id": "bbpt7_Math_7",
           "num": 7,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The number of raccoons in a 131-square-mile area is estimated to be 2,358. What is the estimated population density, in raccoons per square mile, of this area²",
+          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The number of raccoons in a 131-square-mile area is estimated to be 2,358. What is the estimated population density, in raccoons per square mile, of this area?",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -5244,7 +5292,7 @@
         {
           "id": "bbpt7_Math_9",
           "num": 9,
-          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 f (a) =a² + ba g(z) = 9x² — 272 Functions f and g are given, and in function f, b is a constant. If f(z) . g(x) = 9x4 — 26a3 — 3a, what is the value of b?",
+          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 f (a) =a? + ba g(z) = 9x? — 272 Functions f and g are given, and in function f, b is a constant. If f(z) . g(x) = 9x4 — 26a3 — 3a, what is the value of b?",
           "passage": "",
           "choices": {},
           "answer": "D",
@@ -5321,7 +5369,7 @@
             "B": "3z + sy = 18",
             "C": "i @) sx + 3y = 18"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5331,13 +5379,13 @@
         {
           "id": "bbpt7_Math_16",
           "num": 16,
-          "text": "3y = 4x +17 —3y = 9x — 23 The solution to the given system of equations is (x, y). What is the value of 39x²",
+          "text": "3y = 4x +17 —3y = 9x — 23 The solution to the given system of equations is (x, y). What is the value of 39x?",
           "passage": "",
           "choices": {
             "A": "-18",
             "B": "38"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5418,7 +5466,7 @@
             "A": "C(d) = 52d — 26",
             "B": "Cla) =s2d+78"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5458,8 +5506,11 @@
           "num": 1,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) prolong | rectify | (c) retain | (D) highlight |",
           "passage": "d ay At the turn of the twentieth century, E Black residents of Richmond, = Virginia, had few formal options for W banking and other financial services. — To__ this situation, Maggie Lena [ Walker chartered the St. Luke Penny Savings Bank in 1903. The bank went on to provide home loans and f savings opportunities to thousands ~ of Black families over the following f decades.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "prolong",
+            "D": "highlight"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5470,8 +5521,11 @@
           "num": 2,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) a haphazard | a contentious | (c) an ineffectual | (D) an arduous |",
           "passage": "d ay The creation of Lotte Reiniger’s 1926 E animated film The Adventures of = Prince Achmed was ____ process. W Over the course of three years, — Reiniger and her collaborators [ painstakingly made more than 250,000 individual images of hand- cut paper silhouettes and repeatedly f had to invent entirely new methods ~ and tools to create the special effects f Reiniger envisioned.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "a haphazard",
+            "D": "an arduous"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5482,8 +5536,11 @@
           "num": 3,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) demarcated from | reconstituted as | (c) conflated with | (D) derived from |",
           "passage": "d ay Diadromous fish migrate between E freshwater and marine biomes = during their life cycle. The W migration’s obligate nature is why — diadromous fish canbe __ those [ that are merely euryhaline (able to tolerate high salinity): the euryhaline blackchin tilapia can survive high f salinity, but its life cycle does not ~ involve relocation to a different f biome, as does that of the diadromous wild salmon. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "demarcated from",
+            "D": "derived from"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5494,8 +5551,11 @@
           "num": 4,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) desultory | spurious | (c) veritable | (D) notional |",
           "passage": "d ay One popular theory of the origin of the Moon, the “big whack,” posits = that a protoplanet called Theia W collided with Earth, flinging debris _ into orbit that eventually coalesced [ into the Moon. Until recently, Theia was__, but researcher Qian Yuan and colleagues now claim to have f identified pieces of the protoplanet ~ in the lowermost section of Earth’s f mantle.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "desultory",
+            "D": "notional"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5630,7 +5690,7 @@
             "B": "southern Uto-Aztecan tribes likely acquired maize at roughly the same time as",
             "C": "acquisition of the crop by the Uto-Aztecan tribes."
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5675,8 +5735,11 @@
           "num": 15,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) Smith: | (c) Smith | (D) smith, |",
           "passage": "d ay Nigerian American artist Toyin Ojih E Odutola uses black-ink pens to create = highly detailed drawings of human W figures. Her portrait of novelist Zadie oo is displayed in the National [ Portrait Gallery in London.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Smith:",
+            "D": "smith,"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5687,8 +5750,11 @@
           "num": 16,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) the world’s oldest parliaments include one which first met in 930 CE, Iceland’s. | Iceland’s parliament is one of the oldest in the world, first meeting in 930 CE. | (c) the first meeting of one of the oldest parliaments in the world, Iceland’s, was in (D) 930 CE was the year when Iceland’s parliament, one of the oldest parliaments in the world, first met.",
           "passage": "d ay A government body officially known E as the Althing, =",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "the world’s oldest parliaments include one which first met in 930 CE, Iceland’s.",
+            "D": "930 CE was the year when Iceland’s parliament, one of the oldest parliaments in"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5699,8 +5765,11 @@
           "num": 17,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) items managing | items, managing | (c) items; managing | (D) items. Managing |",
           "passage": "d ay As the fourteenth US librarian of E Congress, Carla Hayden has many = responsibilities. These include W overseeing the Library of Congress’s — collections, which boast more than [ 162 million __ the US Copyright Office, which registers copyright claims and advises Congress on f copyright law; and appointing the US ~ poet laureate. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "items managing",
+            "D": "items. Managing"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5711,8 +5780,11 @@
           "num": 18,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) supposed; a | supposed. A | (c) supposed a | (D) supposed, a |",
           "passage": "d ay Recently unearthed Neronian tools E in France dating to 54,000 years ago —_ and attributed to Homo sapiens may W provide evidence that interactions — between Neanderthals and modern [ humans occurred 10,000 years earlier than was previously finding that, if true, would overturn f current theories about H. sapiens ~ migration during the Upper f Paleolithic.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "supposed; a",
+            "D": "supposed, a"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5723,8 +5795,11 @@
           "num": 19,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) work, though, | work, though | (c) work; though, | (D) work, though; |",
           "passage": "d ay Digital artist Jung (Lulu) Chen E primarily uses a suite of software = tools to create illustrations for W children’s books. To manifest the oo warm and welcoming atmospheres [ that are asignatureofher__ she occasionally relies on more traditional art techniques, such as f painting with watercolors.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "work, though,",
+            "D": "work, though;"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5735,8 +5810,11 @@
           "num": 20,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) pristine, though | pristine, though; | (c) pristine; though | (D) pristine, though, |",
           "passage": "d ay Chondrites are stony meteorites that E are undifferentiated—that is, their = contents have not melted and W separated into distinct layers. They — are hardly___—_—s many chondrites [ experience aqueous alteration as a result of exposure to fluids, as well as fracturing, veining, and localized f melting due to collisions with other ~ objects. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "pristine, though",
+            "D": "pristine, though,"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5747,8 +5825,11 @@
           "num": 21,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) involved: | involved, | (c) involved | (D) involved; |",
           "passage": "d ay That the geographic center of North E America lay in the state of North = Dakota was conceded by all W establishing its precise coordinates oo proved more divisive. [",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "involved:",
+            "D": "involved;"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5759,8 +5840,11 @@
           "num": 22,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) in particular, | alternatively, | (c) by comparison, | (D) second of all, |",
           "passage": "d ay Following the American E Revolutionary War, North American = foodways underwent a radical W transformation, fueled in large part — by spiking consumer demand for [ certain grains. The cultivation, trade, and transportation of maize and wheat, __— reconfigured the f continent’s existing regional ~ foodways into a globally oriented f food system.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "in particular,",
+            "D": "second of all,"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5771,8 +5855,11 @@
           "num": 23,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) Specifically, | That said, | (c) For example, | (D) Moreover, |",
           "passage": "d ay When printing paper money for the E colony of Pennsylvania in the 1730s, = Benjamin Franklin—then a W Philadelphia shop owner—took steps — to combat the circulation of [ counterfeit notes, such as weaving blue threads and muscovite (a reflective mineral) into the paper he f used.___—_—s+he stamped the notes ~ with detailed imprints of sage leaves f that proved difficult for forgers to replicate. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Specifically,",
+            "D": "Moreover,"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5783,8 +5870,11 @@
           "num": 24,
           "text": "—S>————_—— SEES 1e student wants to identify what type of scientist Chaudhuri is. Which choice most fectively uses relevant information from the notes to accomplish this goal? (A) Chalk is a type of sedimentary rock. | Some scientists study shale, chalk, and sandstone. | (c) There are scientists who study sedimentary rocks. | (D) Chaudhuri is a sedimentologist. |",
           "passage": "d ay While researching a topic, a student E has taken the following notes: = e Angana Chaudhuri isa Tl scientist. ef e Chaudhuri studies = sedimentary rocks. I e Ascientist who studies sedimentary rocks is called a sedimentologist. f e Shale, chalk, and sandstone _ are examples of sedimentary rocks.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Chalk is a type of sedimentary rock.",
+            "D": "Chaudhuri is a sedimentologist."
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5795,8 +5885,11 @@
           "num": 25,
           "text": "—S>————_—— SEES .e student wants to indicate the year Yosemite Falls was completed. Which choice most fectively uses relevant information from the notes to accomplish this goal? (A) While living in California, Obata created black ink paintings. | Obata, a Japanese American artist, created a notable painting. | (c) Yosemite Falls was completed in 1930. | (D) Obata used a Japanese painting method called sumi-e. |",
           "passage": "d ay While researching a topic, a student E has taken the following notes: = ¢ Chiura Obata was a Japanese Tl American artist who lived in ef California. = ¢ Yosemite Falls is a notable I painting by Obata. e It uses a Japanese method of black ink painting called f sumi-e. _ ¢ This painting was completed in 1930.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "While living in California, Obata created black ink paintings.",
+            "D": "Obata used a Japanese painting method called sumi-e."
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5922,7 +6015,7 @@
             "B": "2. <75",
             "C": "25+10t < 75"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt8",
@@ -5982,7 +6075,7 @@
             "B": "190,955",
             "C": "310,800"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt8",
@@ -6074,11 +6167,11 @@
         {
           "id": "bbpt8_Math_19",
           "num": 19,
-          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 Which of the following expressions has a factor of x + 2b, where bis a positive integer constant? ® 3a² + Tx + 14b | © 3x² + 42x +14b | | () 327+ 49x + 14b |",
+          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 Which of the following expressions has a factor of x + 2b, where bis a positive integer constant? ® 3a? + Tx + 14b | © 3x? + 42x +14b | | () 327+ 49x + 14b |",
           "passage": "",
           "choices": {
-            "A": "3a² + Tx + 14b",
-            "B": "3x² + 42x +14b"
+            "A": "3a? + Tx + 14b",
+            "B": "3x? + 42x +14b"
           },
           "answer": "A",
           "explanation": null,
@@ -6094,8 +6187,11 @@
           "num": 1,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) indecipherable | ornamental | (c) obscure | (D) intricate |",
           "passage": "d ay In the Indigenous intercropping E system known as the Three Sisters, = maize, squash, and beans form an W _____ web of relations: maize _ provides the structure on which the [ bean vines grow; the squash vines cover the soil, discouraging competition from weeds; and the f beans aid their two “sisters” by ~ enriching the soil with essential f nitrogen.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "indecipherable",
+            "D": "intricate"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6106,8 +6202,11 @@
           "num": 2,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) restrained | inventive | (c) inexplicable | (D) mystifying |",
           "passage": "d ay For her 2021 art installation Anthem, E Wu Tsang joined forces with singer = and composer Beverly Glenn- W Copeland to produce a piece that — critics found truly___: they [ praised Tsang for creatively transforming a museum rotunda into a dynamic exhibit by projecting f filmed images of Glenn-Copeland ~ onto a massive 84-foot curtain and f filling the space with the sounds of his and other voices singing. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "restrained",
+            "D": "mystifying"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6118,8 +6217,11 @@
           "num": 3,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) disorienting | tenuous | (c) nuanced | (D) unoriginal |",
           "passage": "d ay The author’s claim about the E relationship between Neanderthals = and Homo sapiens is__, as it fails W to account for several recent — archaeological discoveries. To be [ convincing, his argument would need to address recent finds of additional hominid fossils, such as f the latest Denisovan specimens and ~ Homo longi. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "disorienting",
+            "D": "unoriginal"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6130,8 +6232,11 @@
           "num": 4,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) repudiates | proclaims | (c) foretells | (D) recants |",
           "passage": "d ay Seminole/Muscogee director Sterlin Harjo___ television’s tendency to = situate Native characters in the W distant past: this rejection is evident — in his series Reservation Dogs, which [ revolves around teenagers who dress in contemporary styles and whose dialogue is laced with current slang. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "repudiates",
+            "D": "recants"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6146,7 +6251,7 @@
             "A": "It suggests that John longs to experience a larger life",
             "B": "outside the Florida woods."
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6175,7 +6280,7 @@
           "text": "ea fa longing to Fe 7 Based on the text, how does the Lord Chancellor respond to the \\is hat high — “Who roar it was for @) He asks about the meaning of the crowd’s shouting, even were though he claims to know what the crowd wants. 1ed to know He indicates a desire to speak to the crowd, even though oreakfast- the crowd has asked to speak to the Sub-Warden. “I never sonra ions © He expresses sympathy for the crowd’s demands, even nee though the crowd’s shouting annoys him. 0) He describes the crowd as being united, even though the crowd clearly appears otherwise.",
           "passage": "The following text is adapted from Lewis Carroll’s 1889 sa Sylvie and Bruno. A crowd has gathered outside a room be the Warden, an official who reports to the Lord Chancello: One man, who was more excited than the rest, flung I into the air, and shouted (as well as I could make out) for the Sub-Warden?” Everybody roared, but whethe1 the Sub-Warden, or not, did not clearly appear: some shouting “Bread!” and some “Taxes!”, but no one seen what it was they really wanted. All this I saw from the open window of the Warden’s saloon, looking across the shoulder of the Lord Chanc “What can it all mean?” he kept repeating to himself. heard such shouting before—and at this time of the n And with such unanimity!”",
           "choices": {},
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6187,7 +6292,7 @@
           "text": "bested us 1 Probability Which choice best describes data in the graph that support Charles and Stephens’s claim? O) At each point on the political orientation scale, high-information voters were more likely than low-information voters to vote. Only low-information voters who identify as 6 7 independents had a voting probability below 50%. ntation /liberal; © The closer that low-information voters are to the it; ends of the political orientation scale, the more ynservative) likely they were to vote. (©) High-information voters were more likely to identify as strong Democrats or strong Republicans than low-information voters were. nvestigated a variety of factors rvey data that revealed whether igeable respondents are about voting is driven in part by lates—essentially, the more y are at evaluating whether y are to vote.",
           "passage": "Political Information, an. of Voting z~ (00 = 90 2 Od 2 Oa . Stitt 5 27D ia S 20 5 COE ae Ge) oe oo Voters’ political orie (1 = strong Democrat 4 = independe1 7 = strong Republican/c: B low information @ high information Economists Kerwin Kofi Charles and Melvin Stephens Jr. i that influence voter turnout in the United States. Using su respondents voted in national elections and how knowlec politics, Charles and Stephens claim that the likelihood of potential voters’ confidence in their assessments of candi informed voters are about politics, the more confident the candidates share their views, and thus the more likely the",
           "choices": {},
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6231,8 +6336,10 @@
           "num": 11,
           "text": "—S>————_—— SEES ase Years dl bs Which choice most effectively uses data from the table to complete the statement? -w video games | @) 1985-1989. | r example, only 14.22 SH y released in",
           "passage": "Video Game Availability by Initial Rele Percentage of games Ina recent study, researchers found that relatively fe released over the decades remain available today. Fc percent of games are still available that were initiall",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "2000-2004."
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6247,7 +6354,7 @@
             "A": "500 to 2,000 meters below the surface",
             "B": "250 to 500 meters below the surface"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6292,8 +6399,11 @@
           "num": 15,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) is studying | has studied | (c) study | (D) studies |",
           "passage": "d ay Interest in mechanotransduction, the E mechanism by which cells sense and = convert mechanical stimuli into W biochemical signals, is expanding — because of innovative work by [ biomedical scientists—many of whom, like neuroscience and biophysics expert Elba Serrano, f ____ this mechanism to better ~ understand how the body’s f neurological and biomechanical systems interact. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "is studying",
+            "D": "studies"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6304,8 +6414,12 @@
           "num": 16,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) food: | (C) food while | (D) food |",
           "passage": "d ay Researchers studying E magnetosensation have determined = why some soil-dwelling roundworms W in the Southern Hemisphere move in — the opposite direction of Earth’s [ magnetic field when searching for _____ in the Northern Hemisphere, the magnetic field points down, into f the ground, but in the Southern ~ Hemisphere, it points up, toward the f surface and away from worms’ food sources. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "food:",
+            "C": "food while",
+            "D": "food"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6316,8 +6430,11 @@
           "num": 17,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) emerged | emerged and | (c) emerged: | (D) emerged, |",
           "passage": "d ay As cheesemaking practices spread E throughout Europe and Asia during = and after the Neolithic, divergent W strategies for preserving milk — whereas rennet-coagulated [ cheesemaking became key to milk preservation in Europe and Southwest Asia, acid-heat f coagulation methods became ~ common among nomadic herding f populations of the northeastern Eurasian steppe. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "emerged",
+            "D": "emerged,"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6328,8 +6445,11 @@
           "num": 18,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) changes, including | changes would include | (c) changes included | (D) changes, include |",
           "passage": "d ay Walt Whitman’s Leaves of Grass first E appeared in 1855 as a slim collection = of twelve poems, but Whitman W would revise and expand it — substantially over the next four [ decades. These extensive __—ithe addition of hundreds of new poems, the removal of some existing ones, f and the insertion of prefatory ~ material, reflected the poet’s f evolving literary perspective and experience of the US Civil War. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "changes, including",
+            "D": "changes, include"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6340,8 +6460,11 @@
           "num": 19,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) works were | works, were | (c) works, | (D) works had been |",
           "passage": "d ay English poet and Shakespeare E contemporary John Donne’s_—— ~ much admired during his lifetime W (1572-1631) and in the decades that _ followed, had, at the time of their [ enthusiastic rediscovery by the early twentieth-century modernists, been essentially gathering dust for the f intervening 250 years. ~",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "works were",
+            "D": "works had been"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6353,8 +6476,8 @@
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) are |",
           "passage": "d ay Researchers studying the “terra-cotta E army,” the thousands of life-size = statues of warriors found interred W near the tomb of Emperor Qin Shi oo Huang of China, were shocked to [ realize that the shape of each statue’s ears, like the shape of each person’s ears, _———srunique. f",
           "choices": {
-            "A": "were",
-            "B": "(D) have been"
+            "A": "are",
+            "D": "have been"
           },
           "answer": "B",
           "explanation": null,
@@ -6367,8 +6490,11 @@
           "num": 21,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) For instance, | By contrast, | (c) Specifically, | (D) In conclusion, |",
           "passage": "d ay A firefly uses specialized muscles to E draw oxygen into its lower abdomen = through narrow tubes, triggering a W chemical reaction whereby the oo oxygen combines with chemicals in [ the firefly’s abdomen to produce a glow.____ when the firefly stops drawing in oxygen, the reaction— f and the glow—cease.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "For instance,",
+            "D": "In conclusion,"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6379,8 +6505,10 @@
           "num": 22,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) Additionally, | On the contrary, | (c) As a result, |",
           "passage": "d ay Upon first approaching artist Kurt E Wenner’s Dies Irae, a colorful scene = painted on the surface of a W cobblestone street in Mantua, Italy, one might assume a deep hole filled [ with life-sized, classically styled sculptures had opened up in the street.__—_—sréby expertly applying the f principles of perspective, Wenner ~ created merely the illusion of depth. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Additionally,"
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6482,7 +6610,7 @@
         {
           "id": "bbpt9_Math_3",
           "num": 3,
-          "text": "The table shows three values of z and their corresponding values of y for the equation y = 4(2)” + 3. IM the table, a is a constant. What is the value of a² eee es",
+          "text": "The table shows three values of z and their corresponding values of y for the equation y = 4(2)” + 3. IM the table, a is a constant. What is the value of a? eee es",
           "passage": "",
           "choices": {
             "A": "67",
@@ -6530,10 +6658,10 @@
           "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 Which expression is equivalent to See where x > 7?",
           "passage": "",
           "choices": {
-            "A": "8x²—32—14",
+            "A": "8x?—32—14",
             "B": "sei8e—77"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6592,7 +6720,9 @@
           "num": 12,
           "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 The positive number a is 230% of the number b, and a is 60% of the number c. If c is p% of b, which of the following is closest to the value of p?",
           "passage": "",
-          "choices": {},
+          "choices": {
+            "A": "138"
+          },
           "answer": "A",
           "explanation": null,
           "domain": "math",
@@ -6610,7 +6740,7 @@
             "B": "Increasing exponential",
             "C": "Increasing linear"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6681,7 +6811,7 @@
         {
           "id": "bbpt9_Math_19",
           "num": 19,
-          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 In the xy-plane, the graph of the equation y = —a² + 9a — 100 intersects the line y = cat exactly one point. What is the value of c?",
+          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 In the xy-plane, the graph of the equation y = —a? + 9a — 100 intersects the line y = cat exactly one point. What is the value of c?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -6701,7 +6831,7 @@
             "B": "The total number of cups of vegetable broth in the large jars",
             "C": "The total number of cups of vegetable broth in the small jars"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6713,7 +6843,9 @@
           "num": 21,
           "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 The area of a rectangular region is increasing at a rate of 250 square feet per hour. Which of the following is closest to this rate in square meters per minute? (Use 1 meter = 3.28 feet.)",
           "passage": "",
-          "choices": {},
+          "choices": {
+            "A": "0.39"
+          },
           "answer": "C",
           "explanation": null,
           "domain": "math",
@@ -6730,7 +6862,7 @@
             "A": "198",
             "B": "390"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6744,8 +6876,11 @@
           "num": 1,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) replicable | predetermined | (c) operative | (D) latent |",
           "passage": "d ay Within baleen whale species, some E individuals develop an accessory = spleen—a seemingly functionless W formation of splenetic tissue outside — the normal spleen. Given the [ formation’s greater prevalence among whales known to make deeper dives, some researchers f hypothesize thatitsroleisn’t___; ~ rather, the accessory spleen may f actively support diving mechanisms.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "replicable",
+            "D": "latent"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6756,8 +6891,11 @@
           "num": 2,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) unobtrusive | concealed | (c) approximate | (D) peripheral |",
           "passage": "d ay The province of Xoconochco was E situated on the Pacific coast, = hundreds of kilometers southeast of W Tenochtitlan, the capital of the Aztec — Empire. Because Xoconochco’s [ location within the empire was so ____, cacao and other trade goods produced there could reach the f capital only after a long overland ~ journey. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "unobtrusive",
+            "D": "peripheral"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6768,8 +6906,11 @@
           "num": 3,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) inconspicuousness | discretion | (c) ambiguity | (D) probability |",
           "passage": "d ay In 2016, Gabriela Gonzalez and team E announced that a chirping sound = captured by Laser Interferometer W Gravitational-Wave Observatory — antennas was direct evidence of [ gravitational waves, which skeptics had argued would be too faint for detection. Detailed statistical analysis f helped preclude claims of the event’s ~ ____, confirming the signal ata f confidence level of over 99%.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "inconspicuousness",
+            "D": "probability"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6780,8 +6921,10 @@
           "num": 4,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical and precise word or phrase? (A) sanguine | recalcitrant | (c) misanthropic |",
           "passage": "d ay Political blogs with conspicuous ideological alignments became an = integral component of US media in W the early 2000s. While some — commentators lauded this [ development, asserting that such blogs had a welcome transparency missing from traditional news, less f ___ observers countered that such ~ blogs tended to ideological extremes f that exacerbated political polarization to problematic levels. _",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "sanguine"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6827,10 +6970,10 @@
           "text": "—S>——_——— EEE ‘cording to the text, why was Wang and his team’s discovery of the Terropterus ushanensis fossil significant? (A) The fossil constitutes the first evidence found by scientists that mixopterids lived more than 400 million years ago. The fossil helps establish that mixopterids are more closely related to modern arachnids and horseshoe crabs than previously thought.",
           "passage": "For many years, the only existing oI] ofl fossil evidence of mixopterid eurypterids—an extinct family of = large aquatic arthropods known as mn sea scorpions and related to - modern arachnids and horseshoe crabs—came from four species living on the paleocontinent of ~ Laurussia. In a discovery that } expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus = xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.",
           "choices": {
-            "A": "The fossil helps establish a more accurate timeline of the evolution of",
-            "B": "existed outside the paleocontinent of Laurussia."
+            "A": "The fossil constitutes the first evidence found by scientists that mixopterids",
+            "D": "The fossil constitutes the first evidence found by scientists that mixopterids"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6859,8 +7002,8 @@
           "text": "—S>————_—— SEES ‘cording to the text, how did Richard Wagner achieve moments of extremely high lume in his operas? (A) By moving the performances of his operas from outdoor stages to indoor ones ] By increasing the number of musicians playing horns, trombones, and tubas in the orchestra",
           "passage": "d ed In the 1700s and 1800s, European E: composers experimented with v volume in their musical works. They ve did so by increasing the number of musicians playing in the orchestra. ; For example, in some of his operas, German composer Richard Wagner = added more horns, trombones, and tubas to the orchestra. With more instruments playing at the same — time, the orchestra could play - extremely loudly at key moments in li his operas. _",
           "choices": {
-            "A": "By building a concert hall whose shape would cause sounds to echo",
-            "B": "periods of time"
+            "A": "By moving the performances of his operas from outdoor stages to indoor ones",
+            "D": "By insisting that the singers undergo special training to sing for extended"
           },
           "answer": "A",
           "explanation": null,
@@ -6890,8 +7033,10 @@
           "num": 11,
           "text": "—S>————_—— SEES Al [a According to the table, in which year was the dolphin with the ID FB43 recorded with her calf?",
           "passage": "Recordings of Female Bottlenose Dolphins with Their Calves Dolphin ID Recording year FBO7 2012 FB25 1989 FB43 1992 FB79 2018 Ina study of bottlenose dolphins, biologist Laela S. S. and a team of researchers analyzed recordings of fe: bottlenose dolphins interacting with their calves.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "1999"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6919,8 +7064,11 @@
           "num": 13,
           "text": "—S>——— EEE hich choice most logically completes the text? (A) face-like stimuli are likely perceived as harmless by newborns of social species that practice parental care but as threatening by newborns of solitary species without parental care. researchers should not assume that an innate attraction to face-like stimuli is necessarily an adaptation related to social interaction or parental care. fe) researchers can assume that the attraction to face-like stimuli that is seen in social species that practice parental care is learned rather than innate. (D) newly hatched Testudo tortoises show a stronger preference for face-like stimuli than adult Testudo tortoises do.",
           "passage": "g sil Among social animals that care for Ww their young, such as chickens, _ macaque monkeys, and humans, newborns appear to show an innate attraction to faces and face- like stimuli. Elisabetta Versace and her colleagues used an image of three black dots arranged in the shape of eyes and a nose or mouth to test whether this trait also occurs in Testudo tortoises, which live alone and do not engage in parental care. They found that tortoise hatchlings showed a significant preference for the image, suggesting that",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "face-like stimuli are likely perceived as harmless by newborns of social",
+            "D": "newly hatched Testudo tortoises show a stronger preference for face-like"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6931,8 +7079,12 @@
           "num": 14,
           "text": "—S>————_—— SEES hich choice most logically completes the text? (A) could suggest that there are differences in cognitive ability among the monkeys even though such differences may not actually exist. are useful for identifying tasks that the monkeys lack the cognitive capacity to perform but not for identifying tasks that the monkeys can perform. (C) should not be taken as indicative of the cognitive abilities of any monkey species other than C. imitator. (D) reveal more about the monkeys’ cognitive abilities when solving artificial problems than when solving problems encountered in the wild.",
           "passage": "sg In a study of the cognitive abilities ~ of white-faced capuchin monkeys W (Cebus imitator), researchers neglected to control for the physical difficulty of the tasks they used to evaluate the monkeys. The cognitive abilities of monkeys given problems requiring little : dexterity, such as sliding a panel to retrieve food, were judged by the 7 same criteria as were those of ' monkeys given physically demanding problems, such as unscrewing a bottle and inserting a a straw. The results of the study, therefore,",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "could suggest that there are differences in cognitive ability among the",
+            "C": "should not be taken as indicative of the cognitive abilities of any monkey",
+            "D": "reveal more about the monkeys’ cognitive abilities when solving artificial"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6943,8 +7095,11 @@
           "num": 15,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) Gingerbread— | Gingerbread, | (c) Gingerbread | (D) Gingerbread: |",
           "passage": "d ay In crafting her fantasy fiction, E Nigerian-born British author Helen = Oyeyemi has drawn inspiration from W the classic nineteenth-century fairy — tales of the Brothers Grimm. Her [ 2014 novel Boy, Snow, Bird, for instance, is a complex retelling of the story of Snow White, while her 2019 f novel__ offers a delicious twist ~ on the classic tale of Hansel and f Gretel.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Gingerbread—",
+            "D": "Gingerbread:"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6955,8 +7110,11 @@
           "num": 16,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) compound, aluminum oxide | compound aluminum oxide, | (c) compound, aluminum oxide, | (D) compound aluminum oxide |",
           "passage": "d ay When external forces are applied to E common glass made from silicates, = energy builds up around minuscule W defects in the material, resulting in — fractures. Recently, engineer Erkka [ Frankberg of Tampere University in Finland used the chemical __to make a glassy solid that can f withstand higher strain than silicate ~ glass can before fracturing. f",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "compound, aluminum oxide",
+            "D": "compound aluminum oxide"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6967,8 +7125,11 @@
           "num": 17,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) equations, though: | equations, though, | (c) equations. Though, | (D) equations though |",
           "passage": "d ay In 1943, in the midst of World War II, E mathematics professor Grace Hopper = was recruited by the US military to W help the war effort by solving — complex equations. Hopper’s [ subsequent career would involve more thanjust___—sas.a pioneering computer programmer, Hopper f would help usher in the digital age. ~",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "equations, though:",
+            "D": "equations though"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6979,8 +7140,11 @@
           "num": 18,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) attests | has attested | (c) is attesting | (D) attest |",
           "passage": "d ay Increased gender diversity is E revitalizing the field of economics, = according to Harvard’s Claudia W Goldin. The trailblazing — accomplishments of Goldin, winner [ of the 2023 Nobel Prize in Economics for her work on women in the labor force, __ to the value of scholars f of diverse backgrounds in spurring ~ research into previously unexplored, f but vitally important, topics.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "attests",
+            "D": "attest"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6991,8 +7155,11 @@
           "num": 19,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) suggesting | suggested | (c) suggests | (D) has suggested |",
           "passage": "d ay Recent pollen analyses of the Aran E Islands have led some researchers to —_ propose that the now treeless islands W were once wooded. This hypothesis — ____ that certain trees, such as P. [ sylvestris, survived without interruption or human intervention throughout the Holocene cannot f stand, researchers Michael O’Connell ~ and Karen Molloy counter, unless f other explanations can first be ruled out. -",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "suggesting",
+            "D": "has suggested"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7003,8 +7170,11 @@
           "num": 20,
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) will reach | (c) had reached | (D) are reaching |",
           "passage": "d ay Atoms in a synchrotron, a type of E circular particle accelerator, travel = faster and faster until they a W desired energy level, at which point oo they are diverted to collide with a [ target, smashing the atoms.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "will reach",
+            "D": "are reaching"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7015,8 +7185,11 @@
           "num": 21,
           "text": "—_—S>——_——— EEE hich choice completes the text so that it conforms to the conventions of Standard iglish? (A) silica glass is at a significant disadvantage due to its more dispersed atomic arrangement: silica glass has a more dispersed atomic arrangement, resulting in a significant disadvantage: fe) a significant disadvantage of silica glass is that its atomic arrangement is more dispersed: (D) silica glass’s atomic arrangement is more dispersed, resulting in a significant disadvantage:",
           "passage": "= en Compared to that of alumina glass, Ww silica glass atoms are so far EI apart that they are unable to re-form — bonds after being separated.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "silica glass is at a significant disadvantage due to its more dispersed atomic",
+            "D": "silica glass’s atomic arrangement is more dispersed, resulting in a significant"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7027,8 +7200,11 @@
           "num": 22,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) Second, | Instead, | (c) Indeed, | (D) Nevertheless, |",
           "passage": "d ay With his room-sized installation E Unicorn/My Private Sky, Norwegian = artist Borre Sethre succeeds in W creating a whimsical yet perplexing — experience.___—_—swwhen visitors set [ foot inside the fantastically blue room and encounter the life-sized stuffed unicorn preening at the far f end of it, they are both dazzled and ~ confused—as if stepping into a f strange and enchanting new world.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Second,",
+            "D": "Nevertheless,"
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7039,8 +7215,11 @@
           "num": 23,
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) By contrast, | For example, | (c) That said, | (D) As such, |",
           "passage": "d ay Economist Elinor Ostrom’s studies of E communities around the world have —_ empirically demonstrated that W common pool resources, such as — grazing lands, can be sustainably [ managed by the people who use them (rather than through private entities or centralized governments). f _____ Ostrom’s work is a repudiation ~ of the “tragedy of the commons,” the f view that individuals will inevitably overexploit a finite shared resource _ if given unfettered access to it.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "By contrast,",
+            "D": "As such,"
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",

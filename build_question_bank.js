@@ -30,8 +30,10 @@ function parseChoicesFromText(text) {
     // Standard: A) text or A. text
     const stdM = line.match(/^[|[]?\s*([A-D])[.)\]]\s+(.+)/);
     if (stdM) { choices[stdM[1]] = cleanText(stdM[2]); continue; }
+    // Parenthesized: (A) text or (A) text
+    const parenM = line.match(/^[|[]?\s*\(([A-D])\)\s*(.+)/);
+    if (parenM) { choices[parenM[1]] = cleanText(parenM[2]); continue; }
     // Symbol choices: @, ®, © with optional ) and required space after
-    // Matches: "| @ text", "@) text", "® text", "| ® (x-4) |"
     const symM = line.match(/^[|[]?\s*[@\u00ae\u00a9][)\]]?\s+(.+)/);
     if (symM) {
       const parts = symM[1].split(/\s*[|]\s*/).map(p => cleanText(p)).filter(p => p.length > 1);
