@@ -228,7 +228,7 @@ function loadTests() {
       html += '</div></div>';
     });
     // PDF-only tests (not yet parsed)
-    data.pdfTests.forEach(function(t) {
+    (data.pdfTests || []).forEach(function(t) {
       html += '<div class="test-card" style="opacity:.6">' +
         '<h3>&#128196; ' + t.label.replace(/Digital SAT /i,'').slice(0,30) + '</h3>' +
         '<p style="color:var(--muted)">Parsing...</p>' +
