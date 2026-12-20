@@ -216,14 +216,16 @@ function loadTests() {
     var grid = document.getElementById('testGrid');
     if (!grid) return;
     var html = '';
-    // Built-in parsed tests
     data.tests.forEach(function(t) {
       html += '<div class="test-card">' +
-        '<h3>&#128218; ' + t.testId.toUpperCase().replace('BBPT','BBPT #') + '</h3>' +
-        '<p>' + t.totalQ + ' questions parsed</p>' +
+        '<h3>&#128218; ' + t.label + '</h3>' +
+        '<p style="color:var(--muted);font-size:11px;margin-bottom:8px">' + t.totalQ + ' questions</p>' +
         '<div class="section-btns">';
       t.modules.forEach(function(m) {
-        html += '<button class="section-btn" onclick="startTest(\'' + t.testId + '\',\'' + m + '\')">' + m + '</button>';
+        var icon = m === 'Math' ? '&#128290;' : '&#128214;';
+        var label = t.moduleLabels ? t.moduleLabels[m] : m;
+        html += '<button class="section-btn" onclick="startTest(\'' + t.testId + '\',\'' + m + '\')">'
+          + icon + ' ' + label + '</button>';
       });
       html += '</div></div>';
     });
@@ -263,10 +265,11 @@ function startTest(testId, section) {
 
 function renderTestView() {
   var mc = document.getElementById('mainContent');
+  var sectionLabel = currentSection === 'RW' ? 'Reading & Writing' : 'Math';
   mc.innerHTML =
     '<div class="test-header">' +
     '<div>' +
-    '<div class="test-title">&#128218; ' + currentTest.toUpperCase().replace('BBPT','BBPT #') + ' &mdash; ' + currentSection + '</div>' +
+    '<div class="test-title">&#128218; Practice Test ' + currentTest.replace('bbpt','') + ' &mdash; ' + sectionLabel + '</div>' +
     '<div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>' +
     '</div>' +
     '<div style="display:flex;align-items:center;gap:16px">' +
@@ -440,7 +443,9 @@ function finishTest() {
     scoreHtml = '<div class="score-big">' + answered + '</div><div class="score-label">questions answered of ' + total + '</div>';
   }
 
+  var sectionLabel = currentSection === 'RW' ? 'Reading & Writing' : 'Math';
   mc.innerHTML = '<div class="score-banner">' + scoreHtml +
+    '<div style="font-size:13px;color:var(--muted);margin-top:8px">Practice Test ' + currentTest.replace('bbpt','') + ' &mdash; ' + sectionLabel + '</div>' +
     '<div style="display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap">' +
     '<button class="btn-secondary" onclick="reviewAnswers()">&#128269; Review Answers</button>' +
     '<button class="btn-secondary" onclick="showHome()">&#8962; Back to Tests</button>' +

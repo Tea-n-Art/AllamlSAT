@@ -209,11 +209,23 @@ app.get('/sitemap.xml', (req, res) => {
 app.get('/', (req, res) => { res.set('Cache-Control', 'no-cache'); res.sendFile(path.join(__dirname, 'public', 'index.html')); });
 
 app.get('/tests', (req, res) => {
-  const tests = Object.keys(_questionBank).map(testId => {
+  const tests = Object.keys(_questionBank).sort((a, b) => {
+    return parseInt(a.replace('bbpt','')) - parseInt(b.replace('bbpt',''));
+  }).map(testId => {
     const t = _questionBank[testId];
+    const num = t.testNum || parseInt(testId.replace('bbpt',''));
     const modules = Object.keys(t.modules);
     const totalQ = modules.reduce((s, m) => s + t.modules[m].length, 0);
-    return { testId, modules, totalQ };
+    return {
+      testId,
+      label: 'Practice Test ' + num,
+      modules,
+      moduleLabels: {
+        'Math': 'Math (' + (t.modules['Math'] ? t.modules['Math'].length : 0) + ' questions)',
+        'RW': 'Reading & Writing (' + (t.modules['RW'] ? t.modules['RW'].length : 0) + ' questions)'
+      },
+      totalQ
+    };
   });
   res.json({ tests, bankReady: _bankReady });
 });

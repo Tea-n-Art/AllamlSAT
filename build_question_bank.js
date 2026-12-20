@@ -30,10 +30,15 @@ function parseChoicesFromText(text) {
     // Standard: A) text
     const stdM = line.match(/^[|[]?\s*([A-D])[.)\]]\s+(.+)/);
     if (stdM) { choices[stdM[1]] = cleanText(stdM[2]); continue; }
-    // Symbol: @) ®) ©)
+    // Symbol with possible inline second choice: "@) preventable | undeniable"
+    // Split on " | " to get multiple choices from one line
     const symM = line.match(/^[|[]?\s*[@\u00ae\u00a9][)\]]\s*(.+)/);
-    if (symM) { symChoices.push(cleanText(symM[1])); continue; }
-    // Lone choice continuation (e.g. "undeniable |" after @) line)
+    if (symM) {
+      const parts = symM[1].split(/\s*[|]\s*/).map(p => cleanText(p)).filter(p => p.length > 1);
+      parts.forEach(p => symChoices.push(p));
+      continue;
+    }
+    // Lone choice continuation
     if (symChoices.length > 0 && symChoices.length < 4 && /^[a-z]/.test(line) && line.length < 60) {
       symChoices.push(cleanText(line));
     }
@@ -83,11 +88,14 @@ function parseQuestions(text, testId, section) {
       const stemLines = [];
       for (const line of rightLines) {
         if (NOISE_LINE.test(line)) continue;
-        if (/^[=£\d%\s]+$/.test(line)) continue; // header noise like "= a x 6 98%"
-        if (/^\d{1,2}\s*[|[]/.test(line)) continue; // question number
+        if (/^[=\u00a3\d%\s\u00a9\u00ae@x&:£.\-]+$/.test(line)) continue; // header noise
+        if (/^\d{1,2}\s*[|[]/.test(line)) continue;
         if (/Mark for Review/i.test(line)) continue;
         if (/Question\s+\d+\s+of\s+\d+/i.test(line)) continue;
-        if (/^[@\u00ae\u00a9][)\]]/.test(line) || /^[A-D][)\]]/.test(line)) break; // choices start
+        if (/^[@\u00ae\u00a9][)\]]/.test(line) || /^[A-D][)\]]/.test(line)) break;
+        // Skip lines that are mostly symbols/noise
+        const clean = line.replace(/[^a-zA-Z\s]/g, '').trim();
+        if (clean.length < 4) continue;
         stemLines.push(line);
       }
       stem = stemLines.join(' ').replace(/\s+/g, ' ').trim();
