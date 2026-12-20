@@ -7,7 +7,7 @@
         {
           "id": "bbpt1_Math_2",
           "num": 2,
-          "text": "Which expression is equivalent to x? + 3a — 40?",
+          "text": "Which expression is equivalent to x² + 3a — 40?",
           "passage": "",
           "choices": {
             "A": "(e-4)(e +10)",
@@ -25,12 +25,12 @@
         {
           "id": "bbpt1_Math_3",
           "num": 3,
-          "text": "What is the area of a rectangle with a length of 17 centimeters (cm) and a width of 7 cm?",
+          "text": "What is the area of a rectangle with a length of 17 centimeters (cm) and a width of 7 cm²",
           "passage": "",
           "choices": {
-            "A": "24 cm?",
-            "B": "19cm\"",
-            "C": "576 cm?"
+            "A": "24 cm²",
+            "B": "19cm²",
+            "C": "576 cm²"
           },
           "answer": null,
           "explanation": null,
@@ -108,11 +108,11 @@
         {
           "id": "bbpt1_Math_8",
           "num": 8,
-          "text": "For the function f, for each increase in the value of x by c, where cis a positive constant, the value of f(z) increases by a factor of 27. Which of the following equivalent forms of the function f displays 4 as a coefficient of x?",
+          "text": "For the function f, for each increase in the value of x by c, where cis a positive constant, the value of f(z) increases by a factor of 27. Which of the following equivalent forms of the function f displays 4 as a coefficient of x²",
           "passage": "",
           "choices": {
             "A": "f(w) = 48(3)?",
-            "B": "f(a) = 48(3°)*",
+            "B": "f(a) = 48(3ˣ)*",
             "C": "sla) = 48(9)*"
           },
           "answer": null,
@@ -726,7 +726,7 @@
             "A": "8%",
             "B": "186"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -807,7 +807,7 @@
             "A": "wm",
             "B": "12,000 )"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -892,7 +892,7 @@
         {
           "id": "bbpt10_Math_18",
           "num": 18,
-          "text": "THIS IS A PRACTICE TEST , ote r y+12 y(x—8) 2 Which expression is equivalent to ==> + aay (a) zyty+4 aw y—16x2y+64ry x?y—82y+r—8 (c) xy’?+13ay—8y x?y—82ry (0) ry? +13ay—8y a y—1627y+64ay",
+          "text": "THIS IS A PRACTICE TEST , ote r y+12 y(x—8) 2 Which expression is equivalent to ==> + aay (a) zyty+4 aw y—16x2y+64ry x²y—82y+r—8 (c) xy’?+13ay—8y x²y—82ry (0) ry? +13ay—8y a y—1627y+64ay",
           "passage": "",
           "choices": {},
           "answer": "A",
@@ -960,7 +960,7 @@
             "A": "1.07",
             "B": "1.7"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -1053,7 +1053,7 @@
             "A": "It makes an assertion that the next sentence then expands on.",
             "B": "sentence."
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1183,7 +1183,7 @@
           "choices": {
             "A": "They’re"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1290,7 +1290,7 @@
             "A": "Similarly,",
             "D": "Increasingly,"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1408,7 +1408,7 @@
             "A": "3,026 ®",
             "B": "8,026 Bp)"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1496,7 +1496,7 @@
             "A": "ww",
             "B": "i imc"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1512,7 +1512,7 @@
             "A": "4% \\®",
             "B": "4 le"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1540,7 +1540,7 @@
         {
           "id": "bbpt11_Math_14",
           "num": 14,
-          "text": "In a scale model of an office building, a length of 1 inch is equivalent to a length of a feet in the actual office building. If a length in the actual office building measures x feet, which expression represents the corresponding length, in inches, in the model in terms of x? [® wits le",
+          "text": "In a scale model of an office building, a length of 1 inch is equivalent to a length of a feet in the actual office building. If a length in the actual office building measures x feet, which expression represents the corresponding length, in inches, in the model in terms of x² [® wits le",
           "passage": "",
           "choices": {
             "A": "wits le",
@@ -1650,7 +1650,7 @@
           "text": "Which choice completes the text with the most logical and precise word or phrase? (@) replicate | ay | critique | By (©) import | ey | 0) suppress | Oy",
           "passage": "Although the government of the Soviet Union attempted to___— Georgi Vladimov’s novel Faithful Ruslan, copies 0 of the book circulated in secret among readers in several parts of the country.",
           "choices": {},
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt11",
@@ -1681,7 +1681,7 @@
             "A": "tangential",
             "B": "ay"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt11",
@@ -1724,11 +1724,11 @@
         {
           "id": "bbpt11_RW_7",
           "num": 7,
-          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely 0 disagree about the answer to which question about the portion of the Mount McRae Shale rock-core corresponding to 2.5 Ga? @ Does the increase in Mo in that portion suggest that atmospheric oxygen @ levels were not negligible before 2.5 Ga? Is the increase in Mo in that portion indicative of an increase in vo atmospheric oxygen dating to the same time? © Is the increase in Mo in that portion attributable to oxidative weathering @ of the material found in that portion? ® Did chemically analyzing bulk samples lead to a false impression that S there is an increase in Mo in that portion?",
+          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely 0 disagree about the answer to which question about the portion of the Mount McRae Shale rock-core corresponding to 2.5 Ga² @ Does the increase in Mo in that portion suggest that atmospheric oxygen @ levels were not negligible before 2.5 Ga² Is the increase in Mo in that portion indicative of an increase in vo atmospheric oxygen dating to the same time? © Is the increase in Mo in that portion attributable to oxidative weathering @ of the material found in that portion? ® Did chemically analyzing bulk samples lead to a false impression that S there is an increase in Mo in that portion?",
           "passage": "Text 1 Chemically analyzing bulk rock-core samples from Australia’s Mount McRae Shale, Ariel Anbar et al. found a transient but significant increase in molybdenum (Mo) at a point corresponding to roughly 2.5 billion years ago (Ga). On Earth, Mo is released mainly through oxidative weathering of minerals; Anbar et al. therefore concluded that atmospheric oxygen briefly increased 2.5 Ga, then returned to its earlier negligible level. Text 2 Sarah Slotznick et al. reexamined the Mount McRae Shale core. Since chemically analyzing bulk samples can occlude contextual details, Slotznick et al. also employed high- resolution microscopy, which revealed volcanic debris—a known Mo host—around 2.5 Ga and microfractures in the surrounding matrix. The researchers assert that fluid could have reached the debris through the microfractures and initiated oxidative weathering long after debris deposition.",
           "choices": {
             "A": "Does the increase in Mo in that portion suggest that atmospheric oxygen @",
-            "B": "levels were not negligible before 2.5 Ga?",
+            "B": "levels were not negligible before 2.5 Ga²",
             "C": "atmospheric oxygen dating to the same time?",
             "D": "Is the increase in Mo in that portion attributable to oxidative weathering @"
           },
@@ -2084,7 +2084,7 @@
         {
           "id": "bbpt2_Math_2",
           "num": 2,
-          "text": "Which expression is equivalent to 11a? — 5a*?",
+          "text": "Which expression is equivalent to 11a² — 5a*?",
           "passage": "",
           "choices": {
             "A": "o'",
@@ -2255,7 +2255,7 @@
         {
           "id": "bbpt2_Math_22",
           "num": 22,
-          "text": "f(x) =az?+42+¢ In the given quadratic function, a and c are constants. The graph of y = f(z) in the xy- plane is a parabola that opens upward and has a vertex at the point (h, k), where h and k are constants. If k < 0 and f(—9) = f(3), which of the following must be true? | @ Ionly | | II only | | © landu |",
+          "text": "f(x) =az²+42+¢ In the given quadratic function, a and c are constants. The graph of y = f(z) in the xy- plane is a parabola that opens upward and has a vertex at the point (h, k), where h and k are constants. If k < 0 and f(—9) = f(3), which of the following must be true? | @ Ionly | | II only | | © landu |",
           "passage": "",
           "choices": {
             "A": "Ionly",
@@ -2807,7 +2807,7 @@
         {
           "id": "bbpt3_Math_5",
           "num": 5,
-          "text": "—OOnneeee Which expression is equivalent to (m*4q*z-1) (mq®z’), where m, q, and z are positive? | oO) m'g%2-3 | | m°qoz? |",
+          "text": "—OOnneeee Which expression is equivalent to (m*4q*z-1) (mq®z’), where m, q, and z are positive? | oO) m'g%2-3 | | m°qoz² |",
           "passage": "",
           "choices": {
             "A": "mg8z",
@@ -2836,7 +2836,7 @@
         {
           "id": "bbpt3_Math_7",
           "num": 7,
-          "text": "—OOnneeee The graphs of the given equations in the xy-plane intersect at the point (z, y). What is a possible value of x?",
+          "text": "—OOnneeee The graphs of the given equations in the xy-plane intersect at the point (z, y). What is a possible value of x²",
           "passage": "",
           "choices": {
             "A": "Mark for Review"
@@ -2882,10 +2882,10 @@
         {
           "id": "bbpt3_Math_11",
           "num": 11,
-          "text": "¢ If you find more than one correct answer, enter only one answer. x e You can enter up to 5 characters for a positive s answer and up to 6 characters (including the negative sign) for a negative answer. ¢ If your answer is a fraction that doesn’t fit in the 110° provided space, enter the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter it by truncating or rounding at the fourth digit. ¢ If your answer is a mixed number (such as 34 ) or it as oar improper fraction (7/2) or its Note: Figure not drawn to scale. decimal equivalent (3.5). © Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x? comma, or dollar sign. Examples [|",
+          "text": "¢ If you find more than one correct answer, enter only one answer. x e You can enter up to 5 characters for a positive s answer and up to 6 characters (including the negative sign) for a negative answer. ¢ If your answer is a fraction that doesn’t fit in the 110° provided space, enter the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter it by truncating or rounding at the fourth digit. ¢ If your answer is a mixed number (such as 34 ) or it as oar improper fraction (7/2) or its Note: Figure not drawn to scale. decimal equivalent (3.5). © Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x² comma, or dollar sign. Examples [|",
           "passage": "",
           "choices": {
-            "A": "Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x?",
+            "A": "Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x²",
             "B": "comma, or dollar sign."
           },
           "answer": null,
@@ -2911,7 +2911,7 @@
         {
           "id": "bbpt3_Math_13",
           "num": 13,
-          "text": "—OOnneeee Which of the following expressions is(are) a factor of 3a? + 20x — 63? IL. 3a — 7",
+          "text": "—OOnneeee Which of the following expressions is(are) a factor of 3a² + 20x — 63? IL. 3a — 7",
           "passage": "",
           "choices": {
             "A": "Ionly",
@@ -3508,11 +3508,11 @@
         {
           "id": "bbpt4_Math_5",
           "num": 5,
-          "text": "eee eee For the quadratic function f, the table shows three values of x and their corresponding values of f(z). Which equation defines f? |® f(x) = 37+ 3x4 14 | f(x) =5a?+2+14 KO) f(z) =a? +5r+14 |",
+          "text": "eee eee For the quadratic function f, the table shows three values of x and their corresponding values of f(z). Which equation defines f? |® f(x) = 37+ 3x4 14 | f(x) =5a²+2+14 KO) f(z) =a² +5r+14 |",
           "passage": "",
           "choices": {
             "A": "f(x) = 37+ 3x4 14",
-            "B": "f(x) =5a?+2+14",
+            "B": "f(x) =5a²+2+14",
             "C": "f(x) =92?-2+14"
           },
           "answer": "B",
@@ -3525,7 +3525,7 @@
         {
           "id": "bbpt4_Math_6",
           "num": 6,
-          "text": "The function f is defined by f(x) = 241 | and f(a) = 10, where ais a constant. What is the value of a?",
+          "text": "The function f is defined by f(x) = 241 | and f(a) = 10, where ais a constant. What is the value of a²",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -3570,7 +3570,7 @@
             "A": "897",
             "B": "1,107"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt4",
@@ -3621,7 +3621,7 @@
         {
           "id": "bbpt4_Math_13",
           "num": 13,
-          "text": "—OOnneeee The point (z, 53) is a solution to the system of inequalities in the xy-plane. Which of the following could be the value of x?",
+          "text": "—OOnneeee The point (z, 53) is a solution to the system of inequalities in the xy-plane. Which of the following could be the value of x²",
           "passage": "",
           "choices": {},
           "answer": "D",
@@ -3651,7 +3651,7 @@
         {
           "id": "bbpt4_Math_15",
           "num": 15,
-          "text": "tile The expression 4a? + ba — 45, where bis a constant, can be rewritten as (ha + k)(x + j), where h, k, and j are integer constants. Which of the following must be an integer?",
+          "text": "tile The expression 4a² + ba — 45, where bis a constant, can be rewritten as (ha + k)(x + j), where h, k, and j are integer constants. Which of the following must be an integer?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -3695,7 +3695,7 @@
         {
           "id": "bbpt4_Math_19",
           "num": 19,
-          "text": "—OOnneeee 57x? + (57b + a)a + ab=0 In the given equation, a and b are positive constants. The product of the solutions to the given equation is kab, where k is a constant. What is the value of k?",
+          "text": "—OOnneeee 57x² + (57b + a)a + ab=0 In the given equation, a and b are positive constants. The product of the solutions to the given equation is kab, where k is a constant. What is the value of k?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -3721,7 +3721,7 @@
         {
           "id": "bbpt4_Math_21",
           "num": 21,
-          "text": "—OOnneeee Two identical rectangular prisms each have a height of 90 centimeters (cm). The base of each prism is a square, and the surface area of each prism is K cm7. If the prisms are glued together along a square base, the resulting prism has a surface area of 2K cm?. What is the side length, in cm, of each square base?",
+          "text": "—OOnneeee Two identical rectangular prisms each have a height of 90 centimeters (cm). The base of each prism is a square, and the surface area of each prism is K cm7. If the prisms are glued together along a square base, the resulting prism has a surface area of 2K cm². What is the side length, in cm, of each square base?",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -3734,7 +3734,7 @@
         {
           "id": "bbpt4_Math_22",
           "num": 22,
-          "text": "—OOnneeee In the xy-plane, a parabola has vertex (9, —14) and intersects the z-axis at two points. If the equation of the parabola is written in the form y = ax? + bx + ¢, where a, 6, and c are constants, which of the following could be the value of",
+          "text": "—OOnneeee In the xy-plane, a parabola has vertex (9, —14) and intersects the z-axis at two points. If the equation of the parabola is written in the form y = ax² + bx + ¢, where a, 6, and c are constants, which of the following could be the value of",
           "passage": "",
           "choices": {
             "A": "-2",
@@ -3841,7 +3841,7 @@
           "text": "est Number of vier ar Which choice most effectively uses data from the graph to complete the text? oo @ Washington had between 600 and 800 organic a New York had fewer than 800 organic farms. | | © Wisconsin and Iowa each had between 1,200 and 1,400 organic farms. com 7 F RM ® Pennsylvania had more than 1,200 organic reduce environmental harm by rs made with synthetic materials. in the United States, but they have ment of Agriculture, in 2016",
           "passage": "US States with the Great Organic Farms i 2,800 2,600 FS 2,400 & 2,200 2,000 g 1,800 & 1,600 5 1,400 ‘5 1,200 5 1,000 £600 ra 400 A a oe & i Ya \\ O S re Se Organic farming is a method of growing food that tries to using natural forms of pest control and avoiding fertilize Organic farms are still a small fraction of the total farms been becoming more popular. According to the US Depart California had between 2,600 and 2,800 organic farms an",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -3973,7 +3973,7 @@
             "B": "will study",
             "C": "was studying"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -4037,7 +4037,7 @@
             "B": "critic Stina Chyn claims",
             "C": "critic Stina Chyn, claims,"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -4143,7 +4143,7 @@
             "A": "20",
             "B": "202"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt5",
@@ -4232,7 +4232,7 @@
         {
           "id": "bbpt5_Math_9",
           "num": 9,
-          "text": "A solution to the given system of equations is (a, y). What is the greatest possible value of x?",
+          "text": "A solution to the given system of equations is (a, y). What is the greatest possible value of x²",
           "passage": "",
           "choices": {},
           "answer": "A",
@@ -4304,7 +4304,7 @@
         {
           "id": "bbpt5_Math_18",
           "num": 18,
-          "text": "y = 4x e If you find more than one correct y= 2? —12 AE EEL TE, A solution to the given system of equations is (x, y), where x > 0. What is the value of x? e You can enter up to 5 characters for a positive answer and up to 6 characters (including the negative sign) for a [| negative answer. e If your answer is a fraction that doesn’t fit in the provided space, enter 4 ; : Answer Preview: the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter Show Keypad it by truncating or rounding at the fourth digit. e If your answer is a mixed number",
+          "text": "y = 4x e If you find more than one correct y= 2? —12 AE EEL TE, A solution to the given system of equations is (x, y), where x > 0. What is the value of x² e You can enter up to 5 characters for a positive answer and up to 6 characters (including the negative sign) for a [| negative answer. e If your answer is a fraction that doesn’t fit in the provided space, enter 4 ; : Answer Preview: the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter Show Keypad it by truncating or rounding at the fourth digit. e If your answer is a mixed number",
           "passage": "",
           "choices": {},
           "answer": "A",
@@ -4401,7 +4401,7 @@
           "text": "ma fa in rating for participants Which choice most effectively uses data from the table to in the control group complete the statement? 3.9 @) ranged from 5.0 to 92.00, indicating that well-being varied widely from participant to participant. were lower for two measures, with the rating for only one measure indicating greater well-being for 5.4 these participants. comes for patients taking ©) ranged from 3.9 to 46.00, with no rating indicating . Patients normally aren’t greater well-being in any measure for these a study to see if there participants. is measures to evaluate 1 each measure. Compared sroup, the mean ratings @) were higher for all three measures, indicating greater overall well-being for these participants.",
           "passage": "Mean Ratings for Patients after 21 Day Mean rating for participants Meg Measure aware of taking a placebo Symptom severit reduction uality of life improvement To test whether a medication is effective, scientists compare out it and patients taking a placebo (a medically inactive substance) told they’re receiving a placebo, but a research team conducted might be a medical benefit to telling them. The team used variot participants, with higher ratings indicating greater well-being it to the mean ratings after 21 days for participants in the control for participants who were aware of taking a placebo",
           "choices": {},
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt5",
@@ -4577,7 +4577,7 @@
             "A": "indiscriminate and",
             "B": "indiscriminate"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt5",
@@ -4750,7 +4750,7 @@
         {
           "id": "bbpt6_Math_11",
           "num": 11,
-          "text": "Seen ——————————— If 4V 2x = 16, what is the value of 6x?",
+          "text": "Seen ——————————— If 4V 2x = 16, what is the value of 6x²",
           "passage": "",
           "choices": {
             "A": "24"
@@ -4843,7 +4843,7 @@
         {
           "id": "bbpt6_Math_18",
           "num": 18,
-          "text": "SSF HP_v The positive number a is 2,241% of the sum of the positive numbers b and ¢, and b is 83% of c. What percent of b is a?",
+          "text": "SSF HP_v The positive number a is 2,241% of the sum of the positive numbers b and ¢, and b is 83% of c. What percent of b is a²",
           "passage": "",
           "choices": {
             "A": "23.24%"
@@ -5011,7 +5011,7 @@
           "text": "EE RM Which choice best describes data from the table that support Persad and her colleagues’ conclusion? hange in eee sed ® If baseline precipitation is somewhat concentrated, the amount of water SESEROn. being used for irrigation will increase 0.4% for surface water and 0.9% for groundwater, whereas the amount of water entering aquifers will increase 11.0% if baseline precipitation is evenly distributed. If baseline precipitation is somewhat concentrated, water use for irrigation will increase only slightly, whereas it will increase 9.0% for 19 surface water and 7.9% for groundwater if baseline precipitation is evenly distributed. otal annual senaill © If baseline precipitation is somewhat concentrated, the amount of water (s. University entering aquifers will increase 4.9%, while the amount being used for mathe irrigation will increase 0.4% for surface water and 0.9% for groundwater. sation > concluded (©) If baseline precipitation is somewhat concentrated, water use for higher irrigation will decline by a small amount, whereas it will increase 11.0% irrigation for surface water and 9.0% for groundwater if baseline precipitation is that evenly distributed.",
           "passage": "ee ee ee eee ee ne ee ee ee ee a ee eee ee ee ee Te ees Pee ee Concentration Increases as Climate Models Predict % change in % change in Baseline water surface water % C concentration of entering used for groun annual precipitation aquifers irrigation for} Precipitation is currently somewhat concentrated Precipitation is currently evenly 11.0 distributed Some climate models for the western United States predict that while t precipitation may remain unchanged from the present level, precipita become concentrated into fewer but more intense rain and snow even of Texas climate scientist Geeta Persad and her colleagues simulated h amount of water entering aquifers and the amount being used for irri; purposes would change if this were to occur. Persad and her colleague: that concentration of precipitation into fewer events would result in a number of dry days, triggering more irrigation, but that this change in output is highly sensitive to the baseline concentration of precipitation currently exists in an area.",
           "choices": {},
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5044,7 +5044,7 @@
             "B": "epitomizes",
             "C": "was epitomizing"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5089,7 +5089,7 @@
             "A": "described, from hair to grass to sculptures",
             "B": "described—from hair to grass to sculptures,"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5104,7 +5104,7 @@
             "A": "Serra is intending",
             "B": "Serra, intending"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5263,7 +5263,7 @@
         {
           "id": "bbpt7_Math_7",
           "num": 7,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The number of raccoons in a 131-square-mile area is estimated to be 2,358. What is the estimated population density, in raccoons per square mile, of this area?",
+          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The number of raccoons in a 131-square-mile area is estimated to be 2,358. What is the estimated population density, in raccoons per square mile, of this area²",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -5292,7 +5292,7 @@
         {
           "id": "bbpt7_Math_9",
           "num": 9,
-          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 f (a) =a? + ba g(z) = 9x? — 272 Functions f and g are given, and in function f, b is a constant. If f(z) . g(x) = 9x4 — 26a3 — 3a, what is the value of b?",
+          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 f (a) =a² + ba g(z) = 9x² — 272 Functions f and g are given, and in function f, b is a constant. If f(z) . g(x) = 9x4 — 26a3 — 3a, what is the value of b?",
           "passage": "",
           "choices": {},
           "answer": "D",
@@ -5369,7 +5369,7 @@
             "B": "3z + sy = 18",
             "C": "i @) sx + 3y = 18"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5379,13 +5379,13 @@
         {
           "id": "bbpt7_Math_16",
           "num": 16,
-          "text": "3y = 4x +17 —3y = 9x — 23 The solution to the given system of equations is (x, y). What is the value of 39x?",
+          "text": "3y = 4x +17 —3y = 9x — 23 The solution to the given system of equations is (x, y). What is the value of 39x²",
           "passage": "",
           "choices": {
             "A": "-18",
             "B": "38"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5466,7 +5466,7 @@
             "A": "C(d) = 52d — 26",
             "B": "Cla) =s2d+78"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5510,7 +5510,7 @@
             "A": "prolong",
             "D": "highlight"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5540,7 +5540,7 @@
             "A": "demarcated from",
             "D": "derived from"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5690,7 +5690,7 @@
             "B": "southern Uto-Aztecan tribes likely acquired maize at roughly the same time as",
             "C": "acquisition of the crop by the Uto-Aztecan tribes."
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5769,7 +5769,7 @@
             "A": "items managing",
             "D": "items. Managing"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5784,7 +5784,7 @@
             "A": "supposed; a",
             "D": "supposed, a"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5829,7 +5829,7 @@
             "A": "involved:",
             "D": "involved;"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5844,7 +5844,7 @@
             "A": "in particular,",
             "D": "second of all,"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5859,7 +5859,7 @@
             "A": "Specifically,",
             "D": "Moreover,"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5889,7 +5889,7 @@
             "A": "While living in California, Obata created black ink paintings.",
             "D": "Obata used a Japanese painting method called sumi-e."
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -6015,7 +6015,7 @@
             "B": "2. <75",
             "C": "25+10t < 75"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt8",
@@ -6075,7 +6075,7 @@
             "B": "190,955",
             "C": "310,800"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt8",
@@ -6167,11 +6167,11 @@
         {
           "id": "bbpt8_Math_19",
           "num": 19,
-          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 Which of the following expressions has a factor of x + 2b, where bis a positive integer constant? ® 3a? + Tx + 14b | © 3x? + 42x +14b | | () 327+ 49x + 14b |",
+          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 Which of the following expressions has a factor of x + 2b, where bis a positive integer constant? ® 3a² + Tx + 14b | © 3x² + 42x +14b | | () 327+ 49x + 14b |",
           "passage": "",
           "choices": {
-            "A": "3a? + Tx + 14b",
-            "B": "3x? + 42x +14b"
+            "A": "3a² + Tx + 14b",
+            "B": "3x² + 42x +14b"
           },
           "answer": "A",
           "explanation": null,
@@ -6191,7 +6191,7 @@
             "A": "indecipherable",
             "D": "intricate"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6221,7 +6221,7 @@
             "A": "disorienting",
             "D": "unoriginal"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6251,7 +6251,7 @@
             "A": "It suggests that John longs to experience a larger life",
             "B": "outside the Florida woods."
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6280,7 +6280,7 @@
           "text": "ea fa longing to Fe 7 Based on the text, how does the Lord Chancellor respond to the \\is hat high — “Who roar it was for @) He asks about the meaning of the crowd’s shouting, even were though he claims to know what the crowd wants. 1ed to know He indicates a desire to speak to the crowd, even though oreakfast- the crowd has asked to speak to the Sub-Warden. “I never sonra ions © He expresses sympathy for the crowd’s demands, even nee though the crowd’s shouting annoys him. 0) He describes the crowd as being united, even though the crowd clearly appears otherwise.",
           "passage": "The following text is adapted from Lewis Carroll’s 1889 sa Sylvie and Bruno. A crowd has gathered outside a room be the Warden, an official who reports to the Lord Chancello: One man, who was more excited than the rest, flung I into the air, and shouted (as well as I could make out) for the Sub-Warden?” Everybody roared, but whethe1 the Sub-Warden, or not, did not clearly appear: some shouting “Bread!” and some “Taxes!”, but no one seen what it was they really wanted. All this I saw from the open window of the Warden’s saloon, looking across the shoulder of the Lord Chanc “What can it all mean?” he kept repeating to himself. heard such shouting before—and at this time of the n And with such unanimity!”",
           "choices": {},
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6292,7 +6292,7 @@
           "text": "bested us 1 Probability Which choice best describes data in the graph that support Charles and Stephens’s claim? O) At each point on the political orientation scale, high-information voters were more likely than low-information voters to vote. Only low-information voters who identify as 6 7 independents had a voting probability below 50%. ntation /liberal; © The closer that low-information voters are to the it; ends of the political orientation scale, the more ynservative) likely they were to vote. (©) High-information voters were more likely to identify as strong Democrats or strong Republicans than low-information voters were. nvestigated a variety of factors rvey data that revealed whether igeable respondents are about voting is driven in part by lates—essentially, the more y are at evaluating whether y are to vote.",
           "passage": "Political Information, an. of Voting z~ (00 = 90 2 Od 2 Oa . Stitt 5 27D ia S 20 5 COE ae Ge) oe oo Voters’ political orie (1 = strong Democrat 4 = independe1 7 = strong Republican/c: B low information @ high information Economists Kerwin Kofi Charles and Melvin Stephens Jr. i that influence voter turnout in the United States. Using su respondents voted in national elections and how knowlec politics, Charles and Stephens claim that the likelihood of potential voters’ confidence in their assessments of candi informed voters are about politics, the more confident the candidates share their views, and thus the more likely the",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6339,7 +6339,7 @@
           "choices": {
             "A": "2000-2004."
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6354,7 +6354,7 @@
             "A": "500 to 2,000 meters below the surface",
             "B": "250 to 500 meters below the surface"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6403,7 +6403,7 @@
             "A": "is studying",
             "D": "studies"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6434,7 +6434,7 @@
             "A": "emerged",
             "D": "emerged,"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6479,7 +6479,7 @@
             "A": "are",
             "D": "have been"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6494,7 +6494,7 @@
             "A": "For instance,",
             "D": "In conclusion,"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6610,7 +6610,7 @@
         {
           "id": "bbpt9_Math_3",
           "num": 3,
-          "text": "The table shows three values of z and their corresponding values of y for the equation y = 4(2)” + 3. IM the table, a is a constant. What is the value of a? eee es",
+          "text": "The table shows three values of z and their corresponding values of y for the equation y = 4(2)” + 3. IM the table, a is a constant. What is the value of a² eee es",
           "passage": "",
           "choices": {
             "A": "67",
@@ -6658,10 +6658,10 @@
           "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 Which expression is equivalent to See where x > 7?",
           "passage": "",
           "choices": {
-            "A": "8x?—32—14",
+            "A": "8x²—32—14",
             "B": "sei8e—77"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6740,7 +6740,7 @@
             "B": "Increasing exponential",
             "C": "Increasing linear"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6811,7 +6811,7 @@
         {
           "id": "bbpt9_Math_19",
           "num": 19,
-          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 In the xy-plane, the graph of the equation y = —a? + 9a — 100 intersects the line y = cat exactly one point. What is the value of c?",
+          "text": "——————=========«=&*=&&====_—<e_S—S[[[—————————————————————a—X—\"=======[==“4 In the xy-plane, the graph of the equation y = —a² + 9a — 100 intersects the line y = cat exactly one point. What is the value of c?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -6831,7 +6831,7 @@
             "B": "The total number of cups of vegetable broth in the large jars",
             "C": "The total number of cups of vegetable broth in the small jars"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6862,7 +6862,7 @@
             "A": "198",
             "B": "390"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6880,7 +6880,7 @@
             "A": "replicable",
             "D": "latent"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6895,7 +6895,7 @@
             "A": "unobtrusive",
             "D": "peripheral"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6910,7 +6910,7 @@
             "A": "inconspicuousness",
             "D": "probability"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6924,7 +6924,7 @@
           "choices": {
             "A": "sanguine"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7036,7 +7036,7 @@
           "choices": {
             "A": "1999"
           },
-          "answer": "D",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7099,7 +7099,7 @@
             "A": "Gingerbread—",
             "D": "Gingerbread:"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7129,7 +7129,7 @@
             "A": "equations, though:",
             "D": "equations though"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7159,7 +7159,7 @@
             "A": "suggesting",
             "D": "has suggested"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7189,7 +7189,7 @@
             "A": "silica glass is at a significant disadvantage due to its more dispersed atomic",
             "D": "silica glass’s atomic arrangement is more dispersed, resulting in a significant"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7204,7 +7204,7 @@
             "A": "Second,",
             "D": "Nevertheless,"
           },
-          "answer": "C",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7219,7 +7219,7 @@
             "A": "By contrast,",
             "D": "As such,"
           },
-          "answer": "B",
+          "answer": null,
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
