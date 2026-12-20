@@ -117,23 +117,29 @@ function parseQuestions(text, testId, section) {
       choices = parseChoicesFromText(rightText);
 
     } else {
-      // Single-column format (Math, or old RW without column split)
+      // Single-column format (Math)
       const lines = page.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
-      const stemLines = [], passageLines = [];
-      let inStem = false;
+      const stemLines = [];
+      let choiceSection = false;
+
       for (const line of lines) {
         if (NOISE_LINE.test(line)) continue;
         if (/^\d+\s*---/.test(line)) continue;
-        if (/College Bored/i.test(line)) continue;
         if (/Question\s+\d+\s+of\s+\d+/i.test(line)) continue;
-        if (/^\d{1,2}\s*[|[]/.test(line)) continue;
+        if (/^\d{1,2}\s*[|[]/.test(line)) continue; // question number line
         if (/Mark for Review/i.test(line)) continue;
-        if (/^[@\u00ae\u00a9][)\]]/.test(line) || /^[A-D][)\]]/.test(line)) { inStem = true; continue; }
-        if (/^Which\s|^What\s|^According\s|^Based\s|^How\s/i.test(line)) inStem = true;
-        if (inStem) stemLines.push(line); else passageLines.push(line);
+        // Detect start of choices
+        if (/^[|[]?\s*[@\u00ae\u00a9][)\]]/.test(line) || /^[|[]?\s*[A-D][)\]]\s+\S/.test(line)) {
+          choiceSection = true;
+        }
+        if (!choiceSection) stemLines.push(line);
       }
-      passage = passageLines.join(' ').replace(/\s+/g, ' ').trim();
-      stem = stemLines.join(' ').replace(/\s+/g, ' ').trim();
+
+      stem = stemLines
+        .filter(l => !/^[=\u00a3\d%\s\u00a9\u00ae@x&:.\-]+$/.test(l))
+        .filter(l => { const c = l.replace(/[^a-zA-Z\s]/g,'').trim(); return c.length >= 4; })
+        .join(' ').replace(/\s+/g,' ').trim();
+
       choices = parseChoicesFromText(page);
     }
 

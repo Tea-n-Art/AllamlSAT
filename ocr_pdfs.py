@@ -55,8 +55,10 @@ for pdf_path in pdfs:
             right_text = ocr_image(right_img, psm=6)
             page_text = f'--- LEFT ---\n{left_text}\n--- RIGHT ---\n{right_text}'
         else:
-            # Single column (Math, answer keys)
-            page_text = ocr_image(img, psm=6)
+            # Single column (Math, answer keys) - crop top 18% to remove toolbar
+            top_crop = int(h * 0.18)
+            cropped = img.crop((0, top_crop, w, h))
+            page_text = ocr_image(cropped, psm=6)
 
         pages_text.append(f'--- PAGE {i} ---\n{page_text}')
         print(f'  page {i}/{len(doc)-1}', end='\r', flush=True)
