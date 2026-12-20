@@ -194,6 +194,7 @@ var flagged = new Set();
 var timerInterval = null;
 var timeLeft = 0;
 var reviewMode = false;
+var explainMode = false; // show answer indicators after clicking Explain
 var chatOpen = false;
 
 // ── Home ───────────────────────────────────────────────────────────────────
@@ -341,17 +342,22 @@ function renderQuestion() {
   var letters = Object.keys(q.choices || {}).sort();
   letters.forEach(function(letter) {
     var cls = 'choice';
-    if (reviewMode) {
-      if (letter === q.answer) cls += ' correct';
-      else if (letter === chosen && chosen !== q.answer) cls += ' incorrect';
+    var indicator = '';
+    if (reviewMode || explainMode) {
+      if (q.answer && letter === q.answer) {
+        cls += ' correct';
+        indicator = ' <span style="color:var(--green);font-weight:700">&#10003;</span>';
+      } else if (letter === chosen && q.answer && chosen !== q.answer) {
+        cls += ' incorrect';
+        indicator = ' <span style="color:var(--red);font-weight:700">&#10007;</span>';
+      }
     } else if (letter === chosen) {
       cls += ' selected';
     }
-    // Clean OCR artifacts from choice text
     var choiceText = (q.choices[letter] || '').replace(/[|\[\]]/g, '').replace(/\s+/g, ' ').trim();
     choicesHtml += '<button class="' + cls + '" onclick="selectChoice(\'' + q.id + '\',\'' + letter + '\')">' +
       '<span class="choice-letter">' + letter + '</span>' +
-      '<span>' + choiceText + '</span>' +
+      '<span>' + choiceText + indicator + '</span>' +
       '</button>';
   });
 
@@ -405,8 +411,8 @@ function toggleFlag(qId) {
   renderQuestion();
 }
 
-function nextQ() { if (currentQ < currentQuestions.length - 1) { currentQ++; renderQuestion(); } }
-function prevQ() { if (currentQ > 0) { currentQ--; renderQuestion(); } }
+function nextQ() { if (currentQ < currentQuestions.length - 1) { currentQ++; explainMode = false; renderQuestion(); } }
+function prevQ() { if (currentQ > 0) { currentQ--; explainMode = false; renderQuestion(); } }
 
 function showQMap() {
   var mc = document.getElementById('qMapContainer');
@@ -430,6 +436,7 @@ function hideQMap() {
 
 function jumpTo(idx) {
   currentQ = idx;
+  explainMode = false;
   hideQMap();
   renderQuestion();
 }
@@ -509,6 +516,11 @@ function toggleChat() {
     if (!document.getElementById('chatMessages').children.length) {
       appendMsg('ai', 'Hi! I\'m your SAT AI Tutor. I can help with strategies, explain question types, and walk through solutions.\n\nTry asking:\n- "How do I approach Words in Context?"\n- "Explain the quadratic formula"\n- "What are the best strategies for Math?"');
     }
+    // Scroll to bottom to show latest message
+    setTimeout(function() {
+      var msgs = document.getElementById('chatMessages');
+      msgs.scrollTop = msgs.scrollHeight;
+    }, 100);
     document.getElementById('chatInput').focus();
   } else {
     panel.classList.add('hidden');
@@ -522,7 +534,8 @@ function appendMsg(role, text) {
   div.className = 'msg ' + role;
   div.textContent = text;
   msgs.appendChild(div);
-  msgs.scrollTop = msgs.scrollHeight;
+  // Auto-scroll to latest message
+  setTimeout(function() { msgs.scrollTop = msgs.scrollHeight; }, 50);
 }
 
 function sendChat() {
@@ -566,6 +579,10 @@ function askHint(qId) {
   var q = currentQuestions.find(function(x){return x.id === qId;});
   if (!q) return;
   var chosen = answers[q.id];
+
+  // Reveal answer indicators on choices
+  explainMode = true;
+  renderQuestion();
 
   // Build message based on what we know
   var msg;
