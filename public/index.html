@@ -294,47 +294,40 @@ function renderQuestion() {
   var isFlagged = flagged.has(q.id);
   var chosen = answers[q.id] || null;
 
-  // Detect if question has a passage (long text before the actual question)
-  var hasPassage = q.text.length > 300;
-  var passageText = '';
-  var questionText = q.text;
-  if (hasPassage) {
-    // Split at the last sentence that ends with '?' or looks like a question stem
-    var splitIdx = q.text.lastIndexOf('\n');
-    if (splitIdx > 100) {
-      passageText = q.text.slice(0, splitIdx).trim();
-      questionText = q.text.slice(splitIdx).trim();
-    }
-  }
-
   var choicesHtml = '';
   var letters = Object.keys(q.choices || {}).sort();
   letters.forEach(function(letter) {
     var cls = 'choice';
     if (reviewMode) {
-      if (letter === q.correct) cls += ' correct';
-      else if (letter === chosen && chosen !== q.correct) cls += ' incorrect';
+      if (letter === q.answer) cls += ' correct';
+      else if (letter === chosen && chosen !== q.answer) cls += ' incorrect';
     } else if (letter === chosen) {
       cls += ' selected';
     }
+    // Clean OCR artifacts from choice text
+    var choiceText = (q.choices[letter] || '').replace(/[|\[\]]/g, '').replace(/\s+/g, ' ').trim();
     choicesHtml += '<button class="' + cls + '" onclick="selectChoice(\'' + q.id + '\',\'' + letter + '\')">' +
       '<span class="choice-letter">' + letter + '</span>' +
-      '<span>' + (q.choices[letter] || '') + '</span>' +
+      '<span>' + choiceText + '</span>' +
       '</button>';
   });
 
   var html = '<div class="question-area">';
-  if (hasPassage && passageText) {
-    html += '<div class="passage-pane"><div style="font-size:11px;color:var(--muted);margin-bottom:8px;font-weight:600">PASSAGE</div>' + passageText.replace(/\n/g,'<br>') + '</div>';
+  // Show passage pane if question has a passage field
+  var passageContent = q.passage || (q.text && q.text.length > 300 ? q.text : '');
+  var questionText = q.passage ? q.text : (q.text.length > 300 ? '' : q.text);
+  if (!questionText && q.passage) questionText = q.text;
+  if (passageContent) {
+    html += '<div class="passage-pane"><div style="font-size:11px;color:var(--muted);margin-bottom:8px;font-weight:600">PASSAGE</div>' + passageContent.replace(/\n/g,'<br>') + '</div>';
   }
   html += '<div class="question-pane">' +
     '<div class="question-num">Question ' + (currentQ + 1) + ' of ' + total + '</div>' +
-    '<div class="question-text">' + questionText.replace(/\n/g,'<br>') + '</div>' +
+    '<div class="question-text">' + (questionText || q.text).replace(/\n/g,'<br>') + '</div>' +
     '<div class="choices">' + choicesHtml + '</div>';
 
-  if (reviewMode && q.correct) {
+  if (reviewMode && q.answer) {
     html += '<div class="card" style="margin-top:0;background:rgba(34,197,94,.05);border-color:rgba(34,197,94,.3)">' +
-      '<div style="font-size:12px;font-weight:700;color:var(--green);margin-bottom:6px">&#10003; Correct Answer: ' + q.correct + '</div>' +
+      '<div style="font-size:12px;font-weight:700;color:var(--green);margin-bottom:6px">&#10003; Correct Answer: ' + q.answer + '</div>' +
       '<div style="font-size:13px;color:var(--muted)">' + (q.explanation || 'No explanation available for this question.') + '</div>' +
       '<button class="action-btn secondary" style="margin-top:10px;font-size:12px" onclick="askHint(\'' + q.id + '\')">&#129302; Ask AI Tutor</button>' +
       '</div>';

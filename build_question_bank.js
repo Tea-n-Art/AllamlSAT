@@ -18,96 +18,121 @@ if (!fs.existsSync(OCR_DIR)) {
 // ── Parse questions from OCR text ────────────────────────────────────────────
 function parseQuestions(text, testId, section) {
   const questions = [];
-  const pages = text.split(/--- PAGE \d+ ---/);
+  const pages = text.split('--- PAGE ');
 
   for (let pageIdx = 0; pageIdx < pages.length; pageIdx++) {
     const page = pages[pageIdx];
-    const lines = page.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
 
-    // Question number appears as "N | " or "N |" at start of a line
-    // e.g. "2 | A Mark for Review" or "12 | [JQ] Mark for Review"
+    // Get question number from footer "Question N of 22/27" or from "N |" at line start
     let qNum = null;
-    for (const line of lines) {
-      const m = line.match(/^(\d{1,2})\s*[|\[]/);
-      if (m) { qNum = parseInt(m[1]); break; }
-      // Also handle "Question N of 22" footer format
-      const footerM = line.match(/Question\s+(\d{1,2})\s+of\s+(?:22|27)/i);
-      if (footerM) { qNum = parseInt(footerM[1]); break; }
+    const footerM = page.match(/Question\s+(\d{1,2})\s+of\s+(?:22|27)/i);
+    if (footerM) qNum = parseInt(footerM[1]);
+    if (!qNum) {
+      const lineM = page.match(/(?:^|\n)\s*(\d{1,2})\s*[|[]/m);
+      if (lineM) qNum = parseInt(lineM[1]);
     }
     if (!qNum || qNum < 1 || qNum > 44) continue;
 
-    // Find "Mark for Review" line — question text starts after it
-    const markIdx = lines.findIndex(l => /mark for review/i.test(l));
-    const startIdx = markIdx >= 0 ? markIdx + 1 : 0;
-
-    // OCR maps choice letters to symbols:
-    // A -> @)  B -> ®  or (B)  C -> ©  D -> ®  or @)
-    // Also standard: A) B) C) D)  or  | @) text |
-    const choicePatterns = [
-      // Standard: "A) text" or "A. text"
-      { re: /^([A-D])[.)\]]\s+(.+)/, letter: m => m[1], text: m => m[2] },
-      // OCR artifact: "| @) text |" -> A
-      { re: /^[|\[]?\s*@\)\s*(.+?)\s*[|\]]?$/, letter: () => 'A', text: m => m[1] },
-      // OCR artifact: "| ® text |" -> B (first ®)
-      { re: /^[|\[]?\s*®\)\s*(.+?)\s*[|\]]?$/, letter: () => 'B', text: m => m[1] },
-      // OCR artifact: "| © text |" -> C
-      { re: /^[|\[]?\s*©\)\s*(.+?)\s*[|\]]?$/, letter: () => 'C', text: m => m[1] },
-    ];
-
+    // OCR choice symbols: @) = A, ®) = B, ©) = C, ®) = D (second ®)
+    // Also standard A) B) C) D) or | A) text |
+    // Extract all choices from the full page text
     const choices = {};
-    const choiceLineIdxs = [];
-    for (let i = startIdx; i < lines.length; i++) {
-      for (const pat of choicePatterns) {
-        const m = lines[i].match(pat.re);
-        if (m) {
-          const letter = pat.letter(m);
-          // For ® which maps to both B and D, use order
-          const finalLetter = (letter === 'B' && choices['B']) ? 'D' : letter;
-          choices[finalLetter] = pat.text(m).trim();
-          choiceLineIdxs.push(i);
-          break;
-        }
-      }
+    // Standard letter choices
+    const stdRe = /(?:^|\n|[|[])\s*([A-D])[.)\]]\s+([^\n@®©|[\]]{3,80})/g;
+    let m;
+    while ((m = stdRe.exec(page)) !== null) {
+      if (!choices[m[1]]) choices[m[1]] = m[2].trim();
+    }
+    // OCR symbol choices — extract in order of appearance
+    const symRe = /[|[]?\s*(@|\u00ae|\u00a9)\)\s*([^\n@®©|[\]]{3,80})/g;
+    const symChoices = [];
+    while ((m = symRe.exec(page)) !== null) {
+      symChoices.push(m[2].replace(/[|[\]]+$/, '').trim());
+    }
+    // Map symbols to A/B/C/D in order if standard choices not found
+    if (Object.keys(choices).length < 2 && symChoices.length >= 2) {
+      ['A','B','C','D'].forEach((l, i) => { if (symChoices[i]) choices[l] = symChoices[i]; });
     }
 
-    // Question text: between Mark for Review and first choice line
-    const firstChoiceLineIdx = choiceLineIdxs.length > 0 ? choiceLineIdxs[0] : lines.length;
-    const qLines = lines.slice(startIdx, firstChoiceLineIdx).filter(l =>
-      !/^(Directions|Calculator|Reference|More|Bluebook|College Bored|Section|Module|\d+%|Student-produced|Answer Preview)/i.test(l) &&
-      !/^[|\[]?\s*[@®©]\)/.test(l)
-    );
-    const qText = qLines.join(' ').replace(/\s+/g, ' ').trim();
+    // Find the question stem — look for common SAT question patterns
+    const stemPatterns = [
+      /Which choice completes the text[^?]*\?/i,
+      /Which choice most logically[^?]*\?/i,
+      /Which choice best[^?]*\?/i,
+      /Which finding[^?]*\?/i,
+      /Which quotation[^?]*\?/i,
+      /Which sentence[^?]*\?/i,
+      /Which revision[^?]*\?/i,
+      /Which transition[^?]*\?/i,
+      /What is the[^?]*\?/i,
+      /What does[^?]*\?/i,
+      /According to[^?]*\?/i,
+      /Based on[^?]*\?/i,
+    ];
+    let stem = '';
+    for (const pat of stemPatterns) {
+      const sm = page.match(pat);
+      if (sm) { stem = sm[0].trim(); break; }
+    }
 
-    if (qText.length > 5 && Object.keys(choices).length >= 2) {
-      questions.push({
-        id: testId + '_' + section + '_' + qNum,
-        num: qNum,
-        text: qText,
-        choices,
-        answer: null,
-        explanation: null,
-        domain: section === 'Math' ? 'math' : 'rw',
-        testId,
-        section
-      });
-    } else if (qText.length > 5) {
-      // Student-produced response (no choices)
-      questions.push({
-        id: testId + '_' + section + '_' + qNum,
-        num: qNum,
-        text: qText,
-        choices: {},
-        answer: null,
-        explanation: null,
-        domain: section === 'Math' ? 'math' : 'rw',
-        testId,
-        section,
-        spr: true
-      });
+    // Passage = everything before the question stem (or before Mark for Review)
+    let passage = '';
+    let stemIdx = stem ? page.indexOf(stem) : -1;
+    const markIdx = page.search(/mark for review/i);
+    const passageEnd = stemIdx > 0 ? stemIdx : (markIdx > 0 ? markIdx : -1);
+    if (passageEnd > 0) {
+      passage = page.slice(0, passageEnd)
+        .replace(/--- PAGE \d+ ---/g, '')
+        .replace(/Bluebook[^\n]*/gi, '')
+        .replace(/Section[^\n]*/gi, '')
+        .replace(/Directions[^\n]*/gi, '')
+        .replace(/\d+%[^\n]*/g, '')
+        .replace(/College Bored[^\n]*/gi, '')
+        .replace(/[|[\]]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    // For Math: no passage, just the question text after Mark for Review
+    if (section === 'Math') {
+      const afterMark = markIdx >= 0 ? page.slice(markIdx) : page;
+      // Remove choice lines from question text
+      const qText = afterMark
+        .replace(/[|[]?\s*[@®©][)\]][^\n]*/g, '')
+        .replace(/[|[]?\s*[A-D][)\]][^\n]*/g, '')
+        .replace(/Mark for Review/gi, '')
+        .replace(/Bluebook[^\n]*/gi, '')
+        .replace(/Section[^\n]*/gi, '')
+        .replace(/Directions[^\n]*/gi, '')
+        .replace(/Calculator[^\n]*/gi, '')
+        .replace(/Reference[^\n]*/gi, '')
+        .replace(/College Bored[^\n]*/gi, '')
+        .replace(/Question \d+ of \d+[^\n]*/gi, '')
+        .replace(/\d+%[^\n]*/g, '')
+        .replace(/[|[\]]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (qText.length > 5) {
+        questions.push({
+          id: testId + '_' + section + '_' + qNum,
+          num: qNum, text: qText, passage: '', choices,
+          answer: null, explanation: null, domain: 'math', testId, section,
+          spr: Object.keys(choices).length < 2
+        });
+      }
+    } else {
+      // RW: passage + stem
+      const fullStem = stem || 'See passage';
+      if (passage.length > 5 || fullStem.length > 5) {
+        questions.push({
+          id: testId + '_' + section + '_' + qNum,
+          num: qNum, text: fullStem, passage, choices,
+          answer: null, explanation: null, domain: 'rw', testId, section
+        });
+      }
     }
   }
 
-  // Deduplicate by question number
   const byNum = {};
   for (const q of questions) byNum[q.num] = q;
   return Object.values(byNum).sort((a, b) => a.num - b.num);
