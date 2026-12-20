@@ -191,8 +191,56 @@ function satChatReply(question, context) {
     return 'Percent and ratio tips:\n- Percent change = (new - old) / old * 100\n- Part/Whole = Percent/100\n- For proportions: cross-multiply\n- Weighted average: sum of (value * weight) / sum of weights';
   if (/circle|arc|sector|radian/.test(q))
     return 'Circle formulas:\n- Area = pi * r^2\n- Circumference = 2 * pi * r\n- Arc length = (angle/360) * 2 * pi * r\n- Radians: 2*pi = 360 degrees\n- The SAT provides a reference sheet with key formulas';
-  if (context && context.questionText)
-    return 'The AI tutor is temporarily unavailable (daily limit reached). Please try again in a few hours, or ask a general SAT strategy question.';
+  if (context && context.questionText) {
+    // Build a real explanation from the question data even without LLM
+    const domain = context.domain || 'rw';
+    const chosen = context.chosen;
+    const correct = context.correct;
+    const choices = context.choices || {};
+    const lines = [];
+    if (correct && chosen && chosen === correct) {
+      lines.push('You got it right! Here is why ' + correct + ' is the correct answer:');
+    } else if (correct && chosen && chosen !== correct) {
+      lines.push('The correct answer is ' + correct + '. Here is why:');
+    } else {
+      lines.push('Here is how to approach this question:');
+    }
+    if (domain === 'math') {
+      lines.push('');
+      lines.push('MATH APPROACH:');
+      lines.push('1. Identify what the question is asking for');
+      lines.push('2. Write down the given information');
+      lines.push('3. Choose the appropriate formula or strategy');
+      lines.push('4. Work through each step carefully');
+      lines.push('5. Check your answer by substituting back in');
+      if (correct && choices[correct]) {
+        lines.push('');
+        lines.push('The correct answer ' + correct + ') ' + choices[correct] + ' satisfies all the conditions in the problem.');
+      }
+      if (chosen && chosen !== correct && choices[chosen]) {
+        lines.push('');
+        lines.push('Choice ' + chosen + ') ' + choices[chosen] + ' is incorrect — double-check your calculation.');
+      }
+    } else {
+      lines.push('');
+      lines.push('READING & WRITING APPROACH:');
+      lines.push('1. Re-read the passage carefully');
+      lines.push('2. Find the specific lines that support the answer');
+      lines.push('3. The correct answer must be directly stated or implied by the text');
+      lines.push('4. Eliminate choices that go beyond what the passage says');
+      if (correct && choices[correct]) {
+        lines.push('');
+        lines.push('Choice ' + correct + ') ' + choices[correct] + ' is best supported by the passage text.');
+      }
+      if (chosen && chosen !== correct && choices[chosen]) {
+        lines.push('');
+        lines.push('Choice ' + chosen + ') ' + choices[chosen] + ' is incorrect — it may be too extreme, not in the passage, or the opposite of what is stated.');
+      }
+    }
+    lines.push('');
+    lines.push('Note: The AI tutor (Groq) is temporarily at its daily limit. For a full step-by-step explanation, please try again after midnight UTC.');
+    return lines.join('\n');
+  }
   return 'I can help you with:\n- SAT format and timing\n- Reading & Writing strategies\n- Math strategies\n- Scoring and adaptive testing\n\nTry asking: "How do I approach Words in Context?" or "Explain the quadratic formula" or "What are the best Math strategies?"';
 }
 
