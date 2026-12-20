@@ -75,11 +75,24 @@ function parseQuestions(text, testId, section) {
       const leftText = leftMatch ? leftMatch[1] : '';
       const rightText = rightMatch ? rightMatch[1] : '';
 
-      // Clean passage from left column
+      // Clean passage from left column — strip OCR noise
       passage = leftText.split(/\r?\n/)
         .map(l => l.trim())
-        .filter(l => l.length > 1 && !NOISE_LINE.test(l) && !/^[|.\-_=~]+$/.test(l) && !/^[m\d][\d)\]\s]+$/.test(l))
+        .filter(l => {
+          if (!l || l.length < 3) return false;
+          if (NOISE_LINE.test(l)) return false;
+          if (/^[|.\-_=~]+$/.test(l)) return false;
+          if (/^[m\d][\d)\]\s]+$/.test(l)) return false; // "m1) cy)" junk
+          if (/^[zal\s\d)]+$/.test(l)) return false;     // "zal 4)" junk
+          if (/^[|\[\]CT©®@\s]+$/.test(l)) return false; // symbol-only lines
+          return true;
+        })
         .join(' ')
+        .replace(/\s*[|]\s*/g, ' ')   // remove pipe separators
+        .replace(/\s*,\s*,/g, ',')     // double commas
+        .replace(/^[m\d][\d)\]\s]+/g, '') // strip "m1) cy)" type prefixes
+        .replace(/^[zal\s\d).]+/g, '')  // strip "zal 4)" type prefixes
+        .replace(/^[a-z]{1,4}\)\s*/g, '') // strip remaining short OCR prefix like "cy)"
         .replace(/\s+/g, ' ')
         .trim();
 
@@ -93,9 +106,11 @@ function parseQuestions(text, testId, section) {
         if (/Mark for Review/i.test(line)) continue;
         if (/Question\s+\d+\s+of\s+\d+/i.test(line)) continue;
         if (/^[@\u00ae\u00a9][)\]]/.test(line) || /^[A-D][)\]]/.test(line)) break;
-        // Skip lines that are mostly symbols/noise
+        // Skip lines that are mostly symbols/noise or very short OCR fragments
         const clean = line.replace(/[^a-zA-Z\s]/g, '').trim();
         if (clean.length < 4) continue;
+        // Skip single short words that are toolbar OCR artifacts (tile, fa, ae, etc.)
+        if (clean.split(/\s+/).length === 1 && clean.length < 6) continue;
         stemLines.push(line);
       }
       stem = stemLines.join(' ').replace(/\s+/g, ' ').trim();

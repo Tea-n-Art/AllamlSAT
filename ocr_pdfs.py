@@ -47,8 +47,10 @@ for pdf_path in pdfs:
             # Two-column layout: passage on left ~45%, question on right ~55%
             # Bluebook uses roughly 45/55 split
             mid = int(w * 0.38)  # Bluebook column gap is at ~37-38% of page width
-            left_img = img.crop((0, 0, mid, h))
-            right_img = img.crop((mid, 0, w, h))
+            # Crop top 18% to remove Bluebook toolbar (Section header, timer, etc.)
+            top_crop = int(h * 0.18)
+            left_img = img.crop((0, top_crop, mid, h))
+            right_img = img.crop((mid, top_crop, w, h))
             left_text = ocr_image(left_img, psm=6)
             right_text = ocr_image(right_img, psm=6)
             page_text = f'--- LEFT ---\n{left_text}\n--- RIGHT ---\n{right_text}'
