@@ -1,0 +1,299 @@
+# AllaML SAT Practice Platform
+
+A full-length Digital SAT practice platform replicating the official College Board Bluebook app experience. Hosted at **https://sat.allaml.ai**.
+
+---
+
+## Architecture
+
+```
+Browser → sat.allaml.ai → Cloudflare (DNS only) → Fly.io (Docker) → Node.js server
+```
+
+- **Backend**: Node.js + Express 5, single `server.js`
+- **Frontend**: `public/index.html`, vanilla JS, no framework
+- **Hosting**: Fly.io — app `allaml-sat`, region `iad`, 256MB machine (~$1.94/mo)
+- **AI Tutor**: Groq API (primary, free tier) → Ollama (local fallback)
+- **Question Bank**: Pre-built JSON from OCR'd Bluebook PDFs
+
+---
+
+## Repository
+
+- GitHub: https://github.com/Tea-n-Art/AllamlSAT
+- Live: https://sat.allaml.ai
+
+---
+
+## Project Structure
+
+```
+C:\AllamlSAT\
+├── server.js                  # Express backend — routes, AI chat, question bank
+├── public/
+│   └── index.html             # Frontend SPA — Bluebook-like test UI
+├── question_bank.json         # Pre-built question bank (committed to repo)
+├── build_question_bank.js     # Node script — parses OCR text into question_bank.json
+├── ocr_pdfs.py                # Python script — OCRs PDFs to text using Tesseract
+├── render_pdf_pages.py        # Python helper — renders PDF pages to PNG via PyMuPDF
+├── run_builder.ps1            # Runs OCR + build in background with logging
+├── stop_builder.ps1           # Stops the background builder
+├── deploy.ps1                 # Git push + Fly.io deploy
+├── Dockerfile                 # Docker image (node:22-slim, no Chromium needed)
+├── fly.toml                   # Fly.io app config
+├── package.json               # Runtime deps: express only
+├── ecosystem.config.js        # PM2 config for local dev (port 7001)
+├── start_sat.ps1              # Local dev startup (PM2 + Cloudflare tunnel)
+├── sat-tunnel-config.yml      # Cloudflare tunnel config (local only)
+├── Digital SAT BBPT#*.pdf     # Source PDFs (gitignored, local only)
+├── ocr_text/                  # OCR output text files (gitignored, local only)
+└── builder.log                # Background build log (gitignored)
+```
+
+---
+
+## One-Time Setup
+
+### Prerequisites
+
+- Node.js 22+
+- Python 3.9+
+- Fly.io CLI (`winget install Fly-io.flyctl`)
+- Git
+
+### Install Python dependencies
+
+```powershell
+pip install pymupdf pytesseract pillow
+```
+
+### Install Tesseract OCR
+
+Download from https://github.com/UB-Mannheim/tesseract/wiki and install to:
+`C:\Program Files\Tesseract-OCR\tesseract.exe`
+
+(Already installed on this machine — confirmed in BetterNotesDBA `.env`)
+
+### Install Node dependencies
+
+```powershell
+cd C:\AllamlSAT
+npm install
+```
+
+---
+
+## Building the Question Bank
+
+The question bank is built locally from the Bluebook PDFs and committed as `question_bank.json`. This only needs to be re-run when new PDFs are added.
+
+### Step 1 — OCR the PDFs (slow, run once)
+
+```powershell
+cd C:\AllamlSAT
+.\run_builder.ps1
+```
+
+This runs in the background. Watch progress:
+
+```powershell
+Get-Content C:\AllamlSAT\builder.log -Wait
+```
+
+Stop it:
+
+```powershell
+.\stop_builder.ps1
+```
+
+The OCR step processes all `Digital SAT BBPT#*.pdf` files and writes text to `ocr_text/`. It resumes automatically if interrupted — already-OCR'd files are skipped.
+
+**Time estimate**: ~10-20 minutes for all 22 PDFs (Tesseract runs locally, no rate limits).
+
+### Step 2 — Parse OCR text into question_bank.json (fast)
+
+```powershell
+node build_question_bank.js
+```
+
+Runs in seconds. Outputs `question_bank.json` with all questions and answers.
+
+### Step 3 — Commit and deploy
+
+```powershell
+git add question_bank.json
+.\deploy.ps1
+```
+
+### Adding new PDFs
+
+1. Drop new `Digital SAT BBPT#N Math/R&W (upd DATE).pdf` into `C:\AllamlSAT\`
+2. Extract answer key from the corresponding zip bundle if not already extracted
+3. Run `.\run_builder.ps1` (skips already-processed PDFs)
+4. Run `node build_question_bank.js`
+5. `git add question_bank.json && .\deploy.ps1`
+
+---
+
+## PDF Source Files
+
+All PDFs live in `C:\AllamlSAT\` root and are **gitignored** (too large for git).
+
+| File pattern | Contents |
+|---|---|
+| `Digital SAT BBPT#1-11 Math (upd DATE).pdf` | Math modules, questions only (image-based) |
+| `Digital SAT BBPT#1-11 R&W (upd DATE).pdf` | Reading & Writing modules (image-based) |
+| `sat-practice-test-N-answers-digital.pdf` | Answer keys (extracted from zip bundles) |
+| `scoring-sat-practice-test-N-digital.pdf` | Scoring guides |
+| `full-length-sat-paper-practice-test_-bundle-N.zip` | Original zip bundles from College Board |
+
+### Extracting answer keys from zips
+
+```powershell
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+Get-ChildItem 'C:\AllamlSAT\*.zip' | ForEach-Object {
+    $zip = [System.IO.Compression.ZipFile]::OpenRead($_.FullName)
+    $zip.Entries | Where-Object { $_.Name -like '*answers*' -or $_.Name -like '*scoring*' } | ForEach-Object {
+        $dest = 'C:\AllamlSAT\' + $_.Name
+        if (-not (Test-Path $dest)) { [System.IO.Compression.ZipFileExtensions]::ExtractToFile($_, $dest) }
+    }
+    $zip.Dispose()
+}
+```
+
+---
+
+## Deployment
+
+### Deploy to Fly.io
+
+```powershell
+cd C:\AllamlSAT
+git add -A
+.\deploy.ps1
+```
+
+The deploy script:
+1. Commits staged changes with a timestamp message
+2. Pushes to GitHub (https://github.com/Tea-n-Art/AllamlSAT)
+3. Runs `fly deploy --depot=false --ha=false` (single machine, no HA duplicate)
+4. Scales to 1 machine
+5. Waits for health check to pass
+
+### First-time Fly.io setup (already done)
+
+```powershell
+fly launch --name allaml-sat --region iad --no-deploy
+fly deploy --depot=false --ha=false
+fly scale count 1 --yes -a allaml-sat
+fly certs add sat.allaml.ai -a allaml-sat
+```
+
+### Fly.io secrets
+
+```powershell
+fly secrets set GROQ_API_KEY=gsk_... -a allaml-sat
+```
+
+### Useful Fly.io commands
+
+```powershell
+fly status -a allaml-sat              # machine status
+fly logs -a allaml-sat --no-tail      # recent logs
+fly machines list -a allaml-sat       # list machines
+fly machine restart <id> -a allaml-sat
+fly certs check sat.allaml.ai -a allaml-sat
+```
+
+---
+
+## Cloudflare Setup (already done)
+
+### DNS (allaml.ai zone)
+
+| Type | Name | Target | Proxy |
+|------|------|--------|-------|
+| CNAME | sat | allaml-sat.fly.dev | DNS only (grey cloud) |
+
+**Important**: Must be DNS only (not proxied) for Fly.io TLS to work — same as `jackpot.allaml.ai`.
+
+### Worker route exclusion
+
+`sat.allaml.ai/*` is set to **no worker** so the `*.allaml.ai/*` wildcard Worker route doesn't intercept SAT traffic. This was added via API:
+
+```powershell
+$token = "YOUR_WRANGLER_OAUTH_TOKEN"
+$zone = "YOUR_ZONE_ID"
+Invoke-RestMethod -Uri "https://api.cloudflare.com/client/v4/zones/$zone/workers/routes" `
+  -Method POST `
+  -Headers @{ "Authorization" = "Bearer $token"; "Content-Type" = "application/json" } `
+  -Body '{"pattern":"sat.allaml.ai/*","script":null}'
+```
+
+The Wrangler OAuth token is at:
+`C:\Users\Upstairs\AppData\Roaming\xdg.config\.wrangler\config\default.toml`
+
+---
+
+## AI Tutor
+
+The AI tutor uses **Groq** (free tier) as primary with **Ollama** as local fallback.
+
+- Primary model: `llama-3.3-70b-versatile` (text chat)
+- Vision model: `qwen/qwen3.8-27b` (used during PDF OCR build only)
+- Fallback: Ollama at `http://localhost:11434` with `llama3.2:3b`
+
+The tutor is context-aware — when a student is on a specific question it receives the question text, their chosen answer, and the correct answer, enabling step-by-step explanations.
+
+### Setting the Groq API key
+
+The same key used by BetterNotesDBA (`C:\BetterNotesDBA\.env`):
+
+```powershell
+fly secrets set GROQ_API_KEY=gsk_... -a allaml-sat
+```
+
+---
+
+## Local Development
+
+```powershell
+cd C:\AllamlSAT
+node server.js
+```
+
+Opens browser at `http://localhost:7001` automatically.
+
+For PM2 (persistent local server):
+
+```powershell
+.\start_sat.ps1     # starts PM2 on port 7001
+pm2 logs allaml-sat
+pm2 restart allaml-sat
+pm2 stop allaml-sat
+```
+
+---
+
+## SAT Test Structure (Bluebook)
+
+| Section | Modules | Questions/Module | Time/Module | Total |
+|---------|---------|-----------------|-------------|-------|
+| Reading & Writing | 2 | 27 | 32 min | 64 min |
+| Math | 2 | 22 | 35 min | 70 min |
+| **Total** | **4** | | | **134 min** |
+
+- Score range: 400–1600 (200–800 per section)
+- Adaptive: Module 2 difficulty based on Module 1 performance
+- No penalty for wrong answers — always guess
+
+---
+
+## Related Projects
+
+| Project | URL | Location |
+|---------|-----|----------|
+| Jackpot Analyzer | https://jackpot.allaml.ai | `C:\Jackpot` |
+| AllaML SAT | https://sat.allaml.ai | `C:\AllamlSAT` |
+| BetterNotesDBA | localhost:5001 | `C:\BetterNotesDBA` |
+| AllaML Landing | https://allaml.ai | `E:\workspace\trademl\website` |

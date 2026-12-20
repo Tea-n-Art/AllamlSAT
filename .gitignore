@@ -6,3 +6,7 @@ sat-tunnel-config.yml
 ecosystem.config.js
 .amazonq
 *.zip
+ocr_text/
+tmp_pages/
+builder.pid
+*.pdf
