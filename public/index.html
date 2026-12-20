@@ -197,6 +197,7 @@ var timeLeft = 0;
 var reviewMode = false;
 var explainMode = false; // show answer indicators after clicking Explain
 var chatOpen = false;
+var lastChatContext = {}; // persists context across follow-up messages
 
 // ── Home ───────────────────────────────────────────────────────────────────
 function showHome() {
@@ -580,6 +581,9 @@ function sendChat() {
     context.section = currentSection;
     context.testId = currentTest;
     context.questionNum = q.num;
+    lastChatContext = context; // persist for follow-ups
+  } else if (Object.keys(lastChatContext).length > 0) {
+    context = lastChatContext; // use last known context for follow-up messages
   }
 
   var _ac = new AbortController();
