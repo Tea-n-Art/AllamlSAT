@@ -27,19 +27,19 @@ function parseChoicesFromText(text) {
   const symChoices = [];
   const lines = text.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
   for (const line of lines) {
-    // Standard: A) text
+    // Standard: A) text or A. text
     const stdM = line.match(/^[|[]?\s*([A-D])[.)\]]\s+(.+)/);
     if (stdM) { choices[stdM[1]] = cleanText(stdM[2]); continue; }
-    // Symbol with possible inline second choice: "@) preventable | undeniable"
-    // Split on " | " to get multiple choices from one line
-    const symM = line.match(/^[|[]?\s*[@\u00ae\u00a9][)\]]\s*(.+)/);
+    // Symbol choices: @, ®, © with optional ) and required space after
+    // Matches: "| @ text", "@) text", "® text", "| ® (x-4) |"
+    const symM = line.match(/^[|[]?\s*[@\u00ae\u00a9][)\]]?\s+(.+)/);
     if (symM) {
       const parts = symM[1].split(/\s*[|]\s*/).map(p => cleanText(p)).filter(p => p.length > 1);
       parts.forEach(p => symChoices.push(p));
       continue;
     }
     // Lone choice continuation
-    if (symChoices.length > 0 && symChoices.length < 4 && /^[a-z]/.test(line) && line.length < 60) {
+    if (symChoices.length > 0 && symChoices.length < 4 && /^[a-z(\-]/.test(line) && line.length < 60) {
       symChoices.push(cleanText(line));
     }
   }
@@ -48,7 +48,6 @@ function parseChoicesFromText(text) {
   }
   return choices;
 }
-
 function parseQuestions(text, testId, section) {
   const questions = [];
   const pages = text.split('--- PAGE ');
