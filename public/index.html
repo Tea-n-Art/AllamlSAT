@@ -339,9 +339,10 @@ function renderQuestion() {
   html += '<div class="nav-bar">' +
     '<div class="nav-left">' +
     '<button class="action-btn secondary" onclick="prevQ()" ' + (currentQ === 0 ? 'disabled' : '') + '>&larr; Prev</button>' +
-    '</div>' +
     '<button class="flag-btn ' + (isFlagged ? 'flagged' : '') + '" onclick="toggleFlag(\'' + q.id + '\')">' +
     (isFlagged ? '&#9873; Flagged' : '&#9873; Flag') + '</button>' +
+    '</div>' +
+    '<button class="action-btn secondary" style="font-size:12px" onclick="askHint(\'' + q.id + '\')" title="Ask AI Tutor">&#129302; Explain</button>' +
     '<div class="nav-right">' +
     (currentQ < total - 1
       ? '<button class="action-btn primary" onclick="nextQ()">Next &rarr;</button>'
@@ -495,9 +496,14 @@ function sendChat() {
   if (currentQuestions.length && currentQ < currentQuestions.length) {
     var q = currentQuestions[currentQ];
     context.questionText = q.text;
+    context.passage = q.passage || '';
+    context.choices = q.choices || {};
+    context.correct = q.answer || null;
+    context.chosen = answers[q.id] || null;
     context.domain = q.domain;
-    context.testId = currentTest;
     context.section = currentSection;
+    context.testId = currentTest;
+    context.questionNum = q.num;
   }
 
   var _ac = new AbortController();
@@ -518,7 +524,10 @@ function askHint(qId) {
   if (!chatOpen) toggleChat();
   var q = currentQuestions.find(function(x){return x.id === qId;});
   if (!q) return;
-  var msg = 'Can you explain question ' + (currentQ + 1) + '? The question is: ' + q.text.slice(0, 150);
+  var chosen = answers[q.id];
+  var msg = chosen && chosen !== q.answer
+    ? 'I chose ' + chosen + ' but the correct answer is ' + q.answer + '. Can you walk me through why ' + q.answer + ' is correct and why my answer was wrong?'
+    : 'Can you walk me through the solution to this question step by step?';
   document.getElementById('chatInput').value = msg;
   sendChat();
 }
