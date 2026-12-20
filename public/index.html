@@ -378,6 +378,11 @@ function renderQuestion() {
     '<div class="question-text">' + (questionText || q.text).replace(/\n/g,'<br>') + '</div>' +
     '<div class="choices">' + choicesHtml + '</div>';
 
+  // Show answer key note if in explainMode and no answer available
+  if (explainMode && !q.answer) {
+    html += '<div style="font-size:11px;color:var(--muted);margin-top:4px;padding:6px 10px;background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.2);border-radius:6px">&#9432; Answer key not available for this question &mdash; the AI tutor will identify the correct answer in its explanation.</div>';
+  }
+
   if (reviewMode && q.answer) {
     html += '<div class="card" style="margin-top:0;background:rgba(34,197,94,.05);border-color:rgba(34,197,94,.3)">' +
       '<div style="font-size:12px;font-weight:700;color:var(--green);margin-bottom:6px">&#10003; Correct Answer: ' + q.answer + '</div>' +
@@ -601,17 +606,17 @@ function askHint(qId) {
   explainMode = true;
   renderQuestion();
 
-  // Build message based on what we know
   var msg;
   if (chosen && q.answer && chosen !== q.answer) {
     msg = 'I chose ' + chosen + ' (' + (q.choices[chosen]||'') + ') but the correct answer is ' + q.answer + ' (' + (q.choices[q.answer]||'') + '). Please walk me through why ' + q.answer + ' is correct and explain why each wrong answer is incorrect.';
   } else if (chosen && q.answer && chosen === q.answer) {
     msg = 'I got this right (chose ' + chosen + '). Can you still walk me through the full explanation so I understand why ' + chosen + ' is correct?';
+  } else if (!q.answer) {
+    msg = 'The answer key is not available for this question. Please analyze the question and choices, identify the correct answer, and walk me through the full solution step by step.';
   } else {
     msg = 'Please walk me through the solution to this question step by step, explaining the reasoning behind the correct answer.';
   }
 
-  // Set currentQ to this question so sendChat picks up the right context
   var qIdx = currentQuestions.findIndex(function(x){return x.id === qId;});
   if (qIdx >= 0) currentQ = qIdx;
 
