@@ -192,7 +192,7 @@ function satChatReply(question, context) {
   if (/circle|arc|sector|radian/.test(q))
     return 'Circle formulas:\n- Area = pi * r^2\n- Circumference = 2 * pi * r\n- Arc length = (angle/360) * 2 * pi * r\n- Radians: 2*pi = 360 degrees\n- The SAT provides a reference sheet with key formulas';
   if (context && context.questionText)
-    return 'For this question:\n- Read the stem carefully to identify exactly what is being asked\n- Use Process of Elimination to remove clearly wrong answers\n- The correct answer must be directly supported by the given information\n\nWould you like me to walk through the solution step by step?';
+    return 'The AI tutor is temporarily unavailable (daily limit reached). Please try again in a few hours, or ask a general SAT strategy question.';
   return 'I can help you with:\n- SAT format and timing\n- Reading & Writing strategies\n- Math strategies\n- Scoring and adaptive testing\n\nTry asking: "How do I approach Words in Context?" or "Explain the quadratic formula" or "What are the best Math strategies?"';
 }
 
