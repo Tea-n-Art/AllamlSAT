@@ -8,7 +8,7 @@ const { exec } = require('child_process');
 
 // ── LLM client (Groq primary, Ollama fallback) ────────────────────────────────
 const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
-const GROQ_MODEL = process.env.GROQ_MODEL || 'llama-3.3-70b-versatile';
+const GROQ_MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
 const OLLAMA_URL = process.env.OLLAMA_URL || 'http://localhost:11434';
 const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama3.2:3b';
 
@@ -27,8 +27,12 @@ function callGroq(system, user) {
     }, res => {
       let d = ''; res.on('data', c => d += c);
       res.on('end', () => {
-        try { resolve(JSON.parse(d).choices[0].message.content.trim()); }
-        catch (e) { reject(e); }
+        try {
+          const parsed = JSON.parse(d);
+          if (parsed.error) return reject(new Error('Groq API error: ' + parsed.error.message));
+          if (!parsed.choices || !parsed.choices[0]) return reject(new Error('Groq empty response: ' + d.slice(0, 200)));
+          resolve(parsed.choices[0].message.content.trim());
+        } catch (e) { reject(e); }
       });
     });
     req.on('error', reject);
@@ -55,9 +59,9 @@ function callOllama(system, user) {
 
 async function callLLM(system, user) {
   if (GROQ_API_KEY) {
-    try { return await callGroq(system, user); } catch (e) { console.error('Groq error, trying Ollama:', e.message); }
+    try { return await callGroq(system, user); } catch (e) { console.error('Groq error:', e.message); }
   }
-  try { return await callOllama(system, user); } catch (e) { return null; }
+  try { return await callOllama(system, user); } catch (e) { console.error('Ollama error:', e.message); return null; }
 }
 
 const app = express();
