@@ -9,6 +9,7 @@ const { exec } = require('child_process');
 // ── LLM client (Groq primary, Ollama fallback) ────────────────────────────────
 const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
 const GROQ_MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const OLLAMA_URL = process.env.OLLAMA_URL || 'http://localhost:11434';
 const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama3.2:3b';
 
@@ -40,6 +41,34 @@ function callGroq(system, user) {
   });
 }
 
+function callGemini(system, user) {
+  return new Promise((resolve, reject) => {
+    const body = JSON.stringify({
+      contents: [{ parts: [{ text: system + '\n\n' + user }] }],
+      generationConfig: { maxOutputTokens: 1024, temperature: 0.7 }
+    });
+    const req = https.request({
+      hostname: 'generativelanguage.googleapis.com',
+      path: '/v1beta/models/gemini-1.5-flash:generateContent?key=' + GEMINI_API_KEY,
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) }
+    }, res => {
+      let d = ''; res.on('data', c => d += c);
+      res.on('end', () => {
+        try {
+          const parsed = JSON.parse(d);
+          if (parsed.error) return reject(new Error('Gemini error: ' + parsed.error.message));
+          const text = parsed.candidates && parsed.candidates[0] && parsed.candidates[0].content.parts[0].text;
+          if (!text) return reject(new Error('Gemini empty response'));
+          resolve(text.trim());
+        } catch (e) { reject(e); }
+      });
+    });
+    req.on('error', reject);
+    req.write(body); req.end();
+  });
+}
+
 function callOllama(system, user) {
   return new Promise((resolve, reject) => {
     const body = JSON.stringify({ model: OLLAMA_MODEL, prompt: system + '\n\n' + user, stream: false });
@@ -58,9 +87,15 @@ function callOllama(system, user) {
 }
 
 async function callLLM(system, user) {
+  // 1. Gemini Flash (free, 1500 req/day) — primary
+  if (GEMINI_API_KEY) {
+    try { return await callGemini(system, user); } catch (e) { console.error('Gemini error:', e.message); }
+  }
+  // 2. Groq (100 req/day) — fallback
   if (GROQ_API_KEY) {
     try { return await callGroq(system, user); } catch (e) { console.error('Groq error:', e.message); }
   }
+  // 3. Ollama (local only)
   try { return await callOllama(system, user); } catch (e) { console.error('Ollama error:', e.message); return null; }
 }
 
