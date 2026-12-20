@@ -274,17 +274,49 @@ app.post('/chat', async (req, res) => {
   const { message, context } = req.body;
   if (!message || typeof message !== 'string') return res.status(400).json({ error: 'No message provided.' });
 
-  const system = 'You are an expert SAT tutor helping students prepare for the Digital SAT. ' +
-    'Give clear, concise, step-by-step explanations. For math show your work. ' +
-    'For reading/writing cite the relevant passage text. Be encouraging and direct.';
+  const section = context && context.section === 'RW' ? 'Reading & Writing' : 'Math';
+
+  const system = 'You are an expert SAT tutor. Walk students through SAT questions step by step.\n\n' +
+    'For READING & WRITING questions:\n' +
+    '- Quote the exact passage text that supports the answer\n' +
+    '- Explain why the correct answer is directly supported by the passage\n' +
+    '- Explain why each wrong answer fails (too extreme, not in passage, opposite meaning, etc.)\n' +
+    '- For Words in Context: explain the meaning as used in context\n' +
+    '- For Transitions: name the logical relationship (contrast, addition, cause/effect, example)\n\n' +
+    'For MATH questions:\n' +
+    '- Define variables and state what you are solving for\n' +
+    '- Show every calculation step clearly\n' +
+    '- State which formula or concept applies and why\n' +
+    '- Check the answer by substituting back\n' +
+    '- Point out the common mistake students make on this type\n\n' +
+    'If the correct answer is unknown, reason through the question and identify the most likely correct answer.\n' +
+    'Always end with: Does that make sense? Let me know if you want me to explain any step differently.\n' +
+    'Be encouraging. Use plain text, no markdown.';
 
   let user = message;
   if (context && context.questionText) {
-    user = 'SAT Question:\n' + context.questionText;
-    if (context.choices) user += '\nChoices: ' + Object.entries(context.choices).map(([k,v]) => k+') '+v).join(' | ');
-    if (context.chosen) user += '\nStudent answered: ' + context.chosen;
-    if (context.correct) user += '\nCorrect answer: ' + context.correct;
-    user += '\n\nStudent asks: ' + message;
+    const parts = [];
+    const testNum = (context.testId || '').replace('bbpt', '');
+    parts.push('SAT QUESTION (Practice Test ' + testNum + ', ' + section + ', Question ' + (context.questionNum || '') + '):');
+    if (context.passage && context.passage.length > 10) parts.push('\nPASSAGE:\n' + context.passage);
+    parts.push('\nQUESTION:\n' + context.questionText);
+    if (context.choices && Object.keys(context.choices).length > 0) {
+      parts.push('\nANSWER CHOICES:');
+      Object.entries(context.choices).forEach(function(e) { parts.push(e[0] + ') ' + e[1]); });
+    }
+    if (context.chosen) {
+      const chosenText = context.choices && context.choices[context.chosen] ? context.choices[context.chosen] : '';
+      parts.push('\nSTUDENT CHOSE: ' + context.chosen + (chosenText ? ') ' + chosenText : ''));
+    }
+    if (context.correct) {
+      const correctText = context.choices && context.choices[context.correct] ? context.choices[context.correct] : '';
+      parts.push('CORRECT ANSWER: ' + context.correct + (correctText ? ') ' + correctText : ''));
+      if (context.chosen) parts.push(context.chosen === context.correct ? 'The student answered CORRECTLY.' : 'The student answered INCORRECTLY.');
+    } else {
+      parts.push('(Correct answer not available - reason through the question to find the best answer)');
+    }
+    parts.push('\nSTUDENT ASKS: ' + message);
+    user = parts.join('\n');
   }
 
   const llmReply = await callLLM(system, user);

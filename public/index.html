@@ -498,6 +498,7 @@ function sendChat() {
     context.questionText = q.text;
     context.passage = q.passage || '';
     context.choices = q.choices || {};
+    context.answer = q.answer || null;
     context.correct = q.answer || null;
     context.chosen = answers[q.id] || null;
     context.domain = q.domain;
@@ -525,9 +526,21 @@ function askHint(qId) {
   var q = currentQuestions.find(function(x){return x.id === qId;});
   if (!q) return;
   var chosen = answers[q.id];
-  var msg = chosen && chosen !== q.answer
-    ? 'I chose ' + chosen + ' but the correct answer is ' + q.answer + '. Can you walk me through why ' + q.answer + ' is correct and why my answer was wrong?'
-    : 'Can you walk me through the solution to this question step by step?';
+
+  // Build message based on what we know
+  var msg;
+  if (chosen && q.answer && chosen !== q.answer) {
+    msg = 'I chose ' + chosen + ' (' + (q.choices[chosen]||'') + ') but the correct answer is ' + q.answer + ' (' + (q.choices[q.answer]||'') + '). Please walk me through why ' + q.answer + ' is correct and explain why each wrong answer is incorrect.';
+  } else if (chosen && q.answer && chosen === q.answer) {
+    msg = 'I got this right (chose ' + chosen + '). Can you still walk me through the full explanation so I understand why ' + chosen + ' is correct?';
+  } else {
+    msg = 'Please walk me through the solution to this question step by step, explaining the reasoning behind the correct answer.';
+  }
+
+  // Set currentQ to this question so sendChat picks up the right context
+  var qIdx = currentQuestions.findIndex(function(x){return x.id === qId;});
+  if (qIdx >= 0) currentQ = qIdx;
+
   document.getElementById('chatInput').value = msg;
   sendChat();
 }
