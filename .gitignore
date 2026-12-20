@@ -5,3 +5,4 @@ start_sat.ps1
 sat-tunnel-config.yml
 ecosystem.config.js
 .amazonq
+*.zip

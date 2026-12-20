@@ -3,12 +3,78 @@ const express = require('express');
 const path = require('path');
 const fs = require('fs');
 const http = require('http');
+const https = require('https');
 const { exec } = require('child_process');
-const PDFParser = require('pdf2json');
+
+// ── LLM client (Groq primary, Ollama fallback) ────────────────────────────────
+const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
+const GROQ_MODEL = process.env.GROQ_MODEL || 'llama-3.3-70b-versatile';
+const OLLAMA_URL = process.env.OLLAMA_URL || 'http://localhost:11434';
+const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama3.2:3b';
+
+function callGroq(system, user) {
+  return new Promise((resolve, reject) => {
+    const body = JSON.stringify({
+      model: GROQ_MODEL,
+      messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
+      max_tokens: 1024
+    });
+    const req = https.request({
+      hostname: 'api.groq.com',
+      path: '/openai/v1/chat/completions',
+      method: 'POST',
+      headers: { 'Authorization': 'Bearer ' + GROQ_API_KEY, 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) }
+    }, res => {
+      let d = ''; res.on('data', c => d += c);
+      res.on('end', () => {
+        try { resolve(JSON.parse(d).choices[0].message.content.trim()); }
+        catch (e) { reject(e); }
+      });
+    });
+    req.on('error', reject);
+    req.write(body); req.end();
+  });
+}
+
+function callOllama(system, user) {
+  return new Promise((resolve, reject) => {
+    const body = JSON.stringify({ model: OLLAMA_MODEL, prompt: system + '\n\n' + user, stream: false });
+    const url = new URL(OLLAMA_URL + '/api/generate');
+    const req = http.request({ hostname: url.hostname, port: url.port || 11434, path: url.pathname, method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) }
+    }, res => {
+      let d = ''; res.on('data', c => d += c);
+      res.on('end', () => {
+        try { resolve(JSON.parse(d).response.trim()); } catch (e) { reject(e); }
+      });
+    });
+    req.on('error', reject);
+    req.write(body); req.end();
+  });
+}
+
+async function callLLM(system, user) {
+  if (GROQ_API_KEY) {
+    try { return await callGroq(system, user); } catch (e) { console.error('Groq error, trying Ollama:', e.message); }
+  }
+  try { return await callOllama(system, user); } catch (e) { return null; }
+}
 
 const app = express();
-const DATA_DIR = __dirname;
 const PORT_DEFAULT = 7001;
+
+// ── Question bank (pre-built by build_question_bank.js) ───────────────────────
+const BANK_PATH = path.join(__dirname, 'question_bank.json');
+let _questionBank = {};
+let _bankReady = false;
+try {
+  _questionBank = JSON.parse(fs.readFileSync(BANK_PATH, 'utf8'));
+  _bankReady = true;
+  const total = Object.values(_questionBank).reduce((s, t) => s + Object.values(t.modules).reduce((ss, qs) => ss + qs.length, 0), 0);
+  console.log('Question bank loaded: ' + total + ' questions across ' + Object.keys(_questionBank).length + ' tests.');
+} catch (e) {
+  console.log('No question_bank.json found. Run: node build_question_bank.js');
+}
 
 // ── Rate limiting ─────────────────────────────────────────────────────────────
 const rateLimits = new Map();
@@ -65,123 +131,6 @@ setInterval(() => {
   for (const [k, v] of blacklist) { if (now > v) blacklist.delete(k); }
 }, 5 * 60 * 1000);
 
-// ── PDF parsing ───────────────────────────────────────────────────────────────
-function extractPDFText(filePath) {
-  return new Promise((resolve, reject) => {
-    const p = new PDFParser(null, 1);
-    const _warn = console.warn; console.warn = () => {};
-    p.on('pdfParser_dataReady', () => { console.warn = _warn; resolve(p.getRawTextContent()); p.destroy(); });
-    p.on('pdfParser_dataError', e => { console.warn = _warn; reject(new Error(e.parserError)); });
-    p.loadPDF(filePath);
-  });
-}
-
-// ── PDF knowledge base ────────────────────────────────────────────────────────
-// Cache parsed PDF text keyed by filename
-const _pdfCache = {};
-
-async function getPDFText(filename) {
-  if (_pdfCache[filename]) return _pdfCache[filename];
-  const filePath = path.join(DATA_DIR, filename);
-  if (!fs.existsSync(filePath)) return null;
-  try {
-    const text = await extractPDFText(filePath);
-    _pdfCache[filename] = text;
-    return text;
-  } catch (e) {
-    console.error('PDF parse error for ' + filename + ': ' + e.message);
-    return null;
-  }
-}
-
-// List all SAT PDFs available
-function listSATPDFs() {
-  return fs.readdirSync(DATA_DIR).filter(f => f.endsWith('.pdf'));
-}
-
-// ── SAT question bank (parsed from PDFs) ─────────────────────────────────────
-// In-memory store: { testId, module, section, questions: [{id, text, choices, answer, explanation, domain}] }
-const _questionBank = {};
-let _bankReady = false;
-
-// Parse a Bluebook practice test PDF into questions
-// Returns array of question objects
-function parseBluebookPDF(text, testId, section) {
-  const questions = [];
-  // Bluebook PDFs use numbered questions. Extract blocks like:
-  // "1\n<question text>\nA) ...\nB) ...\nC) ...\nD) ..."
-  const lines = text.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
-  let i = 0;
-  let qNum = 0;
-  while (i < lines.length) {
-    // Look for a standalone number that starts a question
-    if (/^\d{1,3}$/.test(lines[i])) {
-      const num = parseInt(lines[i]);
-      if (num === qNum + 1 && num <= 98) {
-        qNum = num;
-        const qLines = [];
-        const choices = {};
-        i++;
-        // Collect question text until we hit choices
-        while (i < lines.length && !/^[A-D][.)]\s/.test(lines[i]) && !/^\d{1,3}$/.test(lines[i])) {
-          qLines.push(lines[i]);
-          i++;
-        }
-        // Collect choices A-D
-        while (i < lines.length && /^[A-D][.)]\s/.test(lines[i])) {
-          const letter = lines[i][0];
-          choices[letter] = lines[i].slice(3).trim();
-          i++;
-        }
-        if (qLines.length > 0 && Object.keys(choices).length >= 2) {
-          questions.push({
-            id: testId + '_' + section + '_' + qNum,
-            num: qNum,
-            text: qLines.join(' '),
-            choices,
-            answer: null,
-            explanation: null,
-            domain: section.includes('Math') ? 'math' : 'rw',
-            testId,
-            section
-          });
-        }
-        continue;
-      }
-    }
-    i++;
-  }
-  return questions;
-}
-
-async function buildQuestionBank() {
-  const pdfs = listSATPDFs();
-  let total = 0;
-  for (const pdf of pdfs) {
-    // Determine test ID and section from filename
-    // e.g. "Digital SAT BBPT#1 Math (upd 8-7-24).pdf"
-    const testMatch = pdf.match(/BBPT#(\d+)/i) || pdf.match(/practice-test-(\d+)/i);
-    const isMath = /math/i.test(pdf);
-    const isRW = /r&w|reading|writing/i.test(pdf);
-    const isAnswers = /answer/i.test(pdf);
-    if (!testMatch) continue;
-    const testId = 'bbpt' + testMatch[1];
-    const section = isMath ? 'Math' : (isRW ? 'RW' : (isAnswers ? 'Answers' : 'Other'));
-    if (section === 'Other' || section === 'Answers') continue;
-    const text = await getPDFText(pdf);
-    if (!text) continue;
-    const questions = parseBluebookPDF(text, testId, section);
-    if (questions.length > 0) {
-      if (!_questionBank[testId]) _questionBank[testId] = { testId, modules: {} };
-      _questionBank[testId].modules[section] = questions;
-      total += questions.length;
-      console.log('Parsed ' + questions.length + ' questions from ' + pdf);
-    }
-  }
-  _bankReady = true;
-  console.log('Question bank ready: ' + total + ' questions across ' + Object.keys(_questionBank).length + ' tests.');
-}
-
 // ── Sessions ──────────────────────────────────────────────────────────────────
 const SESSION_TTL = 4 * 60 * 60 * 1000;
 const sessions = new Map();
@@ -189,22 +138,8 @@ const sessions = new Map();
 function getSession(id) {
   const now = Date.now();
   let sess = sessions.get(id);
-  if (!sess) {
-    sess = {
-      lastSeen: now,
-      testId: null,
-      section: null,
-      currentQ: 0,
-      answers: {},       // qId -> chosen letter
-      flagged: new Set(),
-      startTime: null,
-      timeLeft: null,
-      chatHistory: []
-    };
-    sessions.set(id, sess);
-  } else {
-    sess.lastSeen = now;
-  }
+  if (!sess) { sess = { lastSeen: now, chatHistory: [] }; sessions.set(id, sess); }
+  else sess.lastSeen = now;
   return sess;
 }
 
@@ -213,118 +148,51 @@ setInterval(() => {
   for (const [id, sess] of sessions) { if (sess.lastSeen < cutoff) sessions.delete(id); }
 }, 30 * 60 * 1000);
 
-// ── SAT timing (Bluebook standard) ───────────────────────────────────────────
-const MODULE_TIME = {
-  'RW_1': 32 * 60,   // Module 1: 32 min, 27 questions
-  'RW_2': 32 * 60,   // Module 2: 32 min, 27 questions
-  'Math_1': 35 * 60, // Module 1: 35 min, 22 questions
-  'Math_2': 35 * 60  // Module 2: 35 min, 22 questions
-};
+// ── SAT timing ────────────────────────────────────────────────────────────────
+const MODULE_TIME = { 'RW': 32 * 60, 'Math': 35 * 60 };
 
 // ── AI chatbot ────────────────────────────────────────────────────────────────
-// SAT-specific knowledge base for the assistant
 const SAT_KNOWLEDGE = {
-  format: `The Digital SAT has 2 sections:
-1. Reading and Writing (RW): 2 modules, 27 questions each, 32 minutes each = 64 min total
-2. Math: 2 modules, 22 questions each, 35 minutes each = 70 min total
-Total: 134 minutes (2 hours 14 minutes)
-Scoring: 400-1600 (200-800 per section)
-The test is adaptive: Module 2 difficulty depends on Module 1 performance.`,
-
-  rw_domains: `Reading and Writing question types:
-- Information and Ideas: Central Ideas, Details, Command of Evidence (Textual & Quantitative), Inferences
-- Craft and Structure: Words in Context, Text Structure and Purpose, Cross-Text Connections
-- Expression of Ideas: Rhetorical Synthesis, Transitions
-- Standard English Conventions: Boundaries, Form/Structure/Sense`,
-
-  math_domains: `Math question types:
-- Algebra: Linear equations, systems, inequalities
-- Advanced Math: Nonlinear equations, functions, equivalent expressions
-- Problem-Solving and Data Analysis: Ratios, rates, percentages, statistics, probability
-- Geometry and Trigonometry: Area, volume, lines, angles, triangles, circles, trig`,
-
-  scoring: `SAT Scoring:
-- Total score: 400-1600
-- Section scores: 200-800 each (RW and Math)
-- No penalty for wrong answers -- always guess
-- Adaptive: strong Module 1 performance leads to harder Module 2 (higher ceiling)
-- National average: ~1010 (roughly 500 per section)
-- Top colleges: typically 1400+ competitive, 1500+ highly selective`,
-
-  strategies: `General SAT Strategies:
-- Process of Elimination (POE): eliminate clearly wrong answers first
-- Back-solving: plug answer choices into math problems
-- For RW: the answer must be directly supported by the passage text
-- For Math: re-read the question after solving to make sure you answered what was asked
-- Flag and return: flag uncertain questions, finish the module, then return
-- Time management: ~71 sec/question RW, ~95 sec/question Math`,
-
-  calculator: `Calculator policy:
-- The Desmos graphing calculator is built into the Math section
-- You can use your own approved calculator
-- Both modules of Math allow calculator use (unlike old paper SAT)
-- Desmos tips: graph equations to find intersections, use sliders for exploration`
+  format: 'The Digital SAT has 2 sections:\n1. Reading and Writing (RW): 2 modules, 27 questions each, 32 minutes each = 64 min total\n2. Math: 2 modules, 22 questions each, 35 minutes each = 70 min total\nTotal: 134 minutes (2 hours 14 minutes)\nScoring: 400-1600 (200-800 per section)\nThe test is adaptive: Module 2 difficulty depends on Module 1 performance.',
+  rw_domains: 'Reading and Writing question types:\n- Information and Ideas: Central Ideas, Details, Command of Evidence, Inferences\n- Craft and Structure: Words in Context, Text Structure and Purpose, Cross-Text Connections\n- Expression of Ideas: Rhetorical Synthesis, Transitions\n- Standard English Conventions: Boundaries, Form/Structure/Sense',
+  math_domains: 'Math question types:\n- Algebra: Linear equations, systems, inequalities\n- Advanced Math: Nonlinear equations, functions, equivalent expressions\n- Problem-Solving and Data Analysis: Ratios, rates, percentages, statistics, probability\n- Geometry and Trigonometry: Area, volume, lines, angles, triangles, circles, trig',
+  scoring: 'SAT Scoring:\n- Total score: 400-1600\n- Section scores: 200-800 each (RW and Math)\n- No penalty for wrong answers -- always guess\n- Adaptive: strong Module 1 leads to harder Module 2 (higher ceiling)\n- National average: ~1010\n- Top colleges: typically 1400+ competitive, 1500+ highly selective',
+  strategies: 'General SAT Strategies:\n- Process of Elimination (POE): eliminate clearly wrong answers first\n- Back-solving: plug answer choices into math problems\n- For RW: the answer must be directly supported by the passage text\n- For Math: re-read the question after solving to confirm you answered what was asked\n- Flag and return: flag uncertain questions, finish the module, then return\n- Time management: ~71 sec/question RW, ~95 sec/question Math',
+  calculator: 'Calculator policy:\n- The Desmos graphing calculator is built into the Math section\n- You can use your own approved calculator\n- Both modules of Math allow calculator use\n- Desmos tips: graph equations to find intersections, use sliders for exploration'
 };
 
 function satChatReply(question, context) {
   const q = question.toLowerCase().trim();
-
-  // Format / structure questions
-  if (/how (long|many|much time)|duration|time limit|minutes|hours/.test(q))
-    return SAT_KNOWLEDGE.format;
-
-  if (/reading|writing|r&w|rw|craft|structure|expression|convention/.test(q) && !/math/.test(q))
-    return SAT_KNOWLEDGE.rw_domains;
-
-  if (/math|algebra|geometry|trig|calculus|equation|function/.test(q) && !/reading|writing/.test(q))
-    return SAT_KNOWLEDGE.math_domains;
-
-  if (/scor|point|800|1600|400|average|percentile/.test(q))
-    return SAT_KNOWLEDGE.scoring;
-
-  if (/strateg|tip|trick|approach|how to|best way|advice/.test(q))
-    return SAT_KNOWLEDGE.strategies;
-
-  if (/calculator|desmos|graph/.test(q))
-    return SAT_KNOWLEDGE.calculator;
-
+  if (/how (long|many|much time)|duration|time limit|minutes|hours/.test(q)) return SAT_KNOWLEDGE.format;
+  if (/reading|writing|r&w|rw|craft|structure|expression|convention/.test(q) && !/math/.test(q)) return SAT_KNOWLEDGE.rw_domains;
+  if (/math|algebra|geometry|trig|equation|function/.test(q) && !/reading|writing/.test(q)) return SAT_KNOWLEDGE.math_domains;
+  if (/scor|point|800|1600|400|average|percentile/.test(q)) return SAT_KNOWLEDGE.scoring;
+  if (/strateg|tip|trick|approach|how to|best way|advice/.test(q)) return SAT_KNOWLEDGE.strategies;
+  if (/calculator|desmos|graph/.test(q)) return SAT_KNOWLEDGE.calculator;
   if (/adaptive|module 2|harder|easier|difficulty/.test(q))
-    return 'The Digital SAT is section-adaptive. Your performance on Module 1 determines whether you get the harder or easier version of Module 2.\n\n- Strong Module 1 -> Harder Module 2 (higher score ceiling, up to 800)\n- Weak Module 1 -> Easier Module 2 (lower score ceiling)\n\nStrategy: aim to answer as many Module 1 questions correctly as possible, even if it means spending more time there.';
-
+    return 'The Digital SAT is section-adaptive. Your Module 1 performance determines whether you get the harder or easier Module 2.\n\n- Strong Module 1 -> Harder Module 2 (higher score ceiling, up to 800)\n- Weak Module 1 -> Easier Module 2 (lower score ceiling)\n\nStrategy: aim to answer as many Module 1 questions correctly as possible.';
   if (/guess|skip|blank|omit/.test(q))
-    return 'Always guess -- there is NO penalty for wrong answers on the Digital SAT. If you are running out of time, fill in an answer for every remaining question. A random guess gives you a 25% chance of being right; leaving it blank gives you 0%.';
-
+    return 'Always guess -- there is NO penalty for wrong answers on the Digital SAT. A random guess gives you a 25% chance; leaving it blank gives you 0%.';
   if (/passage|evidence|support|claim/.test(q))
-    return 'For Reading and Writing questions:\n- The correct answer must be directly supported by the passage text\n- Avoid answers that are "probably true" or "make sense" -- they must be proven by the text\n- For Command of Evidence questions, find the specific lines that support the claim\n- For Inference questions, the answer should be the most logical conclusion from what is stated';
-
+    return 'For Reading and Writing questions:\n- The correct answer must be directly supported by the passage text\n- Avoid answers that are "probably true" -- they must be proven by the text\n- For Command of Evidence questions, find the specific lines that support the claim';
   if (/word|vocabulary|context|meaning/.test(q))
-    return 'Words in Context strategy:\n1. Cover the answer choices and predict a word that fits the blank\n2. Look for context clues in the surrounding sentences\n3. The correct word fits the tone and meaning of the passage\n4. Eliminate choices that change the meaning or are too extreme\n5. Re-read the sentence with your chosen word to confirm it sounds natural';
-
+    return 'Words in Context strategy:\n1. Cover the choices and predict a word that fits\n2. Look for context clues in surrounding sentences\n3. The correct word fits the tone and meaning of the passage\n4. Eliminate choices that are too extreme or change the meaning';
   if (/transition|rhetorical|synthesis/.test(q))
-    return 'Transitions questions: choose the word/phrase that correctly shows the logical relationship between ideas.\n- Contrast: however, although, despite, on the other hand\n- Addition: furthermore, moreover, in addition, also\n- Cause/Effect: therefore, thus, consequently, as a result\n- Example: for instance, for example, specifically\n\nRhetorical Synthesis: combine the bullet points into a sentence that accomplishes the stated goal.';
-
-  if (/linear|equation|system|inequality/.test(q))
-    return 'Linear Algebra tips:\n- For systems of equations: substitution or elimination\n- For inequalities: flip the sign when multiplying/dividing by a negative\n- Slope-intercept form: y = mx + b (m = slope, b = y-intercept)\n- Standard form: ax + by = c\n- Two lines are parallel if they have the same slope; perpendicular if slopes are negative reciprocals';
-
+    return 'Transitions: choose the word that shows the correct logical relationship.\n- Contrast: however, although, despite\n- Addition: furthermore, moreover, also\n- Cause/Effect: therefore, thus, consequently\n\nRhetorical Synthesis: combine the bullet points into a sentence that accomplishes the stated goal.';
+  if (/linear|system|inequality/.test(q))
+    return 'Linear Algebra tips:\n- Systems: substitution or elimination\n- Inequalities: flip the sign when multiplying/dividing by a negative\n- Slope-intercept: y = mx + b\n- Parallel lines have equal slopes; perpendicular lines have negative reciprocal slopes';
   if (/quadratic|parabola|vertex|discriminant/.test(q))
-    return 'Quadratic equations:\n- Standard form: ax^2 + bx + c = 0\n- Quadratic formula: x = (-b +/- sqrt(b^2 - 4ac)) / 2a\n- Discriminant b^2 - 4ac: positive = 2 real roots, zero = 1 real root, negative = no real roots\n- Vertex form: a(x-h)^2 + k, vertex at (h, k)\n- Factored form: a(x-r)(x-s), roots at x=r and x=s';
-
+    return 'Quadratic equations:\n- Standard form: ax^2 + bx + c = 0\n- Quadratic formula: x = (-b +/- sqrt(b^2 - 4ac)) / 2a\n- Discriminant b^2 - 4ac: positive = 2 roots, zero = 1 root, negative = no real roots\n- Vertex form: a(x-h)^2 + k, vertex at (h, k)';
   if (/percent|ratio|rate|proportion/.test(q))
-    return 'Percent and ratio tips:\n- Percent change = (new - old) / old * 100\n- Part/Whole = Percent/100\n- For proportions: cross-multiply\n- Unit rates: divide to find per-unit value\n- Weighted average: sum of (value * weight) / sum of weights';
-
+    return 'Percent and ratio tips:\n- Percent change = (new - old) / old * 100\n- Part/Whole = Percent/100\n- For proportions: cross-multiply\n- Weighted average: sum of (value * weight) / sum of weights';
   if (/circle|arc|sector|radian/.test(q))
-    return 'Circle formulas:\n- Area = pi * r^2\n- Circumference = 2 * pi * r\n- Arc length = (central angle / 360) * 2 * pi * r\n- Sector area = (central angle / 360) * pi * r^2\n- Radians: 2*pi radians = 360 degrees\n- The SAT provides a reference sheet with key formulas';
-
-  // Context-aware: if a question is being reviewed
-  if (context && context.questionText) {
-    return 'Looking at this question:\n\n"' + context.questionText.slice(0, 200) + '..."\n\nHere are some tips:\n- Read the question stem carefully to identify exactly what is being asked\n- For multiple choice, use Process of Elimination to remove clearly wrong answers\n- Check that your answer is directly supported by the given information\n\nWould you like me to walk through the solution step by step?';
-  }
-
-  return 'I can help you with:\n- SAT format and timing\n- Reading & Writing strategies (passages, vocabulary, grammar)\n- Math strategies (algebra, geometry, data analysis)\n- Scoring and adaptive testing\n- Specific question types\n\nTry asking: "How do I approach Words in Context questions?" or "Explain the quadratic formula" or "What are the best strategies for the Math section?"';
+    return 'Circle formulas:\n- Area = pi * r^2\n- Circumference = 2 * pi * r\n- Arc length = (angle/360) * 2 * pi * r\n- Radians: 2*pi = 360 degrees\n- The SAT provides a reference sheet with key formulas';
+  if (context && context.questionText)
+    return 'For this question:\n- Read the stem carefully to identify exactly what is being asked\n- Use Process of Elimination to remove clearly wrong answers\n- The correct answer must be directly supported by the given information\n\nWould you like me to walk through the solution step by step?';
+  return 'I can help you with:\n- SAT format and timing\n- Reading & Writing strategies\n- Math strategies\n- Scoring and adaptive testing\n\nTry asking: "How do I approach Words in Context?" or "Explain the quadratic formula" or "What are the best Math strategies?"';
 }
 
 // ── Routes ────────────────────────────────────────────────────────────────────
-
 app.get('/health', (req, res) => res.sendStatus(200));
 
 app.get('/robots.txt', (req, res) => {
@@ -335,18 +203,11 @@ app.get('/robots.txt', (req, res) => {
 app.get('/sitemap.xml', (req, res) => {
   const today = new Date().toISOString().slice(0, 10);
   res.set('Cache-Control', 'public, max-age=3600');
-  res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sat.allaml.ai/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-</urlset>`);
+  res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://sat.allaml.ai/</loc><lastmod>' + today + '</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n</urlset>');
 });
 
-app.get('/', (req, res) => {
-  res.set('Cache-Control', 'no-cache');
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
-});
+app.get('/', (req, res) => { res.set('Cache-Control', 'no-cache'); res.sendFile(path.join(__dirname, 'public', 'index.html')); });
 
-// List available tests
 app.get('/tests', (req, res) => {
   const tests = Object.keys(_questionBank).map(testId => {
     const t = _questionBank[testId];
@@ -354,37 +215,20 @@ app.get('/tests', (req, res) => {
     const totalQ = modules.reduce((s, m) => s + t.modules[m].length, 0);
     return { testId, modules, totalQ };
   });
-  // Also list tests from PDFs not yet parsed
-  const pdfs = listSATPDFs();
-  const pdfTests = [];
-  const seen = new Set(tests.map(t => t.testId));
-  for (const pdf of pdfs) {
-    const m = pdf.match(/BBPT#(\d+)/i) || pdf.match(/practice-test-(\d+)/i);
-    if (!m) continue;
-    const testId = 'bbpt' + m[1];
-    if (!seen.has(testId)) {
-      seen.add(testId);
-      pdfTests.push({ testId, label: pdf.replace('.pdf', ''), parsed: false });
-    }
-  }
-  res.json({ tests, pdfTests, bankReady: _bankReady });
+  res.json({ tests, bankReady: _bankReady });
 });
 
-// Get questions for a test module
 app.get('/questions', (req, res) => {
   const { testId, section } = req.query;
   if (!testId || !section) return res.status(400).json({ error: 'testId and section required' });
   const t = _questionBank[testId];
-  if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found. PDF may still be parsing.' });
-  const questions = t.modules[section].map(q => ({
-    id: q.id, num: q.num, text: q.text, choices: q.choices, domain: q.domain
-  }));
-  res.json({ testId, section, questions, timeSeconds: MODULE_TIME[section + '_1'] || 35 * 60 });
+  if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found.' });
+  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, choices: q.choices, domain: q.domain }));
+  res.json({ testId, section, questions, timeSeconds: MODULE_TIME[section] || 35 * 60 });
 });
 
-// Submit answers and get score
 app.post('/submit', (req, res) => {
-  const { testId, section, answers, sid } = req.body;
+  const { testId, section, answers } = req.body;
   if (!testId || !section || !answers) return res.status(400).json({ error: 'testId, section, answers required' });
   const t = _questionBank[testId];
   if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found' });
@@ -397,60 +241,58 @@ app.post('/submit', (req, res) => {
     if (isCorrect) correct++; else incorrect++;
     return { id: q.id, num: q.num, chosen, correct: q.answer, status: isCorrect ? 'correct' : (q.answer ? 'incorrect' : 'submitted') };
   });
-  const total = questions.length;
   const hasAnswers = questions.some(q => q.answer);
-  const score = hasAnswers ? Math.round((correct / total) * 100) : null;
-  res.json({ testId, section, correct, incorrect, omitted, total, score, results });
+  res.json({ testId, section, correct, incorrect, omitted, total: questions.length, score: hasAnswers ? Math.round(correct / questions.length * 100) : null, results });
 });
 
-// Get hint/explanation for a question
 app.post('/hint', (req, res) => {
-  const { testId, section, questionId, chosen } = req.body;
+  const { testId, section, questionId } = req.body;
   if (!testId || !section || !questionId) return res.status(400).json({ error: 'testId, section, questionId required' });
   const t = _questionBank[testId];
   if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found' });
   const q = t.modules[section].find(x => x.id === questionId);
   if (!q) return res.status(404).json({ error: 'Question not found' });
-  let hint = '';
-  if (q.domain === 'math') {
-    hint = 'Math approach:\n1. Identify what the question is asking\n2. Write down the given information\n3. Choose the appropriate formula or strategy\n4. Solve step by step\n5. Check your answer by plugging back in';
-  } else {
-    hint = 'Reading & Writing approach:\n1. Read the question stem carefully\n2. Identify the key words in the question\n3. Go back to the passage and find the relevant section\n4. Use Process of Elimination\n5. The correct answer must be directly supported by the text';
-  }
-  if (q.explanation) hint = q.explanation;
+  const hint = q.explanation || (q.domain === 'math'
+    ? 'Math approach:\n1. Identify what the question is asking\n2. Write down the given information\n3. Choose the appropriate formula or strategy\n4. Solve step by step\n5. Check your answer by plugging back in'
+    : 'Reading & Writing approach:\n1. Read the question stem carefully\n2. Go back to the passage and find the relevant section\n3. Use Process of Elimination\n4. The correct answer must be directly supported by the text');
   res.json({ questionId, hint, answer: q.answer, domain: q.domain });
 });
 
-// AI chat endpoint
-app.post('/chat', (req, res) => {
-  const { message, context, sid } = req.body;
+app.post('/chat', async (req, res) => {
+  const { message, context } = req.body;
   if (!message || typeof message !== 'string') return res.status(400).json({ error: 'No message provided.' });
-  const reply = satChatReply(message, context || {});
-  res.json({ reply });
+
+  const system = 'You are an expert SAT tutor helping students prepare for the Digital SAT. ' +
+    'Give clear, concise, step-by-step explanations. For math show your work. ' +
+    'For reading/writing cite the relevant passage text. Be encouraging and direct.';
+
+  let user = message;
+  if (context && context.questionText) {
+    user = 'SAT Question:\n' + context.questionText;
+    if (context.choices) user += '\nChoices: ' + Object.entries(context.choices).map(([k,v]) => k+') '+v).join(' | ');
+    if (context.chosen) user += '\nStudent answered: ' + context.chosen;
+    if (context.correct) user += '\nCorrect answer: ' + context.correct;
+    user += '\n\nStudent asks: ' + message;
+  }
+
+  const llmReply = await callLLM(system, user);
+  res.json({ reply: llmReply || satChatReply(message, context || {}), ai: !!llmReply });
 });
 
-// Mode detection (local vs public)
 app.get('/mode', (req, res) => {
-  const isPublic = !!(req.headers['cf-connecting-ip'] || req.headers['x-forwarded-for']);
-  res.json({ local: !isPublic });
+  res.json({ local: !(req.headers['cf-connecting-ip'] || req.headers['x-forwarded-for']) });
 });
-
-function openBrowser(url) { exec('start "" "' + url + '"'); }
 
 // ── Start ─────────────────────────────────────────────────────────────────────
 const PORT = parseInt(process.env.PORT || PORT_DEFAULT);
-const server = http.createServer(app);
-server.listen(PORT, '0.0.0.0', () => {
-  const url = 'http://localhost:' + PORT;
+http.createServer(app).listen(PORT, '0.0.0.0', () => {
   console.log('');
   console.log('╔══════════════════════════════════════════════════════╗');
   console.log('║   📚  AllaML SAT Practice Platform                  ║');
   console.log('╠══════════════════════════════════════════════════════╣');
-  console.log('║   Local:  ' + url.padEnd(43) + '║');
+  console.log('║   Local:  http://localhost:' + String(PORT).padEnd(26) + '║');
   console.log('║   Public: https://sat.allaml.ai                     ║');
   console.log('╚══════════════════════════════════════════════════════╝');
   console.log('');
-  if (process.env.NODE_ENV !== 'production') openBrowser(url);
-  console.log('Parsing SAT PDFs in background...');
-  buildQuestionBank().catch(e => console.error('Bank build error:', e.message));
+  if (process.env.NODE_ENV !== 'production') exec('start "" "http://localhost:' + PORT + '"');
 });
