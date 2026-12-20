@@ -235,7 +235,7 @@ app.get('/questions', (req, res) => {
   if (!testId || !section) return res.status(400).json({ error: 'testId and section required' });
   const t = _questionBank[testId];
   if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found.' });
-  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, choices: q.choices, domain: q.domain }));
+  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, passage: q.passage || '', choices: q.choices, answer: q.answer, domain: q.domain, spr: q.spr || false }));
   res.json({ testId, section, questions, timeSeconds: MODULE_TIME[section] || 35 * 60 });
 });
 
