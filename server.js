@@ -280,6 +280,10 @@ function satChatReply(question, context) {
 }
 
 // ── Routes ────────────────────────────────────────────────────────────────────
+app.get('/favicon.svg', (req, res) => { res.set('Cache-Control', 'public, max-age=86400'); res.sendFile(path.join(__dirname, 'public', 'favicon.svg')); });
+app.get('/favicon.ico', (req, res) => { res.set('Cache-Control', 'public, max-age=86400'); res.sendFile(path.join(__dirname, 'public', 'favicon.ico')); });
+app.get('/llama.png', (req, res) => { res.set('Cache-Control', 'public, max-age=86400'); res.sendFile(path.join(__dirname, 'public', 'llama.png')); });
+
 app.get('/health', (req, res) => res.sendStatus(200));
 
 app.get('/robots.txt', (req, res) => {
@@ -314,7 +318,57 @@ app.get('/tests', (req, res) => {
       totalQ
     };
   });
-  res.json({ tests, bankReady: _bankReady });
+  // Prepend the Full SAT Simulation as the first option
+  const simulation = {
+    testId: 'simulation',
+    label: '\uD83C\uDFAF Full SAT Simulation',
+    simulation: true,
+    modules: ['RW', 'Math'],
+    moduleLabels: {
+      'RW': 'Reading & Writing (27 questions, randomized)',
+      'Math': 'Math (22 questions, randomized)'
+    },
+    totalQ: 49,
+    description: 'Randomized questions drawn from all 11 practice tests — different every time'
+  };
+  res.json({ tests: [simulation, ...tests], bankReady: _bankReady });
+});
+
+// Generate a randomized simulation test — new set every request
+app.get('/questions/simulation', (req, res) => {
+  const section = req.query.section;
+  if (!section || !['RW', 'Math'].includes(section)) return res.status(400).json({ error: 'section must be RW or Math' });
+
+  // Collect all questions of this section across all tests
+  const allQ = [];
+  Object.values(_questionBank).forEach(t => {
+    if (t.modules[section]) allQ.push(...t.modules[section]);
+  });
+
+  // Target counts matching real SAT
+  const target = section === 'RW' ? 27 : 22;
+
+  // Fisher-Yates shuffle
+  const shuffled = allQ.slice();
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
+  // Take target count, re-number 1..N
+  const selected = shuffled.slice(0, target).map((q, idx) => ({
+    id: 'sim_' + section + '_' + (idx + 1) + '_' + q.id,
+    num: idx + 1,
+    text: q.text,
+    passage: q.passage || '',
+    choices: q.choices,
+    answer: q.answer,
+    domain: q.domain,
+    spr: q.spr || false
+  }));
+
+  const timeSeconds = section === 'RW' ? 32 * 60 : 35 * 60;
+  res.json({ testId: 'simulation', section, questions: selected, timeSeconds });
 });
 
 app.get('/questions', (req, res) => {
