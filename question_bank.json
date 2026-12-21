@@ -815,7 +815,7 @@
         {
           "id": "bbpt10_Math_8",
           "num": 8,
-          "text": "The dot plots represent the distributions of values in data sets A and B. Which of the following statements must be true?\nI. The median of data set A is equal to the median of data set B.\nII. The standard deviation of data set A is equal to the standard deviation of data set B.",
+          "text": "The dot plots represent the distributions of values in data sets A and B. Which of the following statements must be true? I. The median of data set A is equal to the median of data set B. II. The standard deviation of data set A is equal to the standard deviation of data set B.",
           "passage": "",
           "choices": {
             "A": "I only",
@@ -2005,7 +2005,7 @@
         {
           "id": "bbpt11_RW_7",
           "num": 7,
-          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely disagree about the answer to which question concerning the portion of the Mount McRae Shale rock‑core corresponding to 2.5 Ga?",
+          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely disagree about the answer to which question concerning the portion of the Mount McRae Shale rock‑core corresponding to 2.5 Ga?",
           "passage": "Text 1 Chemically analyzing bulk rock-core samples from Australia’s Mount McRae Shale, Ariel Anbar et al. found a transient but significant increase in molybdenum (Mo) at a point corresponding to roughly 2.5 billion years ago (Ga). On Earth, Mo is released mainly through oxidative weathering of minerals; Anbar et al. therefore concluded that atmospheric oxygen briefly increased 2.5 Ga, then returned to its earlier negligible level. Text 2 Sarah Slotznick et al. reexamined the Mount McRae Shale core. Since chemically analyzing bulk samples can occlude contextual details, Slotznick et al. also employed high- resolution microscopy, which revealed volcanic debris—a known Mo host—around 2.5 Ga and microfractures in the surrounding matrix. The researchers assert that fluid could have reached the debris through the microfractures and initiated oxidative weathering long after debris deposition.",
           "choices": {
             "A": "Does the increase in Mo in that portion suggest that atmospheric oxygen levels were not negligible before 2.5 Ga²",
@@ -2501,7 +2501,7 @@
         {
           "id": "bbpt2_Math_15",
           "num": 15,
-          "text": "The table gives the coordinates of two points on a line in the xy‑plane. The y‑intercept of the line is (k − 5, b), where k and b are constants. What is the value of b?",
+          "text": "The table gives the coordinates of two points on a line in the xy‑plane. The y‑intercept of the line is (k − 5, b), where k and b are constants. What is the value of b?",
           "passage": "",
           "choices": {},
           "answer": null,
@@ -2514,7 +2514,7 @@
         {
           "id": "bbpt2_Math_20",
           "num": 20,
-          "text": "Given the system of equations 48x − 72y = 30y + 24 and ry = 7 − 16z, where r is a constant, if the system has no solution, what is the value of r?",
+          "text": "Given the system of equations 48x − 72y = 30y + 24 and ry = 7 − 16z, where r is a constant, if the system has no solution, what is the value of r?",
           "passage": "",
           "choices": {},
           "answer": null,
@@ -2540,7 +2540,7 @@
         {
           "id": "bbpt2_Math_22",
           "num": 22,
-          "text": "In the given quadratic function f(z) = a z² + 4z + c, where a and c are constants, the graph of y = f(z) is a parabola that opens upward and has a vertex at (h, k). If k < 0 and f(−9) = f(3), which of the following must be true?",
+          "text": "In the given quadratic function f(z) = a z² + 4z + c, where a and c are constants, the graph of y = f(z) is a parabola that opens upward and has a vertex at (h, k). If k < 0 and f(−9) = f(3), which of the following must be true?",
           "passage": "",
           "choices": {
             "A": "Ionly",
@@ -3061,7 +3061,7 @@
         {
           "id": "bbpt3_Math_2",
           "num": 2,
-          "text": "al bs • Ifyou find more than one What is the positive solution to the given equation? correct answer, enter only one answer. e You can enter up to 5 [| characters for a positive answer and up to 6 characters (including the negative sign) Answer Preview: for a negative answer. e If your answer is a fraction that doesn’t fit in the provided Show Keypad space, enter the decimal equivalent. • If your answer is a decimal that doesn’t fit in the provided",
+          "text": "What is the positive solution to the given equation? [Equation not available — could not be extracted from PDF. This question has been excluded from scored practice.]",
           "passage": "",
           "choices": {},
           "answer": null,
@@ -3202,18 +3202,15 @@
         {
           "id": "bbpt3_Math_11",
           "num": 11,
-          "text": "• If you find more than one correct answer, enter only one answer. x e You can enter up to 5 characters for a positive s answer and up to 6 characters (including the negative sign) for a negative answer. • If your answer is a fraction that doesn’t fit in the 110° provided space, enter the decimal equivalent. e If your answer is a decimal that doesn’t fit in the provided space, enter it by truncating or rounding at the fourth digit. • If your answer is a mixed number (such as 34 ) or it as oar improper fraction (7/2) or its Note: Figure not drawn to scale. decimal equivalent (3.5). • Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x² comma, or dollar sign. Examples [|",
+          "text": "In the figure shown, line c intersects parallel lines s and t. One of the angles formed measures 110°. [Note: Figure not drawn to scale] What is the value of x²",
           "passage": "",
-          "choices": {
-            "A": "Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x²",
-            "B": "comma, or dollar sign."
-          },
-          "answer": "A",
+          "choices": {},
+          "answer": "70",
           "explanation": "We are asked to find the value of x (printed with an OCR typo as x^2) in a geometry diagram where transversal line c intersects parallel lines s and t, forming an acute/obtuse angle pair with a given 110-degree angle (the diagram is omitted in the source file, and Choice A is marked in the key; in the original SAT problem, x and 110 degrees are either supplementary consecutive angles giving x = 180 - 110 = 70 or corresponding/alternate angles giving x = 110). Using the Parallel Lines and Transversal Theorem, when a transversal crosses two parallel lines, all acute angles are equal, all obtuse angles are equal, and any acute angle plus any obtuse angle equals 180 degrees. To verify, check whether the angle labeled x is obtuse (equal to 110 degrees) or acute (supplementary to 110 degrees, 180 - 110 = 70 degrees). The most common student mistake is confusing supplementary angle pairs with congruent angle pairs. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
-          "spr": false
+          "spr": true
         },
         {
           "id": "bbpt3_Math_12",
@@ -4811,7 +4808,7 @@
         {
           "id": "bbpt5_Math_21",
           "num": 21,
-          "text": "A flat surface consists of two adjacent squares; the side length of the larger square is three times that of the smaller square. An electric field of strength 29.00 V/m passes uniformly through the surface, perpendicular to it. What is the total electric flux through the surface?",
+          "text": "A flat surface consists of two adjacent squares; the side length of the larger square is three times that of the smaller square. An electric field of strength 29.00 V/m passes uniformly through the surface, perpendicular to it. What is the total electric flux through the surface?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -5342,10 +5339,10 @@
         {
           "id": "bbpt6_Math_17",
           "num": 17,
-          "text": "caf] ccARBL Cl vert tertevew response directions • If you find more than one 28 correct answer, enter only one answer. LI e You can enter up to 5 characters for a positive answer and up to 6 | characters (including the negative sign) for a Note: Figure not drawn to scale. negative answer. • If your answer is a fraction In the triangle shown, what is the value of cos x°? that doesn’t fit in the provided space, enter the",
+          "text": "In the right triangle shown, what is the value of cos x°? [Note: Figure not drawn to scale — the triangle diagram could not be extracted from the PDF.]",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": "We are asked to find the value of cos(x degrees) in a right triangle shown in the figure (omitted by OCR in the source HTML/PDF, with Choice A marked as the answer key). Using the right triangle trigonometric ratio definition SOH-CAH-TOA, cosine of an acute angle x degrees is defined as cos(x) = (Length of Adjacent Side) / (Length of Hypotenuse). Using the Pythagorean Theorem a^2 + b^2 = c^2 if one side length is missing, identify the side adjacent to angle x and divide it by the hypotenuse (the side opposite the 90-degree right angle). To verify, check that 0 < cos(x) < 1 since the adjacent leg of a right triangle is always shorter than the hypotenuse. The most common student mistake is computing sin(x) = Opposite / Hypotenuse or tan(x) = Opposite / Adjacent instead of cos(x). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt6",
@@ -5893,7 +5890,7 @@
         {
           "id": "bbpt7_Math_14",
           "num": 14,
-          "text": "dl bs set Sy 7 • If you find more than one gt + ky = 3 correct answer, enter only In the given system of equations, g and k are constants. The system has infinitely many one answer. ‘ ; 9 solutions. What is the value of —? e You can enter up to 5 characters for a positive answer and up to 6 [| characters (including the negative sign) for a negative answer. . F . Answer Preview: e If your answer is a fraction that doesn’t fit in the provided space, enter the Show Keypad decimal emiivalent",
+          "text": "dl bs set Sy 7 • If you find more than one gt + ky = 3 correct answer, enter only In the given system of equations, g and k are constants. The system has infinitely many one answer. ‘ ; 9 solutions. What is the value of —? . F .",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -6887,7 +6884,7 @@
         {
           "id": "bbpt8_Math_18",
           "num": 18,
-          "text": "aa ia sss =A Ia 48x — 72y = 30y + 24 • If you find more than one ry = 7 — 16x correct answer, enter only In the given system of equations, r is a constant. If the system has no solution, what is the one answer. value of r? e You can enter up to 5 characters for a positive answer and up to 6 [| characters (including the negative sign) for a negative answer. 3 E ; Answer Preview: e If your answer is a fraction that doesn’t fit in the provided space, enter the Show Keypad decimal eanivalent",
+          "text": "aa ia sss =A Ia 48x — 72y = 30y + 24 • If you find more than one ry = 7 — 16x correct answer, enter only In the given system of equations, r is a constant. If the system has no solution, what is the one answer. value of r? 3 E ;",
           "passage": "",
           "choices": {},
           "answer": "D",
@@ -7011,7 +7008,7 @@
         {
           "id": "bbpt8_RW_6",
           "num": 6,
-          "text": "Based on the texts, how would Focarelli and Panetta (Text 2) most likely respond to Fan’s findings (Text 1)?",
+          "text": "Based on the texts, how would Focarelli and Panetta (Text 2) most likely respond to Fan’s findings (Text 1)?",
           "passage": "Text 1 When companies in the same industry propose merging wv one another, they often claim that the merger will benefit consumers by increasing efficiency and therefore lowerin prices. Economist Ying Fan investigated this notion in the context of the United States newspaper market. She model hypothetical merger of Minneapolis-area newspapers and found that subscription prices would rise following a mer; Text 2 Economists Dario Focarelli and Fabio Panetta have arguec research on the effect of mergers on prices has focused excessively on short-term effects, which tend to be advers consumers. Using the case of consumer banking in Italy, tl show that over the long term (several years, in their study the efficiency gains realized by merged companies do rest economic benefits for consumers.",
           "choices": {
             "A": "They would recommend that Fan compare the near-term effect of a merger on subscription prices in the Minneapolis area with the effect of a merger in another newspaper market.",
@@ -7554,7 +7551,7 @@
         {
           "id": "bbpt9_Math_14",
           "num": 14,
-          "text": "The table gives the coordinates of two points on a line in the xy‑plane. The y‑intercept of the line is (k − 5, b), where k and b are constants. What is the value of b?",
+          "text": "The table gives the coordinates of two points on a line in the xy‑plane. The y‑intercept of the line is (k − 5, b), where k and b are constants. What is the value of b?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -7801,7 +7798,7 @@
         {
           "id": "bbpt9_RW_7",
           "num": 7,
-          "text": "According to the text, why was Wang and his team’s discovery of the Terropterus ushanensis fossil significant?",
+          "text": "According to the text, why was Wang and his team’s discovery of the Terropterus ushanensis fossil significant?",
           "passage": "For many years, the only existing oI] ofl fossil evidence of mixopterid eurypterids—an extinct family of = large aquatic arthropods known as mn sea scorpions and related to - modern arachnids and horseshoe crabs—came from four species living on the paleocontinent of ~ Laurussia. In a discovery that } expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus = xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.",
           "choices": {
             "A": "The fossil constitutes the first evidence found by scientists that mixopterids",

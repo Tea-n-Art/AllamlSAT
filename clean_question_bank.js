@@ -50,16 +50,34 @@ each(q=>{
 });
 console.log(`  Fixed ${n2} questions`); totalFixed+=n2;
 
-// ── Step 3: Strip garbage prefixes ────────────────────────────────────────
-console.log('Step 3: Stripping garbage prefixes...');
+// ── Step 3: Strip garbage prefixes & SPR directions ─────────────────────
+console.log('Step 3: Stripping garbage prefixes and SPR directions...');
 let n3=0;
+const SPR_PATTERNS = [
+  /[•e]\s*If you find more than one correct answer[^.]+\.\s*/gi,
+  /[•e]\s*You can enter up to \d+ characters[^.]+\.\s*/gi,
+  /[•e]\s*If your answer is a fraction[^.]+\.\s*/gi,
+  /[•e]\s*If your answer is a decimal[^.]+\.\s*/gi,
+  /[•e]\s*If your answer is a mixed number[^.]+\.\s*/gi,
+  /[•e]\s*Don['\u2019]t enter symbols[^.]+\.\s*/gi,
+  /x e You can[^.]+\.\s*/gi,
+  /Examples \[[\s\S]*$/i,
+  /Answer Preview:[^\n]*/gi,
+  /response directions[^\n]*/gi,
+];
 each(q=>{
-  if(!q.passage)return; const orig=q.passage;
-  q.passage=q.passage.replace(/^(rag\]?\s*ed?\s*|mal\s*a\]\s*|Al\s*[aA]\]\s*|[a-z]{1,3}\]\s*ed?\s*|rag\]\s*fa\s*|—oOneeeee\s*(dl\s*ea\s*)?)/i,'')
-    .replace(/^(7\s*¢\s*|fa\s+(?=While)|qq\s+(?=taken))/i,'').trim();
-  if(q.passage!==orig)n3++;
+  if(!q.text)return; const orig=q.text;
+  // Strip garbage passage prefixes
+  if(q.passage){
+    q.passage=q.passage.replace(/^(rag\]?\s*ed?\s*|mal\s*a\]\s*|Al\s*[aA]\]\s*|[a-z]{1,3}\]\s*ed?\s*|rag\]\s*fa\s*|—oOneeeee\s*(dl\s*ea\s*)?)/i,'').replace(/^(7\s*¢\s*|fa\s+(?=While)|qq\s+(?=taken))/i,'').trim();
+  }
+  // Strip SPR directions from question text
+  let t=q.text;
+  for(const pat of SPR_PATTERNS)t=t.replace(pat,'');
+  t=t.replace(/\s+/g,' ').trim();
+  if(t!==orig&&t.length>20){q.text=t;n3++;}
 });
-console.log(`  Fixed ${n3} passages`); totalFixed+=n3;
+console.log(`  Fixed ${n3} questions`); totalFixed+=n3;
 
 // ── Step 4: Null invalid answers ──────────────────────────────────────────
 console.log('Step 4: Validating answers...');
