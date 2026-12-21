@@ -719,8 +719,10 @@ function askHint(qId) {
   // On mobile, use in-page overlay instead of popup window
   function closeExplainOverlay(){var o=document.getElementById('explainOverlay');if(o)o.style.display='none';document.body.style.overflow='';}
   var isMobile = window.innerWidth <= 640;
-  var w = isMobile ? null : window.open('about:blank', 'explanation_' + popupId,
+  if (!isMobile && _explainWin && !_explainWin.closed) _explainWin.close();
+  var w = isMobile ? null : window.open('about:blank', 'sat_explain',
     'width=740,height=640,scrollbars=yes,resizable=yes,toolbar=no,menubar=no,location=no,status=no');
+  if (!isMobile) _explainWin = w;
   if (isMobile) {
     // Create full-screen overlay for mobile
     var overlay = document.getElementById('explainOverlay');
@@ -804,6 +806,7 @@ function closeFAQ() { document.getElementById('faqModal').classList.remove('show
 // ── Explanation popup window ──────────────────────────────────────────────────
 var _explanations = {};
 var _explainCount = 0;
+var _explainWin = null;
 
 function openExplanationPopup(id) {
   var html = _explanations[id];
