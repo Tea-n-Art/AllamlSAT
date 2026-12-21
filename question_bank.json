@@ -768,8 +768,12 @@
           "graph": {
             "type": "desmos",
             "expressions": [
-              "y=-16(x-5.6)^2+502"
-            ]
+              "y=-16(x-5.6)^{2}+502"
+            ],
+            "xMin": 0,
+            "xMax": 12,
+            "yMin": 0,
+            "yMax": 550
           }
         },
         {
@@ -1727,16 +1731,16 @@
             "type": "chartjs",
             "chartType": "bar",
             "labels": [
-              "0-5",
-              "5-10",
-              "10-15",
-              "15-20",
-              "20-25",
-              "25-30"
+              "0–5",
+              "5–10",
+              "10–15",
+              "15–20",
+              "20–25",
+              "25–30"
             ],
             "datasets": [
               {
-                "label": "Data Set A â€” Points per Player (n=50)",
+                "label": "Number of players",
                 "data": [
                   18,
                   14,
@@ -1745,14 +1749,12 @@
                   3,
                   1
                 ],
-                "backgroundColor": "#4f8ef7",
-                "borderColor": "#4f8ef7",
-                "tension": 0.3
+                "backgroundColor": "#4f8ef7"
               }
             ],
             "xLabel": "Number of points",
             "yLabel": "Number of players",
-            "title": "Data Set A â€” Points per Player (n=50)"
+            "title": "Data Set A — Points per Player (n=50)"
           }
         },
         {
@@ -3853,14 +3855,11 @@
                   36,
                   28
                 ],
-                "backgroundColor": "#4f8ef7",
-                "borderColor": "#4f8ef7",
-                "tension": 0.3
+                "backgroundColor": "#4f8ef7"
               }
             ],
             "xLabel": "Group",
-            "yLabel": "Number of cans",
-            "title": "Cans collected"
+            "yLabel": "Number of cans"
           }
         },
         {
@@ -4254,7 +4253,8 @@
           "explanation": "Text 1 describes the discovery that both humans and three-banded panther worms have an EGR gene linked to regeneration as 'An especially promising discovery' for understanding human regeneration. Text 2, written by the researchers who made the discovery, cautions: 'However, as the team pointed out, the gene functions very differently in humans than it does in panther worms. Srivastava has likened EGR to a switch that activates other genes involved in regeneration in panther worms, [but] how this switch operates in humans remains unclear.' Because EGR's role in human regeneration is still unknown, Text 1's optimism about what it reveals for humans is premature. Choice D ('It is premature given that the specific function of EGR in human regeneration remains largely unproven') accurately reflects Text 2's caveat. Choice A is wrong because Text 2 is about the exact same EGR research. Choice B is wrong because Text 2 emphasizes uncertainty about human function rather than calling Text 1 simplistic. Choice C is wrong because Text 1's claim goes beyond panther worms to emphasize human regeneration. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt4_RW_10",
@@ -4894,7 +4894,8 @@
           "explanation": "The passage states: 'It may seem that the optimal strategy for an animal pursuing prey or escaping predators is to move at maximal speed, but the energy expense of exploiting maximal speed may disfavor such a strategy even in escape contexts, as evidenced by the fact that____.' Note that the bar graph is corrupted in the source file and OCR split the choices across A, B, C, and D, with Choice D ('multiple lizard species move at an average of less [than 100% of their maximal speed when escaping predation]') tagged as the answer key. Showing that many lizard species run below top speed even when fleeing predators directly supports the claim that energy costs disfavor maximal speed in escape contexts. Choices A, B, and C form a distractor comparing escape speed to pursuit speed without addressing why animals avoid 100% maximal speed. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt5_RW_13",
@@ -5440,7 +5441,8 @@
           "explanation": "The passage states that Elizabeth Asiedu found a negative correlation between natural-resource extraction and foreign investment in developing countries: 'This may appear counterintuitiveâ€”resource extraction requires initial investments... at scales best met by multinational corporationsâ€”but Asiedu notes that natural-resource industries' boom-bust cycle can destabilize local currencies and increase developing countries' vulnerability to external shocks, creating levels of uncertainty to which foreign investors are typically averse.' Thus, the main idea is that even though resource extraction seems like it would attract foreign investment, its economic instability actually drives investors away. Note that OCR split the full correct option ('Although one might expect that foreign investment would increase as natural-[resource extraction increases, the economic instability associated with resource extraction] can lead to unattractive conditions for investors') across Choice A and Choice B, while Choice C was tagged in the OCR key. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt6_RW_9",
@@ -6247,7 +6249,8 @@
           "explanation": "The passage states that early Earth had a 'stagnant lid' tectonic regime with 'no interaction between the lithosphere and the underlying mantle,' which transitioned 3.2 billion years ago to a 'tectonic plate regime, in which the lithosphere is fractured into dynamic plates that in turn allow lithospheric and mantle material to mix.' To support dating this transition to 3.2 billion years ago, rocks formed after 3.2 billion years ago should show evidence of lithospheric and mantle material mixing, whereas rocks older than 3.2 billion years should not. Note that OCR truncated the choices into fragments across A, B, C, and D, with Choice B ('than 3.2 billion years') marked as the key (representing the end of the original College Board option contrasting rocks younger than 3.2 billion years with those older than 3.2 billion years). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt7",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt7_RW_9",
@@ -6623,26 +6626,25 @@
             ],
             "datasets": [
               {
-                "label": "",
+                "label": "% of cars",
                 "data": [
-                  4,
+                  5,
                   8,
-                  12,
+                  10,
                   15,
                   20,
                   40,
-                  18,
-                  10,
-                  6
+                  12,
+                  6,
+                  4
                 ],
-                "backgroundColor": "#4f8ef7",
                 "borderColor": "#4f8ef7",
+                "backgroundColor": "rgba(79,142,247,0.1)",
                 "tension": 0.3
               }
             ],
             "xLabel": "Model Year",
-            "yLabel": "Percent of Cars (%)",
-            "title": ""
+            "yLabel": "Percent of Cars (%)"
           }
         },
         {
@@ -7092,7 +7094,8 @@
           "explanation": "The prompt asks: 'Based on the information in the table, at what depth does the southern stoplight loosejaw live?' Looking directly at the table row labeled 'Southern stoplight loosejaw,' the corresponding entry in the 'Depth below the surface' column is '500-2,000 meters.' Choice A ('500 to 2,000 meters below the surface') accurately reports this exact depth range. Choice B ('250 to 500 meters below the surface') misreads the table values (250-2,000 meters is the depth for the black seadevil). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt8",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt8_RW_13",
@@ -7778,7 +7781,8 @@
           "explanation": "The passage states that previously, 'the only existing fossil evidence of mixopterid eurypterids... came from four species living on the paleocontinent of Laurussia. In a discovery that expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.' Note that in the source file, Choices B and C were omitted by OCR and Choice D ('The fossil constitutes the first evidence found by scientists that mixopterids [lived on the paleocontinent of Gondwana]') is marked as the answer key. Choice A is an identical truncated prefix of Choice D. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt9",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt9_RW_8",
