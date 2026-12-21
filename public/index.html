@@ -173,7 +173,7 @@ main{flex:1;max-width:900px;margin:0 auto;width:100%;padding:24px 16px}
 <!-- AI Chat Panel -->
 <div id="chatPanel" class="hidden">
   <div class="chat-header">
-    <h3>&#129302; SAT AI Tutor</h3>
+    <h3><img src="/llama.png" alt="AI" style="width:18px;height:18px;object-fit:contain;vertical-align:middle"> SAT AI Tutor</h3>
     <button class="chat-close" onclick="toggleChat()">&#10005;</button>
   </div>
   <div class="chat-messages" id="chatMessages"></div>
@@ -182,7 +182,7 @@ main{flex:1;max-width:900px;margin:0 auto;width:100%;padding:24px 16px}
     <button class="chat-send" onclick="sendChat()">Send</button>
   </div>
 </div>
-<button id="chatToggle" onclick="toggleChat()" title="SAT AI Tutor">&#129302;</button>
+<button id="chatToggle" onclick="toggleChat()" title="SAT AI Tutor"><img src="/llama.png" alt="AI" style="width:18px;height:18px;object-fit:contain;vertical-align:middle"></button>
 
 <script>
 'use strict';
@@ -225,8 +225,8 @@ function renderHome() {
     '<div class="card"><h2>&#128196; Select a Practice Test</h2>' +
     '<div id="testGrid" class="test-grid"><div style="color:var(--muted);font-size:13px">Loading tests...</div></div>' +
     '</div>' +
-    '<div class="card"><h2>&#129302; About the AI Tutor</h2>' +
-    '<p style="font-size:13px;color:var(--muted);line-height:1.6">The built-in AI tutor can explain SAT strategies, walk through question types, and answer your questions about the test. Click the &#129302; button in the bottom-right corner to open it. During a test, click <strong>Explain</strong> on any question for a step-by-step walkthrough.</p>' +
+    '<div class="card"><h2><img src="/llama.png" alt="AI" style="width:18px;height:18px;object-fit:contain;vertical-align:middle"> About the AI Tutor</h2>' +
+    '<p style="font-size:13px;color:var(--muted);line-height:1.6">The built-in AI tutor can explain SAT strategies, walk through question types, and answer your questions about the test. Click the <img src="/llama.png" alt="AI" style="width:18px;height:18px;object-fit:contain;vertical-align:middle"> button in the bottom-right corner to open it. During a test, click <strong>Explain</strong> on any question for a step-by-step walkthrough.</p>' +
     '</div>' +
     '<div class="card" style="border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.04)">' +
     '<h2 style="color:var(--yellow)">&#9888;&#65039; Edition Notice</h2>' +
@@ -403,7 +403,7 @@ function renderQuestion() {
     html += '<div class="card" style="margin-top:0;background:rgba(34,197,94,.05);border-color:rgba(34,197,94,.3)">' +
       '<div style="font-size:12px;font-weight:700;color:var(--green);margin-bottom:6px">&#10003; Correct Answer: ' + q.answer + '</div>' +
       '<div style="font-size:13px;color:var(--muted)">' + (q.explanation || 'No explanation available for this question.') + '</div>' +
-      '<button class="action-btn secondary" style="margin-top:10px;font-size:12px" onclick="askHint(\'' + q.id + '\')">&#129302; Ask AI Tutor</button>' +
+      '<button class="action-btn secondary" style="margin-top:10px;font-size:12px" onclick="askHint(\'' + q.id + '\')"><img src="/llama.png" alt="AI" style="width:18px;height:18px;object-fit:contain;vertical-align:middle"> Ask AI Tutor</button>' +
       '</div>';
   }
 
@@ -413,7 +413,7 @@ function renderQuestion() {
     '<button class="flag-btn ' + (isFlagged ? 'flagged' : '') + '" onclick="toggleFlag(\'' + q.id + '\')">' +
     (isFlagged ? '&#9873; Flagged' : '&#9873; Flag') + '</button>' +
     '</div>' +
-    '<button class="action-btn secondary" style="font-size:12px" onclick="askHint(\'' + q.id + '\')" title="Ask AI Tutor">&#129302; Explain</button>' +
+    '<button class="action-btn secondary" style="font-size:12px" onclick="askHint(\'' + q.id + '\')" title="Ask AI Tutor"><img src="/llama.png" alt="AI" style="width:18px;height:18px;object-fit:contain;vertical-align:middle"> Explain</button>' +
     '<div class="nav-right">' +
     (currentQ < total - 1
       ? '<button class="action-btn primary" onclick="nextQ()">Next &rarr;</button>'
