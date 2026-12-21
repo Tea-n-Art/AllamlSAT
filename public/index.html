@@ -892,10 +892,12 @@ function askHint(qId) {
   var context = {
     questionText: q.text, passage: q.passage || '', choices: q.choices || {},
     answer: q.answer || null, correct: q.answer || null, chosen: chosen || null,
-    domain: q.domain, section: currentSection, testId: currentTest, questionNum: q.num
+    domain: q.domain, section: currentSection, testId: currentTest, questionNum: q.num,
+    questionId: q.id, isExplainRequest: true,
+    tableData: q.tableData || null,
+    graph: q.graph || null
   };
   lastChatContext = context;
-  if (q.tableData) lastChatContext.tableData = q.tableData;
 
   // Open popup with a loading state
   var popupId = ++_explainCount;

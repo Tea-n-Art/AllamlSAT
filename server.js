@@ -506,6 +506,26 @@ app.post('/chat', async (req, res) => {
       } else if (/table (above|below|shows)|the table/i.test(context.questionText || '')) {
         parts.push('\nNOTE: This question references a table that was not extractable from the PDF. Please explain the method for solving this type of problem step by step.');
       }
+      // Include graph data if available
+      if (context.graph) {
+        const g = context.graph;
+        if (g.type === 'chartjs' && g.labels && g.datasets && g.datasets[0]) {
+          const rows = g.labels.map((l, i) => l + ': ' + g.datasets[0].data[i] + (g.yLabel ? ' ' + g.yLabel.replace(/[()]/g,'') : '')).join(', ');
+          parts.push('\nGRAPH DATA (' + (g.chartType||'chart') + ') — ' + (g.xLabel||'x') + ' vs ' + (g.yLabel||'y') + ':\n' + rows);
+        } else if (g.type === 'desmos') {
+          parts.push('\nGRAPH: Equations plotted: ' + (g.expressions||[]).join(', '));
+        }
+      }
+      // Include graph data if available
+      if (context.graph) {
+        const g = context.graph;
+        if (g.type === 'chartjs' && g.labels && g.datasets && g.datasets[0]) {
+          const rows = g.labels.map((l, i) => l + ': ' + g.datasets[0].data[i] + (g.yLabel ? ' ' + g.yLabel.replace(/[()]/g,'') : '')).join(', ');
+          parts.push('\nGRAPH DATA (' + (g.chartType||'chart') + ') — ' + (g.xLabel||'x') + ' vs ' + (g.yLabel||'y') + ':\n' + rows);
+        } else if (g.type === 'desmos') {
+          parts.push('\nGRAPH: Equations plotted: ' + (g.expressions||[]).join(', '));
+        }
+      }
     }
     parts.push('\nMy question: ' + message);
     return parts.join('\n');
