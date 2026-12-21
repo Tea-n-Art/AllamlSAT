@@ -1690,7 +1690,7 @@
         {
           "id": "bbpt11_Math_9",
           "num": 9,
-          "text": "B ce Note: Figure not drawn to scale. In the figure shown, BC is parallel to AD and x = 22. Line t passes through points A and C . What is the value of y?",
+          "text": "In the figure shown, BC is parallel to AD and x = 22. Line t passes through points A and C. What is the value of y? [Note: Figure not drawn to scale]",
           "passage": "",
           "choices": {
             "A": "44",
@@ -1808,7 +1808,7 @@
         {
           "id": "bbpt11_Math_15",
           "num": 15,
-          "text": "jf > Q | Note: Figure not drawn to scale. In the figure shown, WZ and XY intersect at point Q, YQ = 21,WQ = 70,WX = 60, and XQ = 120. what is the length of YZ?",
+          "text": "In the figure shown, WZ and XY intersect at point Q, YQ = 21, WQ = 70, WX = 60, and XQ = 120. What is the length of YZ? [Note: Figure not drawn to scale]",
           "passage": "",
           "choices": {
             "A": "36",
@@ -1854,7 +1854,7 @@
         {
           "id": "bbpt11_Math_18",
           "num": 18,
-          "text": "jf > Q | Note: Figure not drawn to scale. In the figure shown, WZ and XY intersect at point Q, YQ = 21,WQ = 70,WX = 60, and XQ = 120. what is the length of YZ?",
+          "text": "[Note: Figure not drawn to scale] In the figure shown, WZ and XY intersect at point Q, YQ = 21,WQ = 70,WX = 60, and XQ = 120. what is the length of YZ?",
           "passage": "",
           "choices": {
             "A": "36",
