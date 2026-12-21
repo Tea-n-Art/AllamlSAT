@@ -58,6 +58,7 @@ main{flex:1;max-width:900px;margin:0 auto;width:100%;padding:24px 16px}
 .test-title{font-size:14px;font-weight:700}
 .timer{font-size:16px;font-weight:800;color:var(--yellow);font-variant-numeric:tabular-nums}
 .timer.warning{color:var(--red)}
+@keyframes spin{to{transform:rotate(360deg)}}
 .progress-bar{height:3px;background:var(--border);border-radius:2px;margin-top:8px}
 .progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width .3s}
 
@@ -624,8 +625,27 @@ function askHint(qId) {
   var popupId = ++_explainCount;
   _explanations[popupId] = null; // will be filled when response arrives
 
-  var w = window.open('about:blank', 'explanation_' + popupId,
+  // On mobile, use in-page overlay instead of popup window
+  var isMobile = window.innerWidth <= 640;
+  var w = isMobile ? null : window.open('about:blank', 'explanation_' + popupId,
     'width=740,height=640,scrollbars=yes,resizable=yes,toolbar=no,menubar=no,location=no,status=no');
+  if (isMobile) {
+    // Create full-screen overlay for mobile
+    var overlay = document.getElementById('explainOverlay');
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.id = 'explainOverlay';
+      overlay.style.cssText = 'position:fixed;inset:0;background:#0f1117;z-index:500;overflow-y:auto;padding:16px';
+      document.body.appendChild(overlay);
+    }
+    overlay.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;position:sticky;top:0;background:#0f1117;padding:8px 0;border-bottom:1px solid #2a2d3a">' +
+      '<h2 style="font-size:15px;font-weight:700;color:#4f8ef7;display:flex;align-items:center;gap:8px"><img src="/llama-icon.png" style="width:20px;height:20px;border-radius:50%"> Solution & Explanation</h2>' +
+      '<button onclick="document.getElementById('explainOverlay').style.display='none'" style="background:#2a2d3a;border:none;color:#e2e8f0;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer">&#10005; Close</button>' +
+      '</div>' +
+      '<div id="explainOverlayContent" style="font-size:14px;line-height:1.8;padding-bottom:40px"><div style="color:#64748b;display:flex;align-items:center;gap:10px"><div style="width:18px;height:18px;border:2px solid #2a2d3a;border-top-color:#4f8ef7;border-radius:50%;animation:spin .8s linear infinite;flex-shrink:0"></div>Getting explanation...</div></div>';
+    overlay.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+  }
 
   var CSS = 'body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0f1117;color:#e2e8f0;padding:28px 32px;line-height:1.8;font-size:15px;max-width:680px;margin:0 auto}' +
     'h1{font-size:17px;font-weight:700;color:#4f8ef7;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid #2a2d3a;display:flex;align-items:center;gap:8px}' +
@@ -661,14 +681,23 @@ function askHint(qId) {
   }).then(function(r){return r.json();}).then(function(data){
     var reply = data.reply || 'Unable to generate explanation.';
     var html = renderMarkdown(reply);
-    if (w && !w.closed) {
+    if (isMobile) {
+      var overlayContent = document.getElementById('explainOverlayContent');
+      if (overlayContent) { overlayContent.innerHTML = html; document.body.style.overflow = ''; }
+    } else if (w && !w.closed) {
       var contentEl = w.document.getElementById('content');
       if (contentEl) contentEl.innerHTML = html;
     }
   }).catch(function(e){
-    if (w && !w.closed && e.name !== 'AbortError') {
-      var contentEl = w.document.getElementById('content');
-      if (contentEl) contentEl.innerHTML = '<p style="color:#ef4444">Could not load explanation. Please try again.</p>';
+    if (e.name !== 'AbortError') {
+      var errHtml = '<p style="color:#ef4444">Could not load explanation. Please try again.</p>';
+      if (isMobile) {
+        var oc = document.getElementById('explainOverlayContent');
+        if (oc) { oc.innerHTML = errHtml; document.body.style.overflow = ''; }
+      } else if (w && !w.closed) {
+        var contentEl = w.document.getElementById('content');
+        if (contentEl) contentEl.innerHTML = errHtml;
+      }
     }
   });
 }
