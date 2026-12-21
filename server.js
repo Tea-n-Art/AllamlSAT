@@ -18,7 +18,7 @@ function callGroq(system, user) {
     const body = JSON.stringify({
       model: GROQ_MODEL,
       messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
-      max_tokens: 8192
+      max_tokens: 512
     });
     const req = https.request({
       hostname: 'api.groq.com',
@@ -436,9 +436,22 @@ app.post('/chat', async (req, res) => {
     }
   }
 
+  // Serve cached explanation if student is asking about the current question
+  if (context && context.questionId && !context.isExplainRequest) {
+    const isAskingAboutQuestion = /explain|why|how|what|correct|wrong|answer|choice|option|step|solve|work|understand|confused|help/i.test(message) && message.length < 200;
+    if (isAskingAboutQuestion) {
+      const q = Object.values(_questionBank).flatMap(t => Object.values(t.modules).flat()).find(q => q.id === context.questionId);
+      if (q && q.explanation) {
+        return res.json({ reply: q.explanation, ai: true, cached: true });
+      }
+    }
+  }
+
   const section = context && context.section === 'RW' ? 'Reading & Writing' : 'Math';
 
-  const system = 'You are an expert SAT tutor. Walk students through SAT questions step by step.\n\n' +
+  const system = 'You are an expert SAT tutor. Answer the student\'s follow-up question concisely.\n' +
+    'Keep your response under 150 words. Be direct and focused — the student already has the full explanation.\n' +
+    'If they ask to re-explain the whole question, tell them to click the Explain button instead.\n\n' +
     'For READING & WRITING questions:\n' +
     '- Quote the exact passage text that supports the answer\n' +
     '- Explain why the correct answer is directly supported by the passage\n' +
