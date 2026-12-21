@@ -18,7 +18,7 @@ function callGroq(system, user) {
     const body = JSON.stringify({
       model: GROQ_MODEL,
       messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
-      max_tokens: 512
+      max_tokens: 1024
     });
     const req = https.request({
       hostname: 'api.groq.com',
@@ -521,7 +521,7 @@ app.post('/chat', async (req, res) => {
   const seemsCutOff = reply && reply.length > 400 && !/[.!?]\s*$/.test(reply.trim());
   const sendGeminiLink = isFallback || seemsCutOff;
 
-  res.json({ reply, ai: !!llmReply, geminiUrl: sendGeminiLink ? geminiUrl : null });
+  res.json({ reply, ai: !!llmReply, geminiUrl: sendGeminiLink ? 'https://gemini.google.com/app' : null, geminiPrompt: sendGeminiLink ? geminiPrompt : null });
 });
 
 app.get('/mode', (req, res) => {

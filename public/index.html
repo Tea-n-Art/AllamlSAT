@@ -827,7 +827,7 @@ function sendChat() {
     removeThinking();
     var reply = data.reply || 'Sorry, I could not get a response. Please try again.';
     var html = renderMarkdown(reply);
-    html += geminiLinkHtml(data.geminiUrl);
+    html += geminiLinkHtml(data.geminiUrl, data.geminiPrompt);
     var div = document.createElement('div');
     div.className = 'msg ai';
     div.innerHTML = html;
@@ -968,7 +968,7 @@ function askHint(qId) {
     signal: _ac.signal
   }).then(function(r){return r.json();}).then(function(data){
     var reply = data.reply || 'Unable to generate explanation.';
-    var html = renderMarkdownWithChatLink(reply) + geminiLinkHtml(data.geminiUrl);
+    var html = renderMarkdownWithChatLink(reply) + geminiLinkHtml(data.geminiUrl, data.geminiPrompt);
     if (isMobile) {
       var overlayContent = document.getElementById('explainOverlayContent');
       if (overlayContent) { overlayContent.innerHTML = html; document.body.style.overflow = ''; }
@@ -978,7 +978,7 @@ function askHint(qId) {
     }
   }).catch(function(e){
     if (e.name !== 'AbortError') {
-      var errHtml = '<p style="color:#ef4444">Could not load explanation. Please try again.</p>' + geminiLinkHtml(context && context.geminiUrl);
+      var errHtml = '<p style="color:#ef4444">Could not load explanation. Please try again.</p>' + geminiLinkHtml('https://gemini.google.com/app', null);
       if (isMobile) {
         var oc = document.getElementById('explainOverlayContent');
         if (oc) { oc.innerHTML = errHtml; document.body.style.overflow = ''; }
