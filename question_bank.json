@@ -1181,9 +1181,12 @@
           "text": "—S>————_—— SEES hich choice completes the text so that it conforms to the conventions of Standard English? (A) They’re | (c) Their |",
           "passage": "d ay British scientists James Watson and E Francis Crick won the Nobel Prize in —_ part for their 1953 paper announcing W the double helix structure of DNA, but it is misleading to say that [ Watson and Crick discovered the double helix. __ findings were based on a famous X-ray image of f DNA fibers, “Photo 51,” developed by ~ X-ray crystallographer Rosalind f Franklin and her graduate student Raymond Gosling. _",
           "choices": {
-            "A": "They’re"
+            "A": "They're",
+            "B": "There",
+            "C": "Their",
+            "D": "Its"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1649,8 +1652,13 @@
           "num": 2,
           "text": "Which choice completes the text with the most logical and precise word or phrase? (@) replicate | ay | critique | By (©) import | ey | 0) suppress | Oy",
           "passage": "Although the government of the Soviet Union attempted to___— Georgi Vladimov’s novel Faithful Ruslan, copies 0 of the book circulated in secret among readers in several parts of the country.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "replicate",
+            "B": "import",
+            "C": "critique",
+            "D": "suppress"
+          },
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt11",
@@ -2514,12 +2522,18 @@
           "num": 14,
           "text": "(hich choice most logically completes the text? (@) diminishing the monetary reward that corporations might derive from their agreements with Indigenous communities. limiting the research that corporations conduct on the resources of the Indigenous communities with which they have signed agreements.",
           "passage": "Ratified by more than 90 countries, the Nagoya Protocol is an a] “ international agreement ensuring = that Indigenous communities are W compensated when their me agricultural resources and knowledge of wild plants and animals are utilized by agricultural corporations. However, the protocol has shortcomings. For example, it allows corporations to insist that their agreements with communities to conduct research on the commercial uses of the communities’ resources and knowledge remain confidential. Therefore, some Indigenous advocates express concern that the protocol may have the unintended effect of",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "diminishing the monetary reward that corporations might derive from their agreements with Indigenous communities.",
+            "B": "limiting the research that corporations conduct on the resources of the Indigenous communities with which they have signed agreements.",
+            "C": "preventing corporations from independently verifying the commercial value of the resources they share with Indigenous communities.",
+            "D": "requiring corporations to share all profits equally with the Indigenous communities whose resources they utilize."
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
-          "section": "RW"
+          "section": "RW",
+          "spr": false
         },
         {
           "id": "bbpt2_RW_15",
@@ -3840,8 +3854,13 @@
           "num": 10,
           "text": "est Number of vier ar Which choice most effectively uses data from the graph to complete the text? oo @ Washington had between 600 and 800 organic a New York had fewer than 800 organic farms. | | © Wisconsin and Iowa each had between 1,200 and 1,400 organic farms. com 7 F RM ® Pennsylvania had more than 1,200 organic reduce environmental harm by rs made with synthetic materials. in the United States, but they have ment of Agriculture, in 2016",
           "passage": "US States with the Great Organic Farms i 2,800 2,600 FS 2,400 & 2,200 2,000 g 1,800 & 1,600 5 1,400 ‘5 1,200 5 1,000 £600 ra 400 A a oe & i Ya \\ O S re Se Organic farming is a method of growing food that tries to using natural forms of pest control and avoiding fertilize Organic farms are still a small fraction of the total farms been becoming more popular. According to the US Depart California had between 2,600 and 2,800 organic farms an",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "Washington had between 600 and 800 organic farms.",
+            "B": "New York had fewer than 800 organic farms.",
+            "C": "Wisconsin and Iowa each had between 1,200 and 1,400 organic farms.",
+            "D": "Pennsylvania had more than 1,200 organic farms."
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -4400,12 +4419,18 @@
           "num": 10,
           "text": "ma fa in rating for participants Which choice most effectively uses data from the table to in the control group complete the statement? 3.9 @) ranged from 5.0 to 92.00, indicating that well-being varied widely from participant to participant. were lower for two measures, with the rating for only one measure indicating greater well-being for 5.4 these participants. comes for patients taking ©) ranged from 3.9 to 46.00, with no rating indicating . Patients normally aren’t greater well-being in any measure for these a study to see if there participants. is measures to evaluate 1 each measure. Compared sroup, the mean ratings @) were higher for all three measures, indicating greater overall well-being for these participants.",
           "passage": "Mean Ratings for Patients after 21 Day Mean rating for participants Meg Measure aware of taking a placebo Symptom severit reduction uality of life improvement To test whether a medication is effective, scientists compare out it and patients taking a placebo (a medically inactive substance) told they’re receiving a placebo, but a research team conducted might be a medical benefit to telling them. The team used variot participants, with higher ratings indicating greater well-being it to the mean ratings after 21 days for participants in the control for participants who were aware of taking a placebo",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "ranged from 5.0 to 9.2, indicating that well-being varied widely from participant to participant despite the absence of an active treatment.",
+            "B": "were lower across all measured categories, demonstrating that the control group experienced consistently poorer outcomes than the treatment group.",
+            "C": "were higher for two measures, with the rating for only one measure indicating greater well-being for participants who knew they were taking a placebo compared to those who did not.",
+            "D": "showed no statistically significant difference from the treatment group, suggesting that the placebo effect alone accounts for the entirety of the medication's apparent benefits."
+          },
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "spr": false
         },
         {
           "id": "bbpt5_RW_11",
@@ -5010,12 +5035,18 @@
           "num": 13,
           "text": "EE RM Which choice best describes data from the table that support Persad and her colleagues’ conclusion? hange in eee sed ® If baseline precipitation is somewhat concentrated, the amount of water SESEROn. being used for irrigation will increase 0.4% for surface water and 0.9% for groundwater, whereas the amount of water entering aquifers will increase 11.0% if baseline precipitation is evenly distributed. If baseline precipitation is somewhat concentrated, water use for irrigation will increase only slightly, whereas it will increase 9.0% for 19 surface water and 7.9% for groundwater if baseline precipitation is evenly distributed. otal annual senaill © If baseline precipitation is somewhat concentrated, the amount of water (s. University entering aquifers will increase 4.9%, while the amount being used for mathe irrigation will increase 0.4% for surface water and 0.9% for groundwater. sation > concluded (©) If baseline precipitation is somewhat concentrated, water use for higher irrigation will decline by a small amount, whereas it will increase 11.0% irrigation for surface water and 9.0% for groundwater if baseline precipitation is that evenly distributed.",
           "passage": "ee ee ee eee ee ne ee ee ee ee a ee eee ee ee ee Te ees Pee ee Concentration Increases as Climate Models Predict % change in % change in Baseline water surface water % C concentration of entering used for groun annual precipitation aquifers irrigation for} Precipitation is currently somewhat concentrated Precipitation is currently evenly 11.0 distributed Some climate models for the western United States predict that while t precipitation may remain unchanged from the present level, precipita become concentrated into fewer but more intense rain and snow even of Texas climate scientist Geeta Persad and her colleagues simulated h amount of water entering aquifers and the amount being used for irri; purposes would change if this were to occur. Persad and her colleague: that concentration of precipitation into fewer events would result in a number of dry days, triggering more irrigation, but that this change in output is highly sensitive to the baseline concentration of precipitation currently exists in an area.",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "When baseline precipitation is evenly distributed, the amount of water used for irrigation will increase by 0.4% for surface water and 0.9% for groundwater, whereas the amount of water entering aquifers will increase by 11.0%.",
+            "B": "When baseline precipitation is currently somewhat concentrated, the projected changes in water use and aquifer recharge are significantly lower across all measured categories than when baseline precipitation is evenly distributed.",
+            "C": "When baseline precipitation is evenly distributed, the percentage changes for surface water used for irrigation, groundwater used for irrigation, and water entering aquifers are all positive values.",
+            "D": "When baseline precipitation is somewhat concentrated, the amount of water entering aquifers decreases, while the amounts of surface water and groundwater used for irrigation increase."
+          },
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "spr": false
         },
         {
           "id": "bbpt6_RW_14",
@@ -6279,20 +6310,31 @@
           "num": 7,
           "text": "ea fa longing to Fe 7 Based on the text, how does the Lord Chancellor respond to the \\is hat high — “Who roar it was for @) He asks about the meaning of the crowd’s shouting, even were though he claims to know what the crowd wants. 1ed to know He indicates a desire to speak to the crowd, even though oreakfast- the crowd has asked to speak to the Sub-Warden. “I never sonra ions © He expresses sympathy for the crowd’s demands, even nee though the crowd’s shouting annoys him. 0) He describes the crowd as being united, even though the crowd clearly appears otherwise.",
           "passage": "The following text is adapted from Lewis Carroll’s 1889 sa Sylvie and Bruno. A crowd has gathered outside a room be the Warden, an official who reports to the Lord Chancello: One man, who was more excited than the rest, flung I into the air, and shouted (as well as I could make out) for the Sub-Warden?” Everybody roared, but whethe1 the Sub-Warden, or not, did not clearly appear: some shouting “Bread!” and some “Taxes!”, but no one seen what it was they really wanted. All this I saw from the open window of the Warden’s saloon, looking across the shoulder of the Lord Chanc “What can it all mean?” he kept repeating to himself. heard such shouting before—and at this time of the n And with such unanimity!”",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "He asks about the meaning of the crowd’s shouting, even though he claims to know what the crowd wants.",
+            "B": "He indicates a desire to speak to the crowd, even though the crowd has asked to speak to the Sub-Warden.",
+            "C": "He expresses sympathy for the crowd's grievances regarding bread and taxes, even though he lacks the authority to address them.",
+            "D": "He dismisses the crowd's shouting as meaningless noise, even though he understands the specific demands being made."
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
-          "section": "RW"
+          "section": "RW",
+          "spr": false
         },
         {
           "id": "bbpt8_RW_8",
           "num": 8,
           "text": "bested us 1 Probability Which choice best describes data in the graph that support Charles and Stephens’s claim? O) At each point on the political orientation scale, high-information voters were more likely than low-information voters to vote. Only low-information voters who identify as 6 7 independents had a voting probability below 50%. ntation /liberal; © The closer that low-information voters are to the it; ends of the political orientation scale, the more ynservative) likely they were to vote. (©) High-information voters were more likely to identify as strong Democrats or strong Republicans than low-information voters were. nvestigated a variety of factors rvey data that revealed whether igeable respondents are about voting is driven in part by lates—essentially, the more y are at evaluating whether y are to vote.",
           "passage": "Political Information, an. of Voting z~ (00 = 90 2 Od 2 Oa . Stitt 5 27D ia S 20 5 COE ae Ge) oe oo Voters’ political orie (1 = strong Democrat 4 = independe1 7 = strong Republican/c: B low information @ high information Economists Kerwin Kofi Charles and Melvin Stephens Jr. i that influence voter turnout in the United States. Using su respondents voted in national elections and how knowlec politics, Charles and Stephens claim that the likelihood of potential voters’ confidence in their assessments of candi informed voters are about politics, the more confident the candidates share their views, and thus the more likely the",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "At each point on the political orientation scale, high-information voters were more likely than low-information voters to vote.",
+            "B": "Only low-information voters who identify as independents had a voting probability below 50%.",
+            "C": "The closer that low-information voters are to the ends of the political orientation scale, the more likely they were to vote.",
+            "D": "High-information voters who identify as strong Democrats had the highest voting probability of all groups."
+          },
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6343,7 +6385,8 @@
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
-          "section": "RW"
+          "section": "RW",
+          "spr": true
         },
         {
           "id": "bbpt8_RW_12",
@@ -6506,9 +6549,12 @@
           "text": "—S>————_—— SEES hich choice completes the text with the most logical transition? (A) Additionally, | On the contrary, | (c) As a result, |",
           "passage": "d ay Upon first approaching artist Kurt E Wenner’s Dies Irae, a colorful scene = painted on the surface of a W cobblestone street in Mantua, Italy, one might assume a deep hole filled [ with life-sized, classically styled sculptures had opened up in the street.__—_—sréby expertly applying the f principles of perspective, Wenner ~ created merely the illusion of depth. f",
           "choices": {
-            "A": "Additionally,"
+            "A": "Additionally",
+            "B": "On the contrary",
+            "C": "As a result",
+            "D": "Similarly"
           },
-          "answer": "A",
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6928,7 +6974,8 @@
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
-          "section": "RW"
+          "section": "RW",
+          "spr": true
         },
         {
           "id": "bbpt9_RW_5",
@@ -7034,9 +7081,12 @@
           "text": "—S>————_—— SEES Al [a According to the table, in which year was the dolphin with the ID FB43 recorded with her calf?",
           "passage": "Recordings of Female Bottlenose Dolphins with Their Calves Dolphin ID Recording year FBO7 2012 FB25 1989 FB43 1992 FB79 2018 Ina study of bottlenose dolphins, biologist Laela S. S. and a team of researchers analyzed recordings of fe: bottlenose dolphins interacting with their calves.",
           "choices": {
-            "A": "1999"
+            "A": "1989",
+            "B": "1992",
+            "C": "2012",
+            "D": "2018"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
