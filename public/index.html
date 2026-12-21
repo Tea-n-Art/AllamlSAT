@@ -834,8 +834,8 @@ function renderMarkdown(text) {
     .replace(/\\\[([\s\S]+?)\\\]/g,'[$1]')
     .replace(/\\\(([\s\S]+?)\\\)/g,'($1)')
     .replace(/^[\-\*]\s+(.+)$/gm,'&bull; $1')
-    .replace(/\n/g,'<br>');
-    .replace(/Feel free to ask me any follow-up questions in the chat!/g,'Feel free to ask me any follow-up questions in the chat! <a href="#" onclick="(window.opener||window).openChat();return false;" style="display:inline-flex;align-items:center;gap:5px;color:#4f8ef7;text-decoration:none;font-weight:600"><img src="/llama-icon.png" style="width:18px;height:18px;border-radius:50%;vertical-align:middle"> Open AI Chat<\/a>');
+    .replace(/\n/g,'<br>')
+    .replace(/Feel free to ask me any follow-up questions in the chat!/g,'Feel free to ask me any follow-up questions in the chat! <a href="#" onclick="(window.opener||window).openChat();return false;" style="display:inline-flex;align-items:center;gap:5px;color:#4f8ef7;text-decoration:none;font-weight:600"><img src="/llama-icon.png" style="width:18px;height:18px;border-radius:50%;vertical-align:middle"> Open AI Chat</a>');
 }
 document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeFAQ(); });
 
