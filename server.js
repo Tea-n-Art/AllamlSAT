@@ -514,18 +514,10 @@ app.post('/chat', async (req, res) => {
     return parts.join('\n');
   }
 
-  const geminiPrompt = encodeURIComponent(buildGeminiPrompt());
-  const geminiUrl = 'https://gemini.google.com/app?q=' + geminiPrompt;
+  const geminiPrompt = buildGeminiPrompt();
 
-  const isFallback = !llmReply;
-  const seemsCutOff = reply && reply.length > 400 && !/[.!?]\s*$/.test(reply.trim());
-  const sendGeminiLink = isFallback || seemsCutOff;
-
-  res.json({ reply, ai: !!llmReply, geminiUrl: sendGeminiLink ? 'https://gemini.google.com/app' : null, geminiPrompt: sendGeminiLink ? geminiPrompt : null });
-});
-
-app.get('/mode', (req, res) => {
-  res.json({ local: !(req.headers['cf-connecting-ip'] || req.headers['x-forwarded-for']) });
+  // Always offer Gemini link for deeper exploration
+  res.json({ reply, ai: !!llmReply, geminiUrl: 'https://gemini.google.com/app', geminiPrompt });
 });
 
 // ── Start ─────────────────────────────────────────────────────────────────────
