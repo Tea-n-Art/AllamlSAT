@@ -947,13 +947,17 @@ function askHint(qId) {
 
   // Use cached explanation if available — no tokens needed
   if (q.explanation) {
-    var cachedHtml = renderMarkdown(q.explanation);
+    var cachedHtml = renderMarkdownWithChatLink(q.explanation);
     if (isMobile) {
       var oc = document.getElementById('explainOverlayContent');
       if (oc) { oc.innerHTML = cachedHtml; document.body.style.overflow = ''; }
     } else if (w && !w.closed) {
-      var contentEl = w.document.getElementById('content');
-      if (contentEl) contentEl.innerHTML = cachedHtml;
+      var _tries = 0;
+      var _poll = setInterval(function() {
+        var el = w.closed ? null : w.document.getElementById('content');
+        if (el) { clearInterval(_poll); el.innerHTML = cachedHtml; }
+        else if (++_tries > 20) { clearInterval(_poll); }
+      }, 50);
     }
     return;
   }
