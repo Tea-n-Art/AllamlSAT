@@ -817,13 +817,7 @@ function sendChat() {
     removeThinking();
     var reply = data.reply || 'Sorry, I could not get a response. Please try again.';
     var html = renderMarkdown(reply);
-    if (data.geminiUrl) {
-      html += '<br><br><div style="background:rgba(79,142,247,.08);border:1px solid rgba(79,142,247,.25);border-radius:8px;padding:10px 14px;font-size:13px">' +
-        '<strong style="color:#4f8ef7">Need a deeper explanation?</strong><br>' +
-        'This question has been pre-loaded for you in Gemini:<br><br>' +
-        '<a href="' + data.geminiUrl + '" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:#4f8ef7;color:#fff;border-radius:6px;padding:7px 14px;font-size:13px;font-weight:700;text-decoration:none">' +
-        '&#10024; Ask Gemini directly &rarr;</a></div>';
-    }
+    html += geminiLinkHtml(data.geminiUrl);
     var div = document.createElement('div');
     div.className = 'msg ai';
     div.innerHTML = html;
@@ -964,7 +958,7 @@ function askHint(qId) {
     signal: _ac.signal
   }).then(function(r){return r.json();}).then(function(data){
     var reply = data.reply || 'Unable to generate explanation.';
-    var html = renderMarkdownWithChatLink(reply);
+    var html = renderMarkdownWithChatLink(reply) + geminiLinkHtml(data.geminiUrl);
     if (isMobile) {
       var overlayContent = document.getElementById('explainOverlayContent');
       if (overlayContent) { overlayContent.innerHTML = html; document.body.style.overflow = ''; }
@@ -974,7 +968,7 @@ function askHint(qId) {
     }
   }).catch(function(e){
     if (e.name !== 'AbortError') {
-      var errHtml = '<p style="color:#ef4444">Could not load explanation. Please try again.</p>';
+      var errHtml = '<p style="color:#ef4444">Could not load explanation. Please try again.</p>' + geminiLinkHtml(context && context.geminiUrl);
       if (isMobile) {
         var oc = document.getElementById('explainOverlayContent');
         if (oc) { oc.innerHTML = errHtml; document.body.style.overflow = ''; }
@@ -1019,6 +1013,15 @@ function openExplanationPopup(id) {
   w.document.close();
 }
 
+
+function geminiLinkHtml(url) {
+  if (!url) return '';
+  return '<br><br><div style="background:rgba(79,142,247,.08);border:1px solid rgba(79,142,247,.25);border-radius:8px;padding:10px 14px;font-size:13px">' +
+    '<strong style="color:#4f8ef7">Need a deeper explanation?</strong><br>' +
+    'This question has been pre-loaded for you in Gemini:<br><br>' +
+    '<a href="' + url + '" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:#4f8ef7;color:#fff;border-radius:6px;padding:7px 14px;font-size:13px;font-weight:700;text-decoration:none">' +
+    '&#10024; Ask Gemini directly &rarr;</a></div>';
+}
 function renderMarkdown(text) {
   return text
     .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
