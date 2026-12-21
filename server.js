@@ -431,7 +431,8 @@ app.post('/chat', async (req, res) => {
     if (t) {
       const q = Object.values(t.modules).flat().find(q => q.id === context.questionId);
       if (q && q.explanation) {
-        return res.json({ reply: q.explanation, ai: true, cached: true });
+        const cachedGeminiPrompt = 'I am studying for the SAT. Please provide a deeper explanation for this question:\n\n' + (context.questionText || '') + (context.choices ? '\nChoices: ' + Object.entries(context.choices).map(([k,v])=>k+') '+v).join(' | ') : '') + (context.correct ? '\nCorrect answer: ' + context.correct : '');
+        return res.json({ reply: q.explanation, ai: true, cached: true, geminiUrl: 'https://gemini.google.com/app', geminiPrompt: cachedGeminiPrompt });
       }
     }
   }
