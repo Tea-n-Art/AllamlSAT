@@ -716,6 +716,7 @@ function askHint(qId) {
   _explanations[popupId] = null; // will be filled when response arrives
 
   // On mobile, use in-page overlay instead of popup window
+  function closeExplainOverlay(){var o=document.getElementById('explainOverlay');if(o)o.style.display='none';document.body.style.overflow='';}
   var isMobile = window.innerWidth <= 640;
   var w = isMobile ? null : window.open('about:blank', 'explanation_' + popupId,
     'width=740,height=640,scrollbars=yes,resizable=yes,toolbar=no,menubar=no,location=no,status=no');
@@ -730,7 +731,7 @@ function askHint(qId) {
     }
     overlay.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;position:sticky;top:0;background:#0f1117;padding:8px 0;border-bottom:1px solid #2a2d3a">' +
       '<h2 style="font-size:15px;font-weight:700;color:#4f8ef7;display:flex;align-items:center;gap:8px"><img src="/llama-icon.png" style="width:20px;height:20px;border-radius:50%"> Solution & Explanation</h2>' +
-      '<button onclick="document.getElementById('explainOverlay').style.display='none'" style="background:#2a2d3a;border:none;color:#e2e8f0;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer">&#10005; Close</button>' +
+      '<button onclick="closeExplainOverlay()" style="background:#2a2d3a;border:none;color:#e2e8f0;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer">&#10005; Close</button>' +
       '</div>' +
       '<div id="explainOverlayContent" style="font-size:14px;line-height:1.8;padding-bottom:40px"><div style="color:#64748b;display:flex;align-items:center;gap:10px"><div style="width:18px;height:18px;border:2px solid #2a2d3a;border-top-color:#4f8ef7;border-radius:50%;animation:spin .8s linear infinite;flex-shrink:0"></div>Getting explanation...</div></div>';
     overlay.style.display = 'block';
