@@ -370,7 +370,8 @@ app.get('/questions/simulation', (req, res) => {
     choices: q.choices,
     answer: q.answer,
     domain: q.domain,
-    spr: q.spr || false
+    spr: q.spr || false,
+    graph: q.graph || null
   }));
 
   const timeSeconds = section === 'RW' ? 32 * 60 : 35 * 60;
@@ -382,7 +383,7 @@ app.get('/questions', (req, res) => {
   if (!testId || !section) return res.status(400).json({ error: 'testId and section required' });
   const t = _questionBank[testId];
   if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found.' });
-  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, passage: q.passage || '', choices: q.choices, answer: q.answer, domain: q.domain, spr: q.spr || false }));
+  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, passage: q.passage || '', choices: q.choices, answer: q.answer, domain: q.domain, spr: q.spr || false, graph: q.graph || null }));
   res.json({ testId, section, questions, timeSeconds: MODULE_TIME[section] || 35 * 60 });
 });
 
