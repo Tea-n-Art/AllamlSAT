@@ -1053,16 +1053,20 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') close
 
 showHome();
 
-var _discPopup = document.getElementById('disclaimerPopup');
-var _discTimer;
-function showDisclaimer(){ clearTimeout(_discTimer); _discPopup.classList.add('show'); }
-function hideDisclaimer(){ _discPopup.classList.remove('show'); }
-function toggleDisclaimer(e){ e.preventDefault(); _discPopup.classList.contains('show') ? hideDisclaimer() : showDisclaimer(); }
-_discPopup.addEventListener('mouseleave', function(){ _discTimer = setTimeout(hideDisclaimer, 1500); });
-_discPopup.addEventListener('mouseenter', function(){ clearTimeout(_discTimer); });
-document.getElementById('disclaimerLink').addEventListener('mouseleave', function(){ _discTimer = setTimeout(hideDisclaimer, 1500); });
-document.addEventListener('keydown', function(e){ if(e.key==='Escape') hideDisclaimer(); });
-document.addEventListener('click', function(e){ if(!_discPopup.contains(e.target) && e.target.id !== 'disclaimerLink') hideDisclaimer(); });
+var _discPopup, _discTimer;
+function showDisclaimer(){ if(!_discPopup)return; clearTimeout(_discTimer); _discPopup.classList.add('show'); }
+function hideDisclaimer(){ if(!_discPopup)return; _discPopup.classList.remove('show'); }
+function toggleDisclaimer(e){ e.preventDefault(); _discPopup&&_discPopup.classList.contains('show')?hideDisclaimer():showDisclaimer(); }
+document.addEventListener('DOMContentLoaded',function(){
+  _discPopup=document.getElementById('disclaimerPopup');
+  if(!_discPopup)return;
+  _discPopup.addEventListener('mouseleave',function(){_discTimer=setTimeout(hideDisclaimer,1500);});
+  _discPopup.addEventListener('mouseenter',function(){clearTimeout(_discTimer);});
+  var dl=document.getElementById('disclaimerLink');
+  if(dl)dl.addEventListener('mouseleave',function(){_discTimer=setTimeout(hideDisclaimer,1500);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')hideDisclaimer();});
+  document.addEventListener('click',function(e){if(_discPopup&&!_discPopup.contains(e.target)&&e.target.id!=='disclaimerLink')hideDisclaimer();});
+});
 
 </script>
 
