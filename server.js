@@ -495,7 +495,35 @@ app.post('/chat', async (req, res) => {
   }
 
   const llmReply = await callLLM(system, user);
-  res.json({ reply: llmReply || satChatReply(message, context || {}), ai: !!llmReply });
+  const reply = llmReply || satChatReply(message, context || {});
+
+  // Build a pre-filled Gemini link with the full question context
+  function buildGeminiPrompt() {
+    const parts = ['I am studying for the SAT and need help with this question.'];
+    if (context && context.questionText) {
+      const section = context.section === 'RW' ? 'Reading & Writing' : 'Math';
+      parts.push('\nSAT Practice Test ' + (context.testId||'').replace('bbpt','') + ' — ' + section + ', Question ' + (context.questionNum||'') + ':');
+      if (context.passage && context.passage.length > 10) parts.push('\nPassage: ' + context.passage.slice(0,400));
+      parts.push('\nQuestion: ' + context.questionText.slice(0,300));
+      if (context.choices && Object.keys(context.choices).length) {
+        parts.push('Choices: ' + Object.entries(context.choices).map(([k,v])=>k+') '+v).join(' | '));
+      }
+      if (context.correct) parts.push('Correct answer: ' + context.correct);
+    }
+    parts.push('\nMy question: ' + message);
+    return parts.join('\n');
+  }
+
+  const geminiPrompt = encodeURIComponent(buildGeminiPrompt());
+  const geminiUrl = 'https://gemini.google.com/app?q=' + geminiPrompt;
+  const geminiLink = '\n\n[GEMINI_LINK:' + geminiUrl + ']';
+
+  // Append Gemini link if: LLM hit limit (using fallback), or reply seems cut off (ends mid-sentence)
+  const isFallback = !llmReply;
+  const seemsCutOff = reply && reply.length > 400 && !/[.!?]\s*$/.test(reply.trim());
+  const finalReply = (isFallback || seemsCutOff) ? reply + geminiLink : reply;
+
+  res.json({ reply: finalReply, ai: !!llmReply, geminiUrl: (isFallback || seemsCutOff) ? geminiUrl : null });
 });
 
 app.get('/mode', (req, res) => {
