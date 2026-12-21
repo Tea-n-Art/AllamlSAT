@@ -624,15 +624,6 @@ function askHint(qId) {
 
 // ── Init ───────────────────────────────────────────────────────────────────
 
-function openExplain(html) {
-  document.getElementById('explainBody').innerHTML = html;
-  document.getElementById('explainModal').classList.add('show');
-}
-function closeExplain() {
-  document.getElementById('explainModal').classList.remove('show');
-}
-document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeExplain(); });
-
 function openFAQ() { document.getElementById('faqModal').classList.add('show'); }
 function closeFAQ() { document.getElementById('faqModal').classList.remove('show'); }
 
@@ -714,21 +705,6 @@ showHome();
     <div class="faq-item">
       <div class="faq-q">Is this affiliated with College Board?</div>
       <div class="faq-a">No. This is an independent study tool built by <a href="https://allaml.ai" target="_blank">AllaML</a>. The practice test content is sourced from publicly available College Board Bluebook materials. For official preparation, always use <a href="https://bluebook.collegeboard.org" target="_blank">bluebook.collegeboard.org</a>.</div>
-    </div>
-  </div>
-</div>
-
-
-<!-- Explanation Modal -->
-<div id="explainModal" onclick="if(event.target===this)closeExplain()">
-  <div class="explain-box">
-    <div class="explain-header">
-      <h3><img src="/llama-icon.png" alt="AI" style="width:22px;height:22px;border-radius:50%"> Solution & Explanation</h3>
-      <button class="explain-close" onclick="closeExplain()">&times;</button>
-    </div>
-    <div class="explain-body" id="explainBody"></div>
-    <div class="explain-footer">
-      <button class="action-btn secondary" onclick="closeExplain()">&#10005; Close</button>
     </div>
   </div>
 </div>
