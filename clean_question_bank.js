@@ -73,7 +73,7 @@ console.log(`  Nulled ${n4} invalid answers`); totalFixed+=n4;
 // ── Step 5: Apply graph data ───────────────────────────────────────────────
 console.log('Step 5: Applying graph data...');
 const GRAPHS = {
-  // Desmos — equation graphs
+  // Desmos — equation graphs (rendered as self-contained SVG, no API key needed)
   'bbpt1_Math_14':  { type:'desmos', expressions:['y=x+20','y=8x'] },
   'bbpt10_Math_4':  { type:'desmos', expressions:['y=-16(x-5.6)^{2}+502'], xMin:0, xMax:12, yMin:0, yMax:550 },
   'bbpt3_Math_7':   { type:'desmos', expressions:['y=x^{2}-4x+5','y=5'], xMin:-2, xMax:6, yMin:-1, yMax:10 },
@@ -105,6 +105,9 @@ const GRAPHS = {
     labels:['1','2','3','4','5','6','7','8','9','10'],
     datasets:[{label:'Cans collected',data:[32,55,48,40,38,46,52,44,36,28],backgroundColor:'#4f8ef7'}],
     xLabel:'Group', yLabel:'Number of cans' },
+  'bbpt11_Math_3': { type:'chartjs', chartType:'dotplot',
+    datasets:[{label:'Sea star diameters (inches)',data:[3,4,4,5,5,5,6,6,6,6,7,7,7,8,8,9],color:'#4f8ef7'}],
+    xLabel:'Diameter (inches)', title:'Sea Star Diameters in Tide Pools' },
 };
 let n5=0;
 for(const[id,graph]of Object.entries(GRAPHS)){

@@ -1611,7 +1611,37 @@
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": true
+          "spr": true,
+          "graph": {
+            "type": "chartjs",
+            "chartType": "dotplot",
+            "datasets": [
+              {
+                "label": "Sea star diameters (inches)",
+                "data": [
+                  3,
+                  4,
+                  4,
+                  5,
+                  5,
+                  5,
+                  6,
+                  6,
+                  6,
+                  6,
+                  7,
+                  7,
+                  7,
+                  8,
+                  8,
+                  9
+                ],
+                "color": "#4f8ef7"
+              }
+            ],
+            "xLabel": "Diameter (inches)",
+            "title": "Sea Star Diameters in Tide Pools"
+          }
         },
         {
           "id": "bbpt11_Math_4",
