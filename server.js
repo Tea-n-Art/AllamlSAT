@@ -516,14 +516,12 @@ app.post('/chat', async (req, res) => {
 
   const geminiPrompt = encodeURIComponent(buildGeminiPrompt());
   const geminiUrl = 'https://gemini.google.com/app?q=' + geminiPrompt;
-  const geminiLink = '\n\n[GEMINI_LINK:' + geminiUrl + ']';
 
-  // Append Gemini link if: LLM hit limit (using fallback), or reply seems cut off (ends mid-sentence)
   const isFallback = !llmReply;
   const seemsCutOff = reply && reply.length > 400 && !/[.!?]\s*$/.test(reply.trim());
-  const finalReply = (isFallback || seemsCutOff) ? reply + geminiLink : reply;
+  const sendGeminiLink = isFallback || seemsCutOff;
 
-  res.json({ reply: finalReply, ai: !!llmReply, geminiUrl: (isFallback || seemsCutOff) ? geminiUrl : null });
+  res.json({ reply, ai: !!llmReply, geminiUrl: sendGeminiLink ? geminiUrl : null });
 });
 
 app.get('/mode', (req, res) => {
