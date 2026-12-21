@@ -822,18 +822,7 @@ function sendChat() {
   });
 }
 
-function renderMarkdown(text) {
-  return text
-    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
-    .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
-    .replace(/\*(.+?)\*/g,'<em>$1</em>')
-    .replace(/^#{1,3}\s+(.+)$/gm,'<strong>$1</strong>')
-    .replace(/\\\[([\s\S]+?)\\\]/g,'[$1]')
-    .replace(/\\\(([\s\S]+?)\\\)/g,'($1)')
-    .replace(/^[\-\*]\s+(.+)$/gm,'&bull; $1')
-    .replace(/\n/g,'<br>')
-    
-}
+
 
 function appendMsg(role, text) {
   var msgs = document.getElementById('chatMessages');
@@ -1026,7 +1015,11 @@ function renderMarkdown(text) {
     .replace(/\\\[([\s\S]+?)\\\]/g,'[$1]')
     .replace(/\\\(([\s\S]+?)\\\)/g,'($1)')
     .replace(/^[\-\*]\s+(.+)$/gm,'&bull; $1')
-    .replace(/\n/g,'<br>') +
+    .replace(/\n/g,'<br>');
+}
+
+function renderMarkdownWithChatLink(text) {
+  return renderMarkdown(text) +
     '<br><br><a href="#" onclick="(window.opener||window).openChat();return false;" style="display:inline-flex;align-items:center;gap:6px;color:#4f8ef7;text-decoration:none;font-weight:600;font-size:14px"><img src="/llama-icon.png" style="width:20px;height:20px;border-radius:50%;vertical-align:middle"> Ask a follow-up in the AI Chat</a>';
 }
 document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeFAQ(); });
