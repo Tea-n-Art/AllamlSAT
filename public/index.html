@@ -895,6 +895,7 @@ function askHint(qId) {
     domain: q.domain, section: currentSection, testId: currentTest, questionNum: q.num
   };
   lastChatContext = context;
+  if (q.tableData) lastChatContext.tableData = q.tableData;
 
   // Open popup with a loading state
   var popupId = ++_explainCount;

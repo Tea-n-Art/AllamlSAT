@@ -374,7 +374,8 @@ app.get('/questions/simulation', (req, res) => {
     answer: q.answer,
     domain: q.domain,
     spr: q.spr || false,
-    graph: q.graph || null
+    graph: q.graph || null,
+    tableData: q.tableData || null
   }));
 
   const timeSeconds = section === 'RW' ? 32 * 60 : 35 * 60;
@@ -386,7 +387,7 @@ app.get('/questions', (req, res) => {
   if (!testId || !section) return res.status(400).json({ error: 'testId and section required' });
   const t = _questionBank[testId];
   if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found.' });
-  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, passage: q.passage || '', choices: q.choices, answer: q.answer, domain: q.domain, spr: q.spr || false, graph: q.graph || null, explanation: q.explanation || null }));
+  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, passage: q.passage || '', choices: q.choices, answer: q.answer, domain: q.domain, spr: q.spr || false, graph: q.graph || null, explanation: q.explanation || null, tableData: q.tableData || null }));
   res.json({ testId, section, questions, timeSeconds: MODULE_TIME[section] || 35 * 60 });
 });
 
@@ -498,6 +499,13 @@ app.post('/chat', async (req, res) => {
         parts.push('Choices: ' + Object.entries(context.choices).map(([k,v])=>k+') '+v).join(' | '));
       }
       if (context.correct) parts.push('Correct answer: ' + context.correct);
+      if (context.tableData && !context.tableData.includes('[Table data not available')) {
+        parts.push('\nTABLE DATA:\n' + context.tableData);
+      } else if (context.tableData && context.tableData.includes('[Table data not available')) {
+        parts.push('\nNOTE: This question references a table from the original PDF that could not be extracted. Please explain the method for solving this type of problem step by step.');
+      } else if (/table (above|below|shows)|the table/i.test(context.questionText || '')) {
+        parts.push('\nNOTE: This question references a table that was not extractable from the PDF. Please explain the method for solving this type of problem step by step.');
+      }
     }
     parts.push('\nMy question: ' + message);
     return parts.join('\n');

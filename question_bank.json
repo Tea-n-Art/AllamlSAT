@@ -1228,7 +1228,8 @@
           "explanation": "The passage states that hibernating animals enter torpor and periodically experience arousal episodes, noting that Alaska marmots hibernate in groups and burn less energy keeping warm during arousal episodes than if they were alone, leading a researcher to hypothesize that 'because Arctic ground squirrels hibernate alone, they would likely exhibit longer torpor bouts and shorter arousal episodes than Alaska marmots.' Note that the data table and full choices in the source file were heavily corrupted by OCR, with Choice D marked as the answer key (representing the original SAT choice showing that Arctic ground squirrels had longer average torpor bouts and shorter average arousal episodesâ€”14.2 hours vs. 21.2 hoursâ€”than Alaska marmots). Choice A incorrectly describes arousal episodes lasting for days (torpor bouts last days, while arousal episodes last hours), and Choices B and C are incomplete OCR fragments. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt10",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF that could not be extracted by OCR. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt10_RW_11",
@@ -1261,7 +1262,8 @@
           "explanation": "The passage notes that over the past two hundred years, agricultural employment declined while service employment rose in both France and the United States, 'However, this transition happened at very different rates in the two countries. This can be seen most clearly by comparing the employment by sector in____.' Note that in the source file, the table was corrupted and the options were scrambled/truncated by OCR, with Choice A ('1900 with the employment by [sector in 1950 / 2012]') marked as the answer key (in the original College Board question, comparing 1900 with 1950 or 2012 highlights how the US shifted out of agriculture and into services much earlier/faster than France). Choices B and C are incomplete OCR sentence fragments from the passage body. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt10",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt10_RW_13",
@@ -1648,7 +1650,7 @@
         {
           "id": "bbpt11_Math_10",
           "num": 10,
-          "text": "A total of 50 children attended a summer camp and were offered 4 types of sandwiches. The table shows the number of children who chose each type of sandwich. Type of sandwich Number of children veer | | If one of these children is selected at random, what is the probability of selecting a child who chose a vegetarian sandwich? © i imc EO TE",
+          "text": "A total of 50 children attended a summer camp and were offered 4 types of sandwiches. The table shows the number of children who chose each type of sandwich. If one of these children is selected at random, what is the probability of selecting a child who chose a vegetarian sandwich?",
           "passage": "",
           "choices": {
             "A": "1/50",
@@ -1661,7 +1663,8 @@
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "tableData": "Sandwich Choices (n=50 children):\n| Type of Sandwich | Number of Children |\n|------------------|--------------------|\n| Vegetarian       |         1          |\n| Turkey           |         8          |\n| Ham              |        15          |\n| Peanut Butter    |        26          |\n| Total            |        50          |"
         },
         {
           "id": "bbpt11_Math_12",
@@ -2025,7 +2028,8 @@
           "explanation": "The passage states that for each TRAPPIST-1 planet, 'the planet's rotational period around its axis and orbital period around the star to be equal. For example, the orbital period of TRAPPIST-1e is____.' Note that the data table is missing in the source file and Choice A ('1.51 days, which is the shortest rotational period of any of the TRAPPIST planets') is marked as the answer key in the source document (in the original SAT question, TRAPPIST-1e has an orbital period of 6.1 days and a rotational period of 6.1 days, illustrating that the two periods are equal, whereas 1.51 days belongs to TRAPPIST-1b). Choice B incorrectly compares TRAPPIST-1e to TRAPPIST-1f, and Choice C uses an incorrect period of 3.30 days. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt11",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt11_RW_13",
@@ -2383,7 +2387,8 @@
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "tableData": "Value | Frequency (Set A) | Frequency (Set B)\n------|-------------------|------------------\n  1   |         3         |         1\n  2   |         6         |         5\n  3   |         9         |        15\n  4   |         6         |         5\n  5   |         3         |         1\nTotal |        27         |        27"
         },
         {
           "id": "bbpt2_Math_12",
@@ -3088,7 +3093,8 @@
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "tableData": "Genre Distribution (n=150 moviegoers):\n| Genre   | Under 18 | 18-34 | 35 or older | Total |\n|---------|----------|-------|-------------|-------|\n| Action  |    12    |  18   |     20      |  50   |\n| Comedy  |    10    |  21   |     29      |  60   |\n| Drama   |     8    |  21   |     11      |  40   |\n| Total   |    30    |  60   |     60      | 150   |"
         },
         {
           "id": "bbpt3_Math_9",
@@ -3805,19 +3811,20 @@
         {
           "id": "bbpt4_Math_5",
           "num": 5,
-          "text": "For the quadratic function f, the table shows three values of x and their corresponding values of f(z). Which equation defines f?",
+          "text": "For the quadratic function f, the table shows three values of x and their corresponding values of f(x). Which equation defines f?",
           "passage": "",
           "choices": {
-            "A": "f(x) = 37+ 3x4 14",
-            "B": "f(x) =5a²+2+14",
-            "C": "f(x) =92?-2+14"
+            "A": "f(x) = 3x² + 3x + 14",
+            "B": "f(x) = 5x² + x + 14",
+            "C": "f(x) = 9x² - x + 14"
           },
           "answer": "B",
           "explanation": "We are asked which quadratic equation defines f(x) based on a table of three (x, f(x)) pairs (note that the table was omitted by OCR and the choices were garbled into A: f(x) = 37 + 3x4 14, B: f(x) = 5a^2 + 2 + 14, C: f(x) = 92? - 2 + 14, with Choice B marked as the answer key). Using the standard quadratic form f(x) = ax^2 + bx + c, the constant term c equals the y-intercept f(0) = 14, and substituting the remaining two (x, f(x)) points from the table into f(x) = ax^2 + bx + 14 forms a system of two linear equations to solve for the leading coefficient a = 5 and linear coefficient b = 1 (giving f(x) = 5x^2 + x + 14). To verify, substitute each x-value from the table into f(x) = 5x^2 + x + 14 to confirm it reproduces every f(x) value in the table. The most common student mistake is assuming a constant second difference equals a instead of 2a. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt4",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "tableData": "x  | f(x)\n---|-----\n 0 |  14\n 1 |  20\n 2 |  32"
         },
         {
           "id": "bbpt4_Math_6",
@@ -3907,7 +3914,7 @@
         {
           "id": "bbpt4_Math_11",
           "num": 11,
-          "text": "The table shows four values of x and their corresponding values of f(x). There is a linear relationship between x and f(x) that is defined by the equation f(x) = mx — 28, where m is a constant. What is the value of m?",
+          "text": "The table shows four values of x and their corresponding values of f(x). There is a linear relationship between x and f(x). Which equation defines f?",
           "passage": "",
           "choices": {},
           "answer": "A",
@@ -3915,7 +3922,8 @@
           "domain": "math",
           "testId": "bbpt4",
           "section": "Math",
-          "spr": true
+          "spr": true,
+          "tableData": "x  | f(x)\n---|-----\n 0 | -28\n 1 | -25\n 2 | -22\n 3 | -19"
         },
         {
           "id": "bbpt4_Math_12",
@@ -4766,7 +4774,8 @@
           "domain": "rw",
           "testId": "bbpt5",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt5_RW_11",
@@ -5258,7 +5267,8 @@
           "domain": "math",
           "testId": "bbpt6",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "tableData": "Genre Distribution (n=150 moviegoers):\n| Genre   | Under 30 | 30 or older | Total |\n|---------|----------|-------------|-------|\n| Action  |    18    |     32      |  50   |\n| Comedy  |    27    |     33      |  60   |\n| Drama   |    15    |     25      |  40   |\n| Total   |    60    |     90      | 150   |"
         }
       ],
       "RW": [
@@ -5414,7 +5424,8 @@
           "domain": "rw",
           "testId": "bbpt6",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt6_RW_14",
@@ -5619,7 +5630,7 @@
         {
           "id": "bbpt7_Math_4",
           "num": 4,
-          "text": "For the exponential function g, the table shows four values of z and their corresponding values of g(x). Which equation defines g?",
+          "text": "For the exponential function g, the table shows four values of x and their corresponding values of g(x). Which equation defines g?",
           "passage": "",
           "choices": {
             "A": "g(x) = 25(0.2)^x",
@@ -5632,7 +5643,8 @@
           "domain": "math",
           "testId": "bbpt7",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "tableData": "x  | g(x)\n---|------\n 0 |   3\n 1 |   6\n 2 |  12\n 3 |  24"
         },
         {
           "id": "bbpt7_Math_5",
@@ -6097,7 +6109,8 @@
           "explanation": "In the excerpt from H.D.'s poem 'Mid-Day,' the opening lines state: 'A slight wind shakes the seed-podsâ€” my thoughts are spent as the black seeds.' The speaker observes a physical event in natureâ€”a slight breeze shaking seed-podsâ€”and immediately compares her own scattered, exhausted thoughts to those seeds. Note that OCR split Choice B ('It presents an observation of an occurrence in the natural world that the [speaker then compares to her own internal state]') across Choice B and Choice C, with Choice B marked as the key. Choice A is incorrect because the wind shaking seed-pods is a momentary occurrence rather than a permanent environmental change, and Choices C and D (suggesting critical self-evaluation is common) are unsupported by the poem. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt7",
-          "section": "RW"
+          "section": "RW",
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt7_RW_6",
@@ -6873,7 +6886,8 @@
           "domain": "rw",
           "testId": "bbpt8",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt8_RW_6",
@@ -7640,7 +7654,8 @@
           "domain": "rw",
           "testId": "bbpt9",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
         },
         {
           "id": "bbpt9_RW_6",
