@@ -3537,7 +3537,7 @@
           "id": "bbpt3_RW_17",
           "num": 17,
           "text": "Which choice most logically completes the text?",
-          "passage": "rag] fa Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that",
+          "passage": "Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that",
           "choices": {
             "A": "the explanation that some economists have offered for US firms’ increasing",
             "B": "outputs.",
@@ -3666,7 +3666,7 @@
           "id": "bbpt3_RW_25",
           "num": 25,
           "text": "The student wants to explain how the House of Wisdom preserved the world’s knowledge. Which choice most effectively uses relevant information from the notes to accomplish this?",
-          "passage": "rag] While researching a topic, a student has taken the following notes: © One of history’s greatest libraries was the House of Wisdom in Baghdad, Iraq. e It was founded in the eighth century with the goal of preserving all the world’s knowledge. ¢ Scholars at the House of Wisdom collected ancient and contemporary texts from Greece, India, and elsewhere and translated them into Arabic. e Writings included those of the Greek philosopher Aristotle and the Indian mathematician Aryabhata. ¢ The House of Wisdom used Chinese papermaking technology to create paper versions to be studied and shared.",
+          "passage": "While researching a topic, a student has taken the following notes: © One of history’s greatest libraries was the House of Wisdom in Baghdad, Iraq. e It was founded in the eighth century with the goal of preserving all the world’s knowledge. ¢ Scholars at the House of Wisdom collected ancient and contemporary texts from Greece, India, and elsewhere and translated them into Arabic. e Writings included those of the Greek philosopher Aristotle and the Indian mathematician Aryabhata. ¢ The House of Wisdom used Chinese papermaking technology to create paper versions to be studied and shared.",
           "choices": {
             "A": "The House of Wisdom was known for bringing together knowledge from",
             "B": "around the world, including from Greece, India, and China.",
