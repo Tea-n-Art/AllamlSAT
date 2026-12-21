@@ -265,7 +265,7 @@ function loadTests() {
       var isSim = t.simulation === true;
       var cardStyle = isSim ? 'background:linear-gradient(135deg,rgba(79,142,247,.12),rgba(245,158,11,.08));border-color:rgba(79,142,247,.4);' : '';
       html += '<div class="test-card" style="' + cardStyle + '">' +
-        '<h3>' + (isSim ? '&#127919; ' : '&#128218; ') + t.label + '</h3>';
+        '<h3>&#128218; ' + t.label + '</h3>';
       if (isSim) {
         html += '<p style="font-size:11px;color:var(--accent);font-weight:600;margin-bottom:4px">&#9889; New random questions every session</p>';
         html += '<p style="font-size:11px;color:var(--muted);margin-bottom:8px">' + (t.description || '') + '</p>';

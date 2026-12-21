@@ -322,7 +322,7 @@ app.get('/tests', (req, res) => {
   // Prepend the Full SAT Simulation as the first option
   const simulation = {
     testId: 'simulation',
-    label: '\uD83C\uDFAF Full SAT Simulation',
+    label: 'Full SAT Simulation',
     simulation: true,
     modules: ['RW', 'Math'],
     moduleLabels: {
