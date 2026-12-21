@@ -89,11 +89,12 @@ function callOllama(system, user) {
 async function callLLM(system, user) {
   const timeout = new Promise((_, reject) => setTimeout(() => reject(new Error('LLM timeout')), 20000));
   async function _call() {
-    if (GEMINI_API_KEY) {
-      try { return await callGemini(system, user); } catch (e) { console.error('Gemini error:', e.message); }
-    }
+    // Groq primary — Gemini free tier is only 20 req/day total, not worth the failover delay
     if (GROQ_API_KEY) {
       try { return await callGroq(system, user); } catch (e) { console.error('Groq error:', e.message); }
+    }
+    if (GEMINI_API_KEY) {
+      try { return await callGemini(system, user); } catch (e) { console.error('Gemini error:', e.message); }
     }
     try { return await callOllama(system, user); } catch (e) { console.error('Ollama error:', e.message); }
     return null;
