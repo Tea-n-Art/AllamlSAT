@@ -945,23 +945,6 @@ function askHint(qId) {
     '<h1>&#128218; Solution &amp; Explanation</h1>' +
     '<div id="content"><div class="loading"><div class="spinner"></div>Getting explanation from AI tutor...</div></div>' +
     '
-<!-- Disclaimer bar -->
-<div class="disclaimer-bar">
-  <a onclick="toggleDisclaimer(event)" onmouseenter="showDisclaimer()" id="disclaimerLink">
-    &#9432; Legal Disclaimer &amp; AI Notice
-  </a>
-</div>
-
-<!-- Disclaimer popup -->
-<div class="disclaimer-popup" id="disclaimerPopup">
-  <button class="disc-close" onclick="hideDisclaimer()" title="Close">&times;</button>
-  <h3>&#9432; Legal Disclaimer &amp; AI Notice</h3>
-  <p>AllaML SAT Practice is an independent study tool and is <strong>not affiliated with, endorsed by, or connected to College Board, the SAT, or Bluebook</strong> in any way. All practice questions are sourced from publicly available College Board materials.</p>
-  <p style="margin-top:8px">The AI tutor (including responses from Groq and Google Gemini) may occasionally provide <strong>inaccurate, incomplete, or misleading information.</strong> AllaML is not responsible for errors in AI-generated explanations. <strong>Always verify answers and strategies against official College Board materials.</strong></p>
-  <p style="margin-top:8px">This tool is designed to <strong>supplement</strong> &mdash; not replace &mdash; official SAT preparation. For accurate and up-to-date test information, visit <a href="https://bluebook.collegeboard.org" target="_blank" style="color:var(--accent)">bluebook.collegeboard.org</a>.</p>
-  <p style="margin-top:8px">By using this tool you acknowledge that: (1) AI explanations are for study guidance only, (2) you assume full responsibility for your test preparation decisions, and (3) the creators accept no liability for test outcomes of any kind.</p>
-  <p style="margin-top:14px;font-size:11px;text-align:center">AllaML SAT Practice is a free tool by <a href="https://allaml.ai" target="_blank" style="color:var(--accent)">AllaML</a>.</p>
-</div>
 </body></html>');
   w.document.close();
 
@@ -1124,6 +1107,24 @@ document.addEventListener('click', function(e){ if(!_discPopup.contains(e.target
       <div class="faq-a">No. This is an independent study tool built by <a href="https://allaml.ai" target="_blank">AllaML</a>. The practice test content is sourced from publicly available College Board Bluebook materials. For official preparation, always use <a href="https://bluebook.collegeboard.org" target="_blank">bluebook.collegeboard.org</a>.</div>
     </div>
   </div>
+</div>
+
+<!-- Disclaimer bar -->
+<div class="disclaimer-bar">
+  <a onclick="toggleDisclaimer(event)" onmouseenter="showDisclaimer()" id="disclaimerLink">
+    &#9432; Legal Disclaimer &amp; AI Notice
+  </a>
+</div>
+
+<!-- Disclaimer popup -->
+<div class="disclaimer-popup" id="disclaimerPopup">
+  <button class="disc-close" onclick="hideDisclaimer()" title="Close">&times;</button>
+  <h3>&#9432; Legal Disclaimer &amp; AI Notice</h3>
+  <p>AllaML SAT Practice is an independent study tool and is <strong>not affiliated with, endorsed by, or connected to College Board, the SAT, or Bluebook</strong> in any way. All practice questions are sourced from publicly available College Board materials.</p>
+  <p style="margin-top:8px">The AI tutor (including responses from Groq and Google Gemini) may occasionally provide <strong>inaccurate, incomplete, or misleading information.</strong> AllaML is not responsible for errors in AI-generated explanations. <strong>Always verify answers and strategies against official College Board materials.</strong></p>
+  <p style="margin-top:8px">This tool is designed to <strong>supplement</strong> &mdash; not replace &mdash; official SAT preparation. For accurate and up-to-date test information, visit <a href="https://bluebook.collegeboard.org" target="_blank" style="color:var(--accent)">bluebook.collegeboard.org</a>.</p>
+  <p style="margin-top:8px">By using this tool you acknowledge that: (1) AI explanations are for study guidance only, (2) you assume full responsibility for your test preparation decisions, and (3) the creators accept no liability for test outcomes of any kind.</p>
+  <p style="margin-top:14px;font-size:11px;text-align:center">AllaML SAT Practice is a free tool by <a href="https://allaml.ai" target="_blank" style="color:var(--accent)">AllaML</a>.</p>
 </div>
 </body>
 </html>
