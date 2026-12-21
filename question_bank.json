@@ -947,7 +947,17 @@
           "domain": "math",
           "testId": "bbpt10",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=4x+14"
+            ],
+            "xMin": -5,
+            "xMax": 5,
+            "yMin": -2,
+            "yMax": 20
+          }
         },
         {
           "id": "bbpt10_Math_15",
@@ -1032,7 +1042,17 @@
           "domain": "math",
           "testId": "bbpt10",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=7x-84"
+            ],
+            "xMin": 8,
+            "xMax": 16,
+            "yMin": -20,
+            "yMax": 20
+          }
         },
         {
           "id": "bbpt10_Math_21",
@@ -1787,7 +1807,17 @@
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=(x^{3}-x-2)/(x^{2}-x-1)"
+            ],
+            "xMin": -4,
+            "xMax": 4,
+            "yMin": -10,
+            "yMax": 30
+          }
         },
         {
           "id": "bbpt11_Math_18",
@@ -1841,7 +1871,17 @@
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=(x+5)(x-1)(x-4)"
+            ],
+            "xMin": -7,
+            "xMax": 6,
+            "yMin": -30,
+            "yMax": 30
+          }
         }
       ],
       "RW": [
@@ -3077,7 +3117,18 @@
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=x^{2}-4x+5",
+              "y=5"
+            ],
+            "xMin": -2,
+            "xMax": 6,
+            "yMin": -1,
+            "yMax": 10
+          }
         },
         {
           "id": "bbpt3_Math_8",
@@ -3877,7 +3928,17 @@
           "domain": "math",
           "testId": "bbpt4",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=-3x+4.5"
+            ],
+            "xMin": -3,
+            "xMax": 3,
+            "yMin": -5,
+            "yMax": 10
+          }
         },
         {
           "id": "bbpt4_Math_9",
@@ -4097,7 +4158,17 @@
           "domain": "math",
           "testId": "bbpt4",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=(x-4)^{2}-9"
+            ],
+            "xMin": -1,
+            "xMax": 9,
+            "yMin": -12,
+            "yMax": 5
+          }
         }
       ],
       "RW": [
@@ -4530,17 +4601,27 @@
           "text": "What is the x-intercept of the graph shown?",
           "passage": "",
           "choices": {
-            "A": "(5,0)",
-            "B": "(5,0)",
-            "C": "(-2,0)",
-            "D": "(2.0)"
+            "A": "(5, 0)",
+            "B": "(0, 5)",
+            "C": "(-2, 0)",
+            "D": "(2, 0)"
           },
           "answer": "A",
           "explanation": "We are asked to identify the x-intercept of the graph shown in the xy-plane (note that the graph image was omitted in the source HTML/PDF, and Choice A, (5, 0), is marked as the answer key). By definition, the x-intercept of a graph is the point where the curve or line crosses the horizontal x-axis, which always has a y-coordinate of 0 and is written in the form (x, 0). Reading the horizontal axis where y = 0 on the graph gives x = 5, so the x-intercept is (5, 0), matching choice A. Choice B is a duplicate OCR entry of (5, 0). Choices C ((-2, 0)) and D ((2, 0)) misread the horizontal coordinate. To verify, confirm that the plotted line or curve passes directly through x = 5 on the horizontal axis where y = 0. The most common student mistake is confusing the x-intercept (5, 0) with the y-intercept (0, y) or swapping the x and y coordinates. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "graph": {
+            "type": "desmos",
+            "expressions": [
+              "y=x-5"
+            ],
+            "xMin": -4,
+            "xMax": 8,
+            "yMin": -8,
+            "yMax": 4
+          }
         },
         {
           "id": "bbpt5_Math_4",
