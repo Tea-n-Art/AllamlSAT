@@ -781,6 +781,36 @@ function toggleChat() {
   }
 }
 
+
+function sendChat() {
+  var input = document.getElementById('chatInput');
+  var msg = input.value.trim();
+  if (!msg) return;
+  input.value = '';
+  appendMsg('user', msg);
+
+  var context = Object.assign({}, lastChatContext, { isExplainRequest: false });
+
+  var thinking = document.createElement('div');
+  thinking.className = 'msg ai';
+  thinking.innerHTML = '<span style="color:var(--muted);font-size:13px">&#8230; thinking</span>';
+  var msgs = document.getElementById('chatMessages');
+  msgs.appendChild(thinking);
+  msgs.scrollTop = msgs.scrollHeight;
+
+  fetch('/chat', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ message: msg, context: context, sid: SID })
+  }).then(function(r) { return r.json(); }).then(function(data) {
+    msgs.removeChild(thinking);
+    appendMsg('ai', data.reply || 'Sorry, I could not get a response. Please try again.');
+  }).catch(function() {
+    msgs.removeChild(thinking);
+    appendMsg('ai', 'Connection error. Please try again.');
+  });
+}
+
 function renderMarkdown(text) {
   return text
     .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
