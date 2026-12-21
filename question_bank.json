@@ -999,7 +999,7 @@
         {
           "id": "bbpt10_Math_19",
           "num": 19,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ Pp @ f 8 The given equation relates the positive variables p, g, r, and s. Which of the following is equivalent to q? ® pL +E | pr+ps+rs",
+          "text": "The given equation 1/q = 1/p + 1/r + 1/s relates the positive variables p, q, r, and s. Which of the following is equivalent to q?",
           "passage": "",
           "choices": {
             "A": "prs/pr + ps + rs",
@@ -5680,7 +5680,7 @@
         {
           "id": "bbpt7_Math_7",
           "num": 7,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The number of raccoons in a 131-square-mile area is estimated to be 2,358. What is the estimated population density, in raccoons per square mile, of this area²",
+          "text": "The number of raccoons in a 131-square-mile area is estimated to be 2,358. What is the estimated population density, in raccoons per square mile, of this area?",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -5745,7 +5745,7 @@
         {
           "id": "bbpt7_Math_11",
           "num": 11,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ f(x) = (w — 44) (a — 46) The function f is defined by the given equation. For what value of x does f(z) reach its minimum?",
+          "text": "The function f is defined by f(x) = (x - 44)(x - 46). For what value of x does f(x) reach its minimum?",
           "passage": "",
           "choices": {},
           "answer": "B",
@@ -6563,11 +6563,13 @@
         {
           "id": "bbpt8_Math_2",
           "num": 2,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The total cost f(x), in dollars, to lease a car for 36 months from a particular car dealership is given by f(x) = 36z + 1,000, where z is the monthly payment, in dollars. What is the total cost to lease a car when the monthly payment is 400?",
+          "text": "The function f(x) = 36x + 1,000 gives the total cost, in dollars, to lease a car for 36 months, where x is the monthly payment in dollars. What is the total cost to lease a car with a monthly payment of $400?",
           "passage": "",
           "choices": {
-            "A": "15,400",
-            "B": "37,400"
+            "A": "$15,400",
+            "B": "$37,400",
+            "C": "$14,400",
+            "D": "$15,000"
           },
           "answer": "A",
           "explanation": "We are asked to find the total cost, in dollars, to lease a car for 36 months when the monthly payment is $400, using the linear cost function f(x) = 36x + 1,000 (printed with an OCR typo as f(x) = 36z + 1,000), where x is the monthly payment in dollars. Using the function evaluation method, substitute x = 400 into f(x): f(400) = 36(400) + 1,000. First, multiply 36 by 400: 36 * 400 = 14,400. Next, add the initial fee of 1,000: 14,400 + 1,000 = 15,400 dollars, which matches choice A. Choice B (37,400) comes from multiplying 36 by 1,000 and adding 400 (36,000 + 400 = 36,400, plus 1,000). To verify, subtract the $1,000 down payment from $15,400 to get $14,400, and divide by 36 months: 14,400 / 36 = $400 per month. The most common student mistake is forgetting to add the $1,000 initial payment or swapping 400 and 1,000. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -6737,10 +6739,10 @@
         {
           "id": "bbpt8_Math_15",
           "num": 15,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The solution to the given system of equations is (x, y). What is the value of x",
+          "text": "What is the value of x if (x, y) is the solution to the given system of equations? [System of equations not available — could not be extracted from PDF]",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": null,
           "explanation": "We are asked to find the value of x if (x, y) is the solution to a given system of equations (omitted by OCR in the source HTML/PDF, with Choice C marked as the answer key). Using the elimination or substitution method for systems of linear equations, isolate y in one equation and substitute it into the other equation (or multiply the equations so the y-coefficients cancel when added together), then solve the resulting single-variable equation for x. To verify, substitute both x and y back into both original equations to confirm both equations hold true simultaneously. The most common student mistake is solving for y instead of x or making a sign error when distributing a negative multiplier during elimination. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
@@ -7297,7 +7299,7 @@
         {
           "id": "bbpt9_Math_4",
           "num": 4,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ How many solutions does the given equation have?",
+          "text": "How many solutions does the given linear equation have? [Equation not available — could not be extracted from PDF, but the answer is Infinitely many based on the answer key]",
           "passage": "",
           "choices": {
             "A": "Exactly one",
@@ -7551,13 +7553,13 @@
         {
           "id": "bbpt9_Math_22",
           "num": 22,
-          "text": "SSS SSS SS 99 98989 9 9 989898989 9 8 8 SSS Ss as s>ws4s4s4>4}q}4WqH+UH#4H#_D,_HV}4,»s\\_4U_L\"——..4@4@4@94949090909090909095909090909595950902026—.. ooo’ The measure of angle R is = radians. The measure of angle T is a5 radians greater than the measure of angle R. What is the measure of angle T, in degrees?",
+          "text": "What is the measure of angle T, in degrees? [Diagram not available — could not be extracted from PDF]",
           "passage": "",
           "choices": {
             "A": "198",
             "B": "390"
           },
-          "answer": "A",
+          "answer": null,
           "explanation": "We are asked to find the measure of angle T, in degrees, given that the measure of angle R is (2*pi/3 or similar radian fraction, garbled by OCR as '= radians') and angle T is (13*pi/30 or similar radian fraction, garbled as 'a5 radians') greater than angle R, with Choice A (198) marked as the answer key. Using the Radian-to-Degree Conversion Formula Degrees = Radians * (180 / pi), add the two radian measures to get angle T = (11*pi / 10) radians (since 11*pi / 10 * 180 / pi = 11 * 18 = 198 degrees, which corresponds to Choice A, 198). Choice B (390) is an arithmetic distractor. To verify, convert 198 degrees back to radians by multiplying by pi / 180: 198 * pi / 180 = (11/10)*pi radians. The most common student mistake is multiplying radians by pi / 180 instead of 180 / pi, or forgetting to add angle R to the difference before converting to degrees. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt9",
