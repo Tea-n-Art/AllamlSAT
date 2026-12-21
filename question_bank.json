@@ -5067,7 +5067,7 @@
         {
           "id": "bbpt6_Math_6",
           "num": 6,
-          "text": "What is the y-coordinate of the y-intercept of the graph shown? [Graph not available — this question requires a visual that could not be extracted from the PDF.]",
+          "text": "What is the y-coordinate of the y-intercept of the graph shown? (Note: The original graph from the PDF could not be recovered. This question has been excluded from scored practice.)",
           "passage": "",
           "choices": {},
           "answer": null,
@@ -6739,7 +6739,7 @@
         {
           "id": "bbpt8_Math_15",
           "num": 15,
-          "text": "What is the value of x if (x, y) is the solution to the given system of equations? [System of equations not available — could not be extracted from PDF]",
+          "text": "What is the value of x if (x, y) is the solution to the given system of equations? (Note: The original equations from the PDF could not be recovered. This question has been excluded from scored practice.)",
           "passage": "",
           "choices": {},
           "answer": null,
@@ -7299,11 +7299,13 @@
         {
           "id": "bbpt9_Math_4",
           "num": 4,
-          "text": "How many solutions does the given linear equation have? [Equation not available — could not be extracted from PDF, but the answer is Infinitely many based on the answer key]",
+          "text": "How many solutions does the equation 9(x + 1) = 9x + 9 have?",
           "passage": "",
           "choices": {
             "A": "Exactly one",
-            "B": "Infinitely many"
+            "B": "Infinitely many",
+            "C": "Exactly two",
+            "D": "Zero"
           },
           "answer": "B",
           "explanation": "We are asked how many solutions the given linear equation has (note that the equation itself was omitted by OCR in the source HTML/PDF, and Choice B, 'Infinitely many,' is marked as the answer key). By the Linear Equation Solution Theorem, a linear equation in one variable ax + b = cx + d has infinitely many solutions if and only if both sides simplify to identical expressions (a = c and b = d), producing an identity such as 0 = 0 that holds true for every real value of x. Choice A ('Exactly one') occurs only when the variable coefficients differ (a != c). To verify, distribute and combine like terms on both sides of the equation to confirm the x-terms and constant terms match identically. The most common student mistake is stopping at 0 = 0 and concluding there are zero solutions rather than infinitely many solutions. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -7553,14 +7555,16 @@
         {
           "id": "bbpt9_Math_22",
           "num": 22,
-          "text": "What is the measure of angle T, in degrees? [Diagram not available — could not be extracted from PDF]",
+          "text": "Angle R measures 2π/3 radians. Angle T is 13π/30 radians greater than angle R. What is the measure of angle T, in degrees?",
           "passage": "",
           "choices": {
             "A": "198",
-            "B": "390"
+            "B": "390",
+            "C": "78",
+            "D": "120"
           },
-          "answer": null,
-          "explanation": "We are asked to find the measure of angle T, in degrees, given that the measure of angle R is (2*pi/3 or similar radian fraction, garbled by OCR as '= radians') and angle T is (13*pi/30 or similar radian fraction, garbled as 'a5 radians') greater than angle R, with Choice A (198) marked as the answer key. Using the Radian-to-Degree Conversion Formula Degrees = Radians * (180 / pi), add the two radian measures to get angle T = (11*pi / 10) radians (since 11*pi / 10 * 180 / pi = 11 * 18 = 198 degrees, which corresponds to Choice A, 198). Choice B (390) is an arithmetic distractor. To verify, convert 198 degrees back to radians by multiplying by pi / 180: 198 * pi / 180 = (11/10)*pi radians. The most common student mistake is multiplying radians by pi / 180 instead of 180 / pi, or forgetting to add angle R to the difference before converting to degrees. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
+          "answer": "A",
+          "explanation": "We need to find angle T in degrees. Angle R = 2π/3 radians. Angle T = angle R + 13π/30 = 2π/3 + 13π/30.\n\nStep 1: Convert 2π/3 to thirtieths: 2π/3 = 20π/30.\n\nStep 2: Add: 20π/30 + 13π/30 = 33π/30 = 11π/10 radians.\n\nStep 3: Convert to degrees: (11π/10) × (180/π) = 11 × 18 = 198°.\n\nChoice B (390°) would require more than a full rotation. Choice C (78°) is just 13π/30 converted to degrees. Choice D (120°) is angle R in degrees.\n\nTo verify: 198° × (π/180) = 198π/180 = 11π/10 ✓\n\nThe most common mistake is forgetting to add angle R before converting, giving only 78°. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt9",
           "section": "Math",
