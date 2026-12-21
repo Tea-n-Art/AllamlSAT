@@ -383,7 +383,7 @@ app.get('/questions', (req, res) => {
   if (!testId || !section) return res.status(400).json({ error: 'testId and section required' });
   const t = _questionBank[testId];
   if (!t || !t.modules[section]) return res.status(404).json({ error: 'Test/section not found.' });
-  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, passage: q.passage || '', choices: q.choices, answer: q.answer, domain: q.domain, spr: q.spr || false, graph: q.graph || null }));
+  const questions = t.modules[section].map(q => ({ id: q.id, num: q.num, text: q.text, passage: q.passage || '', choices: q.choices, answer: q.answer, domain: q.domain, spr: q.spr || false, graph: q.graph || null, explanation: q.explanation || null }));
   res.json({ testId, section, questions, timeSeconds: MODULE_TIME[section] || 35 * 60 });
 });
 
@@ -421,6 +421,17 @@ app.post('/hint', (req, res) => {
 app.post('/chat', async (req, res) => {
   const { message, context } = req.body;
   if (!message || typeof message !== 'string') return res.status(400).json({ error: 'No message provided.' });
+
+  // Serve cached explanation instantly if available and this is an initial explain request
+  if (context && context.questionId && context.isExplainRequest) {
+    const t = Object.values(_questionBank).find(t => Object.values(t.modules).some(m => m.some(q => q.id === context.questionId)));
+    if (t) {
+      const q = Object.values(t.modules).flat().find(q => q.id === context.questionId);
+      if (q && q.explanation) {
+        return res.json({ reply: q.explanation, ai: true, cached: true });
+      }
+    }
+  }
 
   const section = context && context.section === 'RW' ? 'Reading & Writing' : 'Math';
 

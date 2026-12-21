@@ -904,6 +904,19 @@ function askHint(qId) {
   var _ac = new AbortController();
   setTimeout(function(){_ac.abort();}, 45000);
 
+  // Use cached explanation if available — no tokens needed
+  if (q.explanation) {
+    var cachedHtml = renderMarkdown(q.explanation);
+    if (isMobile) {
+      var oc = document.getElementById('explainOverlayContent');
+      if (oc) { oc.innerHTML = cachedHtml; document.body.style.overflow = ''; }
+    } else if (w && !w.closed) {
+      var contentEl = w.document.getElementById('content');
+      if (contentEl) contentEl.innerHTML = cachedHtml;
+    }
+    return;
+  }
+
   fetch('/chat', {
     method: 'POST',
     headers: {'Content-Type':'application/json'},
