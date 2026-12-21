@@ -45,7 +45,7 @@ function callGemini(system, user) {
   return new Promise((resolve, reject) => {
     const body = JSON.stringify({
       contents: [{ parts: [{ text: system + '\n\n' + user }] }],
-      generationConfig: { maxOutputTokens: 1024, temperature: 0.7 }
+      generationConfig: { maxOutputTokens: 8192, temperature: 0.7 }
     });
     const req = https.request({
       hostname: 'generativelanguage.googleapis.com',
