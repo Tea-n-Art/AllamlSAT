@@ -283,6 +283,7 @@ function satChatReply(question, context) {
 app.get('/favicon.svg', (req, res) => { res.set('Cache-Control', 'public, max-age=86400'); res.sendFile(path.join(__dirname, 'public', 'favicon.svg')); });
 app.get('/favicon.ico', (req, res) => { res.set('Cache-Control', 'public, max-age=86400'); res.sendFile(path.join(__dirname, 'public', 'favicon.ico')); });
 app.get('/llama.png', (req, res) => { res.set('Cache-Control', 'public, max-age=86400'); res.sendFile(path.join(__dirname, 'public', 'llama.png')); });
+app.get('/llama-icon.png', (req, res) => { res.set('Cache-Control', 'public, max-age=86400'); res.sendFile(path.join(__dirname, 'public', 'llama-icon.png')); });
 
 app.get('/health', (req, res) => res.sendStatus(200));
 
@@ -340,9 +341,14 @@ app.get('/questions/simulation', (req, res) => {
   if (!section || !['RW', 'Math'].includes(section)) return res.status(400).json({ error: 'section must be RW or Math' });
 
   // Collect all questions of this section across all tests
+  // Exclude SPR (student-produced response) questions — no A-D choices
   const allQ = [];
   Object.values(_questionBank).forEach(t => {
-    if (t.modules[section]) allQ.push(...t.modules[section]);
+    if (t.modules[section]) {
+      t.modules[section].forEach(q => {
+        if (!q.spr && Object.keys(q.choices).length >= 2 && q.answer) allQ.push(q);
+      });
+    }
   });
 
   // Target counts matching real SAT
