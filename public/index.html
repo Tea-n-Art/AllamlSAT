@@ -613,48 +613,46 @@ function askHint(qId) {
     msg = 'Please walk me through the solution to this question step by step, explaining the reasoning behind the correct answer.';
   }
 
-  // Build context
   var context = {
-    questionText: q.text,
-    passage: q.passage || '',
-    choices: q.choices || {},
-    answer: q.answer || null,
-    correct: q.answer || null,
-    chosen: chosen || null,
-    domain: q.domain,
-    section: currentSection,
-    testId: currentTest,
-    questionNum: q.num
+    questionText: q.text, passage: q.passage || '', choices: q.choices || {},
+    answer: q.answer || null, correct: q.answer || null, chosen: chosen || null,
+    domain: q.domain, section: currentSection, testId: currentTest, questionNum: q.num
   };
   lastChatContext = context;
 
-  // Open a loading popup immediately
+  // Open popup with a loading state
   var popupId = ++_explainCount;
-  var w = window.open('', 'explanation_' + popupId,
-    'width=720,height=620,scrollbars=yes,resizable=yes,toolbar=no,menubar=no,location=no,status=no');
-  var loadingHtml = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Loading...</title>' +
-    '<style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0f1117;color:#e2e8f0;' +
-    'padding:28px 32px;line-height:1.75;font-size:15px;max-width:680px;margin:0 auto}' +
-    '.loading{display:flex;align-items:center;gap:12px;color:#64748b;font-size:14px;margin-top:40px}' +
-    '.spinner{width:20px;height:20px;border:2px solid #2a2d3a;border-top-color:#4f8ef7;border-radius:50%;animation:spin 0.8s linear infinite}' +
+  _explanations[popupId] = null; // will be filled when response arrives
+
+  var w = window.open('about:blank', 'explanation_' + popupId,
+    'width=740,height=640,scrollbars=yes,resizable=yes,toolbar=no,menubar=no,location=no,status=no');
+
+  var CSS = 'body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0f1117;color:#e2e8f0;padding:28px 32px;line-height:1.8;font-size:15px;max-width:680px;margin:0 auto}' +
+    'h1{font-size:17px;font-weight:700;color:#4f8ef7;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid #2a2d3a;display:flex;align-items:center;gap:8px}' +
+    'strong{color:#f1f5f9}em{color:#94a3b8}' +
+    'hr{border:none;border-top:1px solid #2a2d3a;margin:20px 0}' +
+    'table{border-collapse:collapse;width:100%;margin:16px 0;font-size:13px}' +
+    'th,td{border:1px solid #2a2d3a;padding:8px 12px;text-align:left}' +
+    'th{background:#1a1d27;font-weight:600;color:#94a3b8}' +
+    '.close-btn{position:fixed;top:14px;right:14px;background:#4f8ef7;color:#fff;border:none;border-radius:8px;padding:7px 16px;font-size:13px;font-weight:700;cursor:pointer;z-index:100}' +
+    '.close-btn:hover{opacity:.9}' +
+    '.loading{color:#64748b;font-size:14px;margin-top:20px;display:flex;align-items:center;gap:10px}' +
+    '.spinner{width:18px;height:18px;border:2px solid #2a2d3a;border-top-color:#4f8ef7;border-radius:50%;animation:spin .8s linear infinite;flex-shrink:0}' +
     '@keyframes spin{to{transform:rotate(360deg)}}' +
-    'h1{font-size:17px;font-weight:700;color:#4f8ef7;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid #2a2d3a}' +
-    'strong{color:#f1f5f9}hr{border:none;border-top:1px solid #2a2d3a;margin:16px 0}' +
-    'table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}' +
-    'th,td{border:1px solid #2a2d3a;padding:8px 12px;text-align:left}th{background:#1a1d27;font-weight:600}' +
-    '.close-btn{position:fixed;top:14px;right:14px;background:#4f8ef7;color:#fff;border:none;' +
-    'border-radius:8px;padding:7px 16px;font-size:13px;font-weight:700;cursor:pointer}' +
-    '</style></head><body>' +
-    '<button class="close-btn" onclick="window.close()">&#10005; Close</button>' +
+    '#content{padding-bottom:40px}';
+
+  w.document.open();
+  w.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Solution & Explanation</title><style>' + CSS + '</style></head>' +
+    '<body><button class="close-btn" onclick="window.close()">&#10005; Close</button>' +
     '<h1>&#128218; Solution &amp; Explanation</h1>' +
-    '<div class="loading"><div class="spinner"></div> Getting explanation from AI tutor...</div>' +
-    '</body></html>';
-  w.document.write(loadingHtml);
+    '<div id="content"><div class="loading"><div class="spinner"></div>Getting explanation from AI tutor...</div></div>' +
+    '</body></html>');
   w.document.close();
 
-  // Fetch explanation from server
+  // Fetch and update the popup content
   var _ac = new AbortController();
-  setTimeout(function(){_ac.abort();}, 30000);
+  setTimeout(function(){_ac.abort();}, 45000);
+
   fetch('/chat', {
     method: 'POST',
     headers: {'Content-Type':'application/json'},
@@ -663,17 +661,14 @@ function askHint(qId) {
   }).then(function(r){return r.json();}).then(function(data){
     var reply = data.reply || 'Unable to generate explanation.';
     var html = renderMarkdown(reply);
-    if (!w.closed) {
-      w.document.body.innerHTML =
-        '<button class="close-btn" onclick="window.close()">&#10005; Close</button>' +
-        '<h1>&#128218; Solution &amp; Explanation</h1>' + html;
+    if (w && !w.closed) {
+      var contentEl = w.document.getElementById('content');
+      if (contentEl) contentEl.innerHTML = html;
     }
   }).catch(function(e){
-    if (!w.closed && e.name !== 'AbortError') {
-      w.document.body.innerHTML =
-        '<button class="close-btn" onclick="window.close()">&#10005; Close</button>' +
-        '<h1>&#128218; Solution &amp; Explanation</h1>' +
-        '<p style="color:#ef4444">Could not load explanation. Please try again.</p>';
+    if (w && !w.closed && e.name !== 'AbortError') {
+      var contentEl = w.document.getElementById('content');
+      if (contentEl) contentEl.innerHTML = '<p style="color:#ef4444">Could not load explanation. Please try again.</p>';
     }
   });
 }
