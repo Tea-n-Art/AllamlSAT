@@ -437,7 +437,7 @@ app.post('/chat', async (req, res) => {
     '- Check the answer by substituting back\n' +
     '- Point out the common mistake students make on this type\n\n' +
     'If the correct answer is unknown, reason through the question and identify the most likely correct answer.\n' +
-    'Always end with: Does that make sense? Let me know if you want me to explain any step differently.\n' +
+    'Always end with: Does that make sense? Feel free to ask me any follow-up questions in the chat!\n' +
     'Be encouraging. Use plain text, no markdown.';
 
   let user = message;
