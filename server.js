@@ -8,7 +8,7 @@ const { exec } = require('child_process');
 
 // ── LLM client (Groq primary, Ollama fallback) ────────────────────────────────
 const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
-const GROQ_MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
+const GROQ_MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-20b';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const OLLAMA_URL = process.env.OLLAMA_URL || 'http://localhost:11434';
 const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama3.2:3b';
@@ -87,16 +87,18 @@ function callOllama(system, user) {
 }
 
 async function callLLM(system, user) {
-  // 1. Gemini Flash (free, 1500 req/day) — primary
-  if (GEMINI_API_KEY) {
-    try { return await callGemini(system, user); } catch (e) { console.error('Gemini error:', e.message); }
+  const timeout = new Promise((_, reject) => setTimeout(() => reject(new Error('LLM timeout')), 20000));
+  async function _call() {
+    if (GEMINI_API_KEY) {
+      try { return await callGemini(system, user); } catch (e) { console.error('Gemini error:', e.message); }
+    }
+    if (GROQ_API_KEY) {
+      try { return await callGroq(system, user); } catch (e) { console.error('Groq error:', e.message); }
+    }
+    try { return await callOllama(system, user); } catch (e) { console.error('Ollama error:', e.message); }
+    return null;
   }
-  // 2. Groq (100 req/day) — fallback
-  if (GROQ_API_KEY) {
-    try { return await callGroq(system, user); } catch (e) { console.error('Groq error:', e.message); }
-  }
-  // 3. Ollama (local only)
-  try { return await callOllama(system, user); } catch (e) { console.error('Ollama error:', e.message); return null; }
+  try { return await Promise.race([_call(), timeout]); } catch(e) { console.error('callLLM:', e.message); return null; }
 }
 
 const app = express();

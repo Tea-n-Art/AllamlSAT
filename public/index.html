@@ -932,7 +932,7 @@ function askHint(qId) {
 
   // Fetch and update the popup content
   var _ac = new AbortController();
-  setTimeout(function(){_ac.abort();}, 45000);
+  setTimeout(function(){_ac.abort();}, 25000);
 
   // Use cached explanation if available — no tokens needed
   if (q.explanation) {
