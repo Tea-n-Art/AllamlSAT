@@ -18,7 +18,7 @@ function callGroq(system, user) {
     const body = JSON.stringify({
       model: GROQ_MODEL,
       messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
-      max_tokens: 1024
+      max_tokens: 8192
     });
     const req = https.request({
       hostname: 'api.groq.com',
