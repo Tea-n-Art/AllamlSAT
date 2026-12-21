@@ -10,3 +10,4 @@ ocr_text/
 tmp_pages/
 builder.pid
 *.pdf
+.env

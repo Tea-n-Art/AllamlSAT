@@ -15,7 +15,7 @@
             "C": "(-s)(e+5)",
             "D": "(x-10)(e +4)"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -32,7 +32,7 @@
             "B": "19cm²",
             "C": "576 cm²"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -48,7 +48,7 @@
             "A": "29",
             "B": "33"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -64,7 +64,7 @@
             "A": "The average number of trees per hectare in the park",
             "B": "The total number of trees in the park"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -81,7 +81,7 @@
             "B": "It must decrease by 7 units.",
             "C": "It must increase by 7 units."
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -98,7 +98,7 @@
             "B": "16,750",
             "C": "31,750"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -115,7 +115,7 @@
             "B": "f(a) = 48(3ˣ)*",
             "C": "sla) = 48(9)*"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -132,7 +132,7 @@
             "B": "Increasing exponential",
             "C": "Increasing linear"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -163,7 +163,7 @@
             "C": "y=44,000(4)",
             "D": "y=44,000(2)'"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -219,7 +219,7 @@
             "B": "f(n) = 35n — 350",
             "C": "f(r) =14n+21"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -236,7 +236,7 @@
             "B": "The measures of angles M and S are 70° and 60°, respectively.",
             "C": "The measures of angles M and T are 70° and 50°, respectively."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt1",
@@ -256,7 +256,7 @@
             "C": "retaliates",
             "D": "deviates"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -273,7 +273,7 @@
             "C": "significant",
             "D": "useful"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -290,7 +290,7 @@
             "C": "renunciation of",
             "D": "mastery over"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -307,7 +307,7 @@
             "C": "diverse",
             "D": "localized"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -324,7 +324,7 @@
             "C": "diverge",
             "D": "intersect"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -341,7 +341,7 @@
             "C": "nuanced",
             "D": "unoriginal"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -358,7 +358,7 @@
             "C": "approximate",
             "D": "peripheral"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -375,7 +375,7 @@
             "C": "generate those findings.",
             "D": "It presents a long-standing divergence in research findings that the text goes on"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -390,7 +390,7 @@
             "A": "He describes the crowd as being united, even though the crowd",
             "B": "clearly appears otherwise."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -407,7 +407,7 @@
             "C": "in oxygenation.",
             "D": "oxygenation in the Alboran Sea was higher before the decline in"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -424,7 +424,7 @@
             "C": "During his lifetime, Chambi was known and celebrated both within and outside",
             "D": "Some of the peoples and places Chambi photographed had long been popular"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -441,7 +441,7 @@
             "C": "“Having worked as a member of a collective for several years, it’s sometimes",
             "D": "“Sometimes an artist from outside the collective will choose to collaborate with"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -458,7 +458,7 @@
             "C": "Consumption of eastern oysters by cownose rays in the region substantially",
             "D": "decreased in regional abundance."
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -475,7 +475,7 @@
             "C": "Most of the folklore that the ethnographers collected was previously unknown",
             "D": "to scholars."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -490,7 +490,7 @@
             "A": "a male tanager’s appearance may function as a",
             "B": "dishonest signal of the individual’s overall fitness."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -505,7 +505,7 @@
             "A": "researchers can assume that the attraction to face-like stimuli that is seen in",
             "B": "stimuli than adult Testudo tortoises do."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -522,7 +522,7 @@
             "C": "compound, aluminum oxide,",
             "D": "compound aluminum oxide"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -538,7 +538,7 @@
             "B": "have been",
             "C": "were"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -555,7 +555,7 @@
             "C": "biologist Yuree Lee",
             "D": "biologist, Yuree Lee,"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -572,7 +572,7 @@
             "C": "food while",
             "D": "food"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -588,7 +588,7 @@
             "B": "were",
             "C": "have been"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -605,7 +605,7 @@
             "C": "equations. Though,",
             "D": "equations though"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -621,7 +621,7 @@
             "B": "Nevertheless,",
             "C": "Hence,"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -637,7 +637,7 @@
             "B": "In comparison,",
             "C": "For example,"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -653,7 +653,7 @@
             "B": "Nevertheless,",
             "C": "Thus,"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -670,7 +670,7 @@
             "C": "century.",
             "D": "Since 2003, Louise Miller Cohen and Vermelle Rodrigues have worked to"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -687,7 +687,7 @@
             "C": "We now know that lizards in higher-latitude environments may lay larger",
             "D": "Researchers obtained clutch-size and habitat data for over 3,900 lizard species"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt1",
@@ -726,7 +726,7 @@
             "A": "8%",
             "B": "186"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -807,7 +807,7 @@
             "A": "wm",
             "B": "12,000 )"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -960,7 +960,7 @@
             "A": "1.07",
             "B": "1.7"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt10",
@@ -1053,7 +1053,7 @@
             "A": "It makes an assertion that the next sentence then expands on.",
             "B": "sentence."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1290,7 +1290,7 @@
             "A": "Similarly,",
             "D": "Increasingly,"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt10",
@@ -1408,7 +1408,7 @@
             "A": "3,026 ®",
             "B": "8,026 Bp)"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1496,7 +1496,7 @@
             "A": "ww",
             "B": "i imc"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1512,7 +1512,7 @@
             "A": "4% \\®",
             "B": "4 le"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt11",
@@ -1681,7 +1681,7 @@
             "A": "tangential",
             "B": "ay"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt11",
@@ -2091,7 +2091,7 @@
             "B": "G2\"",
             "C": "162\""
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2108,7 +2108,7 @@
             "B": "Infinitely many",
             "C": "Zero"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2125,7 +2125,7 @@
             "B": "22,500",
             "C": "45,000"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2142,7 +2142,7 @@
             "B": "10086",
             "C": "68,921"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2172,7 +2172,7 @@
             "B": "The mean of data set A is equal to the mean of data set B.",
             "C": "There is not enough information to compare the means of the data sets."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2190,7 +2190,7 @@
             "C": "20)",
             "D": "2-4)"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2206,7 +2206,7 @@
             "A": "487.89",
             "B": "519.89"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2262,7 +2262,7 @@
             "B": "landu",
             "C": "Neither I nor II"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2280,7 +2280,7 @@
             "C": "i 120d+9 ? 0)",
             "D": "(126d + 26,0)"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt2",
@@ -2300,7 +2300,7 @@
             "C": "secretive",
             "D": "ordinary"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2317,7 +2317,7 @@
             "C": "concern about",
             "D": "surprise at"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2334,7 +2334,7 @@
             "C": "illustrate",
             "D": "overcome"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2351,7 +2351,7 @@
             "C": "conditions",
             "D": "replenishes"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2367,7 +2367,7 @@
             "B": "image of a Wigner crystal.",
             "C": "honeycomb structure."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2384,7 +2384,7 @@
             "C": "independent of",
             "D": "obtained from"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2401,7 +2401,7 @@
             "C": "arachnids and horseshoe crabs than previously thought.",
             "D": "The fossil helps establish a more accurate timeline of the evolution of"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2418,7 +2418,7 @@
             "C": "rapidly developing optical technologies.",
             "D": "The defining features of the picturesque landscape, including rugged terrains"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2435,7 +2435,7 @@
             "C": "“I saw, after that, she couldn’t stand this place a moment longer, and, indeed,",
             "D": "for the tea.”"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2452,7 +2452,7 @@
             "C": "To call attention to a certain writer’s careful and elaborately detailed writing",
             "D": "process"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2469,7 +2469,7 @@
             "C": "otter populations but no eelgrass meadows.",
             "D": "At several sites not included in the study, eelgrass meadows’ health correlates"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2486,7 +2486,7 @@
             "C": "The roots of B. tomentosa and B. macrantha carve new entry points into rocks",
             "D": "even when cracks in the surface are readily available."
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2503,7 +2503,7 @@
             "C": "and carried farming practices with them.",
             "D": "Indigenous peoples living in the Rio Grande Valley primarily planted crops and"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2532,7 +2532,7 @@
             "C": "human activity likely played no role in the introduction of the sweet",
             "D": "potato in Polynesia."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2549,7 +2549,7 @@
             "C": "playa’s sediment mark the rocks’",
             "D": "playas’ sediment mark the rocks’"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2565,7 +2565,7 @@
             "B": "Lagos, A Kind of Marriage:",
             "C": "Lagos; A Kind of Marriage"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2582,7 +2582,7 @@
             "C": "nearby waterways.",
             "D": "the bioswales’ mitigation of both street flooding and the resulting pollution of"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2599,7 +2599,7 @@
             "C": "quilts; the",
             "D": "quilts. The"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2616,7 +2616,7 @@
             "C": "disadvantage:",
             "D": "a significant disadvantage of silica glass is that its atomic arrangement is more"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2632,7 +2632,7 @@
             "B": "single-handedly however",
             "C": "<>"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2649,7 +2649,7 @@
             "C": "doubles",
             "D": "will double"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2666,7 +2666,7 @@
             "C": "had suggested",
             "D": "was suggesting"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2682,7 +2682,7 @@
             "B": "stil",
             "C": "However,"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2699,7 +2699,7 @@
             "C": "suitable for commercial growth.",
             "D": "As industrial agriculture rose to prominence in the mid-1900s, the number of"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2716,7 +2716,7 @@
             "C": "Faraway Women and the “Atlantic Monthly” features contributors to the",
             "D": "and literature."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2733,7 +2733,7 @@
             "C": "fish’s total food consumption.",
             "D": "According to the researchers, the growth rate of P. javanicus was affected not by"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt2",
@@ -2758,7 +2758,7 @@
             "C": "423",
             "D": "460"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2813,7 +2813,7 @@
             "A": "mg8z",
             "B": "m20g!2z-2"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2872,7 +2872,7 @@
             "C": "-cates .",
             "D": "(a+1)(4x—5)"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2888,7 +2888,7 @@
             "A": "Don’t enter symbols such as a percent sign, In the figure shown, line c intersects parallel lines s and t. What is the value of x²",
             "B": "comma, or dollar sign."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2918,7 +2918,7 @@
             "B": "land",
             "C": "Neither I nor II"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -2986,7 +2986,7 @@
             "A": "ake",
             "B": "12,000"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -3003,7 +3003,7 @@
             "B": "f(x) = 60x +220",
             "C": "f(x) = 80x + 220"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt3",
@@ -3036,7 +3036,7 @@
             "C": "represented by",
             "D": "collected with"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3053,7 +3053,7 @@
             "C": "variable",
             "D": "dormant"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3070,7 +3070,7 @@
             "C": "confined to",
             "D": "repressed by"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3087,7 +3087,7 @@
             "C": "compelling",
             "D": "indecipherable"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3103,7 +3103,7 @@
             "B": "Imitated",
             "C": "Speculated"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3120,7 +3120,7 @@
             "C": "it with the fT",
             "D": "yaar predicts a profound change in society."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3135,7 +3135,7 @@
             "A": "It suggests that John longs to experience a larger life",
             "B": "outside the Florida woods."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3151,7 +3151,7 @@
             "B": "They studied how each cat physically interacted with its owner.",
             "C": "They tracked how each cat moved around the room."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3168,7 +3168,7 @@
             "C": "n each organisms",
             "D": "a relatively"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3184,7 +3184,7 @@
             "B": "It requires proper nourishment in order to thrive.",
             "C": "It perseveres despite challenging circumstances."
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3201,7 +3201,7 @@
             "C": "they held at the time of the election.",
             "D": "Subjects who voted in a given election held significantly more polarized"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3218,7 +3218,7 @@
             "C": "“Tl pay when I grow up—before",
             "D": "leave to look for work out on the other side"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3235,7 +3235,7 @@
             "C": "says of himself, “I will do such things— / What they are yet, I know not; but they",
             "D": "shall be / The terrors of the earth!”"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3252,7 +3252,7 @@
             "C": "information voters were.",
             "D": "vestigated a variety of factors"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3268,7 +3268,7 @@
             "B": "ELF3 enables A. thaliana to respond to increased temperatures.",
             "C": "temperatures of at least 22° Celsius are required for A. thaliana to flower."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3285,7 +3285,7 @@
             "C": "changes to the US tax code that result in capital expenditures on automation",
             "D": "that technology."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3301,7 +3301,7 @@
             "B": "Springs—to",
             "C": "Springs, to"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3317,7 +3317,7 @@
             "B": "nickname, however,",
             "C": "nickname; however,"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3333,7 +3333,7 @@
             "B": "varied, while",
             "C": "varied while"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3349,7 +3349,7 @@
             "B": "forged",
             "C": "and forging"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3365,7 +3365,7 @@
             "B": "continents; geological",
             "C": "continents. Geological"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3381,7 +3381,7 @@
             "B": "would survive",
             "C": "survives"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3397,7 +3397,7 @@
             "B": "with surface temperatures under 8,900°F.",
             "C": "While most of the stars within 10 parsecs of the Sun are classified as K, M, A, or"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3414,7 +3414,7 @@
             "C": "scholars as translators.",
             "D": "Writings from the Greek philosopher Aristotle and the Indian mathematician"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3431,7 +3431,7 @@
             "C": "Zhiming Yuan studied the physics behind the fact that by being pushed ina",
             "D": "forward direction by waves, ducklings save energy."
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3447,7 +3447,7 @@
             "B": "as kleptoparasitism.",
             "C": "In addition to snatching prey from the water with its hook-tipped bill, a"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt3",
@@ -3570,7 +3570,7 @@
             "A": "897",
             "B": "1,107"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt4",
@@ -3973,7 +3973,7 @@
             "B": "will study",
             "C": "was studying"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -4037,7 +4037,7 @@
             "B": "critic Stina Chyn claims",
             "C": "critic Stina Chyn, claims,"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt4",
@@ -4143,7 +4143,7 @@
             "A": "20",
             "B": "202"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt5",
@@ -4577,7 +4577,7 @@
             "A": "indiscriminate and",
             "B": "indiscriminate"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt5",
@@ -5044,7 +5044,7 @@
             "B": "epitomizes",
             "C": "was epitomizing"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5089,7 +5089,7 @@
             "A": "described, from hair to grass to sculptures",
             "B": "described—from hair to grass to sculptures,"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5104,7 +5104,7 @@
             "A": "Serra is intending",
             "B": "Serra, intending"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt6",
@@ -5369,7 +5369,7 @@
             "B": "3z + sy = 18",
             "C": "i @) sx + 3y = 18"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5385,7 +5385,7 @@
             "A": "-18",
             "B": "38"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5466,7 +5466,7 @@
             "A": "C(d) = 52d — 26",
             "B": "Cla) =s2d+78"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt7",
@@ -5510,7 +5510,7 @@
             "A": "prolong",
             "D": "highlight"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5540,7 +5540,7 @@
             "A": "demarcated from",
             "D": "derived from"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5690,7 +5690,7 @@
             "B": "southern Uto-Aztecan tribes likely acquired maize at roughly the same time as",
             "C": "acquisition of the crop by the Uto-Aztecan tribes."
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5769,7 +5769,7 @@
             "A": "items managing",
             "D": "items. Managing"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5784,7 +5784,7 @@
             "A": "supposed; a",
             "D": "supposed, a"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5829,7 +5829,7 @@
             "A": "involved:",
             "D": "involved;"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5844,7 +5844,7 @@
             "A": "in particular,",
             "D": "second of all,"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5859,7 +5859,7 @@
             "A": "Specifically,",
             "D": "Moreover,"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -5889,7 +5889,7 @@
             "A": "While living in California, Obata created black ink paintings.",
             "D": "Obata used a Japanese painting method called sumi-e."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt7",
@@ -6015,7 +6015,7 @@
             "B": "2. <75",
             "C": "25+10t < 75"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt8",
@@ -6075,7 +6075,7 @@
             "B": "190,955",
             "C": "310,800"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt8",
@@ -6191,7 +6191,7 @@
             "A": "indecipherable",
             "D": "intricate"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6221,7 +6221,7 @@
             "A": "disorienting",
             "D": "unoriginal"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6251,7 +6251,7 @@
             "A": "It suggests that John longs to experience a larger life",
             "B": "outside the Florida woods."
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6354,7 +6354,7 @@
             "A": "500 to 2,000 meters below the surface",
             "B": "250 to 500 meters below the surface"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6403,7 +6403,7 @@
             "A": "is studying",
             "D": "studies"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6434,7 +6434,7 @@
             "A": "emerged",
             "D": "emerged,"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6479,7 +6479,7 @@
             "A": "are",
             "D": "have been"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6494,7 +6494,7 @@
             "A": "For instance,",
             "D": "In conclusion,"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt8",
@@ -6661,7 +6661,7 @@
             "A": "8x²—32—14",
             "B": "sei8e—77"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6740,7 +6740,7 @@
             "B": "Increasing exponential",
             "C": "Increasing linear"
           },
-          "answer": null,
+          "answer": "C",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6831,7 +6831,7 @@
             "B": "The total number of cups of vegetable broth in the large jars",
             "C": "The total number of cups of vegetable broth in the small jars"
           },
-          "answer": null,
+          "answer": "B",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6862,7 +6862,7 @@
             "A": "198",
             "B": "390"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "math",
           "testId": "bbpt9",
@@ -6880,7 +6880,7 @@
             "A": "replicable",
             "D": "latent"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6895,7 +6895,7 @@
             "A": "unobtrusive",
             "D": "peripheral"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -6910,7 +6910,7 @@
             "A": "inconspicuousness",
             "D": "probability"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7099,7 +7099,7 @@
             "A": "Gingerbread—",
             "D": "Gingerbread:"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7129,7 +7129,7 @@
             "A": "equations, though:",
             "D": "equations though"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7159,7 +7159,7 @@
             "A": "suggesting",
             "D": "has suggested"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7189,7 +7189,7 @@
             "A": "silica glass is at a significant disadvantage due to its more dispersed atomic",
             "D": "silica glass’s atomic arrangement is more dispersed, resulting in a significant"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7204,7 +7204,7 @@
             "A": "Second,",
             "D": "Nevertheless,"
           },
-          "answer": null,
+          "answer": "A",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
@@ -7219,7 +7219,7 @@
             "A": "By contrast,",
             "D": "As such,"
           },
-          "answer": null,
+          "answer": "D",
           "explanation": null,
           "domain": "rw",
           "testId": "bbpt9",
