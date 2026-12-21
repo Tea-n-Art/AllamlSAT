@@ -91,3 +91,29 @@ git add question_bank.json
 - Graph/chart questions extract poorly (no image understanding)
 - SPR (student-produced response) Math questions have no choices — `spr: true`
 - Some passage/stem noise from OCR (`. roots`, `, ,` punctuation artifacts near column boundary)
+
+## Post-Build Fix Scripts
+Run in this order after every rebuild:
+```powershell
+node build_question_bank.js   # parse OCR
+node fill_answers.js          # fill missing answers (Gemini→Groq→Ollama)
+node fix_notation.js          # convert LaTeX to Unicode (≤ ≥ √ ² etc.)
+node fix_all_choices.js       # fix garbled/split choices via Gemini
+node fix_garbled.js           # reconstruct completely garbled questions
+node audit.js                 # verify: ALL QUESTIONS HAVE VALID ANSWERS ✓
+git add question_bank.json
+.\deploy.ps1
+```
+
+## Notation Standard
+All math notation in question_bank.json uses Unicode — never LaTeX:
+| LaTeX | Unicode |
+|-------|--------|
+| `\le` | ≤ |
+| `\ge` | ≥ |
+| `\frac{a}{b}` | a/b |
+| `\sqrt{x}` | √(x) |
+| `\pi` | π |
+| `\times` | × |
+| `x^2` | x² |
+| `$...$` | (remove delimiters) |
