@@ -1739,7 +1739,7 @@
           "testId": "bbpt11",
           "section": "Math",
           "spr": false,
-          "tableData": "Sandwich Choices (n=50 children):\n| Type of Sandwich | Number of Children |\n|------------------|--------------------|\n| Vegetarian       |         1          |\n| Turkey           |         8          |\n| Ham              |        15          |\n| Peanut Butter    |        26          |\n| Total            |        50          |"
+          "tableData": "Sandwich Choices (n=50 children):\n| Type of Sandwich | Number of Children |\n|------------------|--------------------||\n| Vegetarian       |         1          |\n| Turkey           |         8          |\n| Ham              |        15          |\n| Peanut Butter    |        26          |\n| Total            |        50          |"
         },
         {
           "id": "bbpt11_Math_12",
@@ -5348,7 +5348,7 @@
         {
           "id": "bbpt6_Math_13",
           "num": 13,
-          "text": "SSF HP_v The perimeter of an isosceles triangle is 36 feet. Each of the two congruent sides of the triangle has a length of 10 feet. What is the length, in feet, of the third side?",
+          "text": "The perimeter of an isosceles triangle is 36 feet. Each of the two congruent sides of the triangle has a length of 10 feet. What is the length, in feet, of the third side?",
           "passage": "",
           "choices": {},
           "answer": "C",
@@ -5361,7 +5361,7 @@
         {
           "id": "bbpt6_Math_14",
           "num": 14,
-          "text": "SSF HP_v —49zr = —98z How many solutions does the given equation have? | (@) Zero | | Exactly one | | • Exactly two | | (0) Infinitely many |",
+          "text": "—49zr = —98z How many solutions does the given equation have? | (@) Zero | | Exactly one | | • Exactly two | | (0) Infinitely many |",
           "passage": "",
           "choices": {},
           "answer": "D",
@@ -5418,7 +5418,7 @@
         {
           "id": "bbpt6_Math_18",
           "num": 18,
-          "text": "SSF HP_v The positive number a is 2,241% of the sum of the positive numbers b and • , and b is 83% of c. What percent of b is a²",
+          "text": "The positive number a is 2,241% of the sum of the positive numbers b and • , and b is 83% of c. What percent of b is a²",
           "passage": "",
           "choices": {
             "A": "23.24%"

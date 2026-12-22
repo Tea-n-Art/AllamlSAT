@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // clean_question_bank.js — Master pipeline: run after EVERY question bank rebuild
-// Handles: mojibake, OCR artifacts, garbage prefixes, superscripts, answer validation,
-//          graph data (Desmos + Chart.js), table data, coverage report.
+// Handles ALL known OCR/cleanup issues automatically:
+//   mojibake, ¢ bullets, garbage prefixes, SPR directions, superscripts,
+//   answer validation, graph data, table data, split-choice detection, coverage report.
 // Usage: node clean_question_bank.js
 
 const fs = require('fs');
@@ -18,7 +19,7 @@ function findQ(id) { for (const t of Object.values(qb)) for (const mods of Objec
 function count(fn) { let n=0; for(const t of Object.values(qb)) for(const mods of Object.values(t.modules)) for(const q of mods) if(fn(q)) n++; return n; }
 function each(fn) { for(const t of Object.values(qb)) for(const mods of Object.values(t.modules)) for(const q of mods) fn(q); }
 
-// ── Step 1: Fix mojibake ───────────────────────────────────────────────────
+// ── Step 1: Fix mojibake (double-encoded UTF-8) ────────────────────────────
 console.log('Step 1: Fixing mojibake...');
 const MOJIBAKE = [
   ['\u00e2\u0080\u0099',"'"],['\u00e2\u0080\u0098',"'"],['\u00e2\u0080\u009c','"'],['\u00e2\u0080\u009d','"'],
@@ -50,7 +51,7 @@ each(q=>{
 });
 console.log(`  Fixed ${n2} questions`); totalFixed+=n2;
 
-// ── Step 3: Strip garbage prefixes & SPR directions ─────────────────────
+// ── Step 3: Strip garbage prefixes & SPR directions ───────────────────────
 console.log('Step 3: Stripping garbage prefixes and SPR directions...');
 let n3=0;
 const SPR_PATTERNS = [
@@ -64,18 +65,33 @@ const SPR_PATTERNS = [
   /Examples \[[\s\S]*$/i,
   /Answer Preview:[^\n]*/gi,
   /response directions[^\n]*/gi,
+  /enter only one answer[^.]+\.\s*/gi,
+  /truncating or rounding at the fourth digit[^.]*\.\s*/gi,
+  /Note: Figure not drawn to scale\.\s*/gi,
+  /^jf\s*>\s*Q\s*\|\s*/i,
+  /^B\s*ce\s*/i,
+  /^al\s+bs\s*/i,
+  /^ma\s+bs\s*/i,
+  /^SSF\s+HP_v\s*/i,
+  /^caf\]\s*ccARBL[^.]*\.\s*/i,
 ];
 each(q=>{
-  if(!q.text)return; const orig=q.text;
+  const origText=q.text, origPassage=q.passage;
   // Strip garbage passage prefixes
   if(q.passage){
-    q.passage=q.passage.replace(/^(rag\]?\s*ed?\s*|mal\s*a\]\s*|Al\s*[aA]\]\s*|[a-z]{1,3}\]\s*ed?\s*|rag\]\s*fa\s*|—oOneeeee\s*(dl\s*ea\s*)?)/i,'').replace(/^(7\s*¢\s*|fa\s+(?=While)|qq\s+(?=taken))/i,'').trim();
+    q.passage=q.passage
+      .replace(/^(rag\]?\s*ed?\s*|mal\s*a\]\s*|Al\s*[aA]\]\s*|[a-z]{1,3}\]\s*ed?\s*|rag\]\s*fa\s*|—oOneeeee\s*(dl\s*ea\s*)?)/i,'')
+      .replace(/^(7\s*¢\s*|fa\s+(?=While)|qq\s+(?=taken))/i,'')
+      .trim();
   }
-  // Strip SPR directions from question text
-  let t=q.text;
-  for(const pat of SPR_PATTERNS)t=t.replace(pat,'');
-  t=t.replace(/\s+/g,' ').trim();
-  if(t!==orig&&t.length>20){q.text=t;n3++;}
+  // Strip SPR directions and garbage from question text
+  if(q.text){
+    let t=q.text;
+    for(const pat of SPR_PATTERNS) t=t.replace(pat,'');
+    t=t.replace(/\s+/g,' ').trim();
+    if(t.length>20) q.text=t;
+  }
+  if(q.text!==origText||q.passage!==origPassage) n3++;
 });
 console.log(`  Fixed ${n3} questions`); totalFixed+=n3;
 
@@ -91,7 +107,7 @@ console.log(`  Nulled ${n4} invalid answers`); totalFixed+=n4;
 // ── Step 5: Apply graph data ───────────────────────────────────────────────
 console.log('Step 5: Applying graph data...');
 const GRAPHS = {
-  // Desmos — equation graphs (rendered as self-contained SVG, no API key needed)
+  // Desmos — equation graphs (self-contained SVG renderer, no API key needed)
   'bbpt1_Math_14':  { type:'desmos', expressions:['y=x+20','y=8x'] },
   'bbpt10_Math_4':  { type:'desmos', expressions:['y=-16(x-5.6)^{2}+502'], xMin:0, xMax:12, yMin:0, yMax:550 },
   'bbpt3_Math_7':   { type:'desmos', expressions:['y=x^{2}-4x+5','y=5'], xMin:-2, xMax:6, yMin:-1, yMax:10 },
@@ -139,7 +155,7 @@ console.log('Step 6: Applying table data...');
 const TABLES = {
   'bbpt6_Math_19': `Genre Distribution (n=150 moviegoers):\n| Genre   | Under 30 | 30 or older | Total |\n|---------|----------|-------------|-------|\n| Action  |    18    |     32      |  50   |\n| Comedy  |    27    |     33      |  60   |\n| Drama   |    15    |     25      |  40   |\n| Total   |    60    |     90      | 150   |`,
   'bbpt3_Math_8':  `Genre Distribution (n=150 moviegoers):\n| Genre   | Under 18 | 18-34 | 35 or older | Total |\n|---------|----------|-------|-------------|-------|\n| Action  |    12    |  18   |     20      |  50   |\n| Comedy  |    10    |  21   |     29      |  60   |\n| Drama   |     8    |  21   |     11      |  40   |\n| Total   |    30    |  60   |     60      | 150   |`,
-  'bbpt11_Math_10': `Sandwich Choices (n=50 children):\n| Type of Sandwich | Number of Children |\n|------------------|--------------------|\n| Vegetarian       |         1          |\n| Turkey           |         8          |\n| Ham              |        15          |\n| Peanut Butter    |        26          |\n| Total            |        50          |`,
+  'bbpt11_Math_10': `Sandwich Choices (n=50 children):\n| Type of Sandwich | Number of Children |\n|------------------|--------------------||\n| Vegetarian       |         1          |\n| Turkey           |         8          |\n| Ham              |        15          |\n| Peanut Butter    |        26          |\n| Total            |        50          |`,
   'bbpt4_Math_5':  `x  | f(x)\n---|-----\n 0 |  14\n 1 |  20\n 2 |  32`,
   'bbpt4_Math_11': `x  | f(x)\n---|-----\n 0 | -28\n 1 | -25\n 2 | -22\n 3 | -19`,
   'bbpt7_Math_4':  `x  | g(x)\n---|------\n 0 |   3\n 1 |   6\n 2 |  12\n 3 |  24`,
@@ -163,22 +179,33 @@ each(q=>{
 if(remaining.length){console.log(`  ⚠ ${remaining.length} still have garbage:`);remaining.forEach(r=>console.log('    '+r));}
 else console.log('  ✓ No garbage patterns found');
 
-// ── Step 8: Coverage report ───────────────────────────────────────────────
-console.log('\nStep 8: Coverage report...');
+// ── Step 8: Check for split choices needing Gemini fix ────────────────────
+console.log('Step 8: Checking for split choices...');
+const SPLIT_PATTERN = /split.*OCR|OCR.*split|Choice.*fragment|fragment.*Choice|truncated.*OCR|split across|garbled.*choice/i;
+let splitCount=0;
+each(q=>{ if(!q.choicesFixed&&q.explanation&&SPLIT_PATTERN.test(q.explanation))splitCount++; });
+if(splitCount>0) console.log(`  ⚠ ${splitCount} questions need split choice fix — run: node fix_split_choices.js`);
+else console.log('  ✓ No split choices detected');
+
+// ── Step 9: Coverage report ───────────────────────────────────────────────
+console.log('\nStep 9: Coverage report...');
 const total=count(()=>true), withAnswer=count(q=>q.answer), withExp=count(q=>q.explanation);
 const withGraph=count(q=>q.graph), withTable=count(q=>q.tableData), nullAnswer=count(q=>!q.answer);
-console.log(`  Total:          ${total}`);
-console.log(`  With answer:    ${withAnswer} (${Math.round(withAnswer/total*100)}%)`);
-console.log(`  With explain:   ${withExp} (${Math.round(withExp/total*100)}%)`);
-console.log(`  With graph:     ${withGraph}`);
-console.log(`  With table:     ${withTable}`);
-console.log(`  No answer:      ${nullAnswer}`);
+const choicesFixed=count(q=>q.choicesFixed);
+console.log(`  Total:            ${total}`);
+console.log(`  With answer:      ${withAnswer} (${Math.round(withAnswer/total*100)}%)`);
+console.log(`  With explanation: ${withExp} (${Math.round(withExp/total*100)}%)`);
+console.log(`  With graph:       ${withGraph}`);
+console.log(`  With table:       ${withTable}`);
+console.log(`  Choices fixed:    ${choicesFixed}`);
+console.log(`  No answer:        ${nullAnswer}`);
 
 save();
 console.log(`\n✓ Saved question_bank.json (${totalFixed} total fixes applied)`);
 console.log('\nNext steps after rebuild:');
-console.log('  1. node clean_question_bank.js      ← this script (always first)');
-console.log('  2. node generate_explanations.js    (new questions only, Groq)');
-console.log('  3. node fix_split_choices.js         (when Gemini available)');
-console.log('  4. git add question_bank.json && .\\deploy.ps1');
-if(remaining.length)console.log('  5. Manual review of flagged questions above');
+console.log('  1. node clean_question_bank.js       ← this script (always first)');
+console.log('  2. node generate_explanations.js     (new questions only, Groq)');
+console.log('  3. node fix_split_choices.js          (when Gemini available — fixes split OCR choices)');
+console.log('  4. node mark_fixed.js                 (after fix_split_choices — marks completed ones)');
+console.log('  5. git add question_bank.json && .\\deploy.ps1');
+if(remaining.length) console.log('  6. Manual review of flagged questions above');
