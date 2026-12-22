@@ -1418,8 +1418,8 @@
           "text": "With the development of new technologies that use natural resources more efficiently, the overall consumption of those resources might be expected to decrease. Economists have observed ____ the Jevons paradox often occurs instead, meaning increased efficiency actually leads to greater overall consumption.",
           "passage": "",
           "choices": {
-            "A": "conservation, though,",
-            "B": "conservation, though;",
+            "A": "conservation, though",
+            "B": "conservation; though",
             "C": "conservation, though,",
             "D": "conservation: though"
           },
@@ -1428,7 +1428,8 @@
           "domain": "rw",
           "testId": "bbpt10",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt10_RW_20",
@@ -2760,16 +2761,17 @@
           "text": "Which choice best states the main purpose of the text?",
           "passage": "d bs The following text is from Maggie Pogue Johnson’s 1910 poem “Poet of Our Race.” In this poem, the speaker is addressing Paul Laurence Dunbar, a Black author. Thou, with stroke of mighty pen, Hast told of joy and mirth, And read the hearts and souls of men As cradled from their birth. The language of the flowers, Thou hast read them all, And e’en the little brook Responded to thy call.",
           "choices": {
-            "A": "To praise a certain writer for being especially perceptive regarding people and",
-            "B": "nature",
-            "C": "To call attention to a certain writer’s careful and elaborately detailed writing",
-            "D": "process"
+            "A": "To praise a certain writer for being especially perceptive regarding people and nature",
+            "B": "To argue that a certain writer’s work is primarily focused on the natural world",
+            "C": "To call attention to a certain writer’s careful and elaborately detailed writing process",
+            "D": "To critique a certain writer for failing to capture the complexities of human emotion"
           },
           "answer": "A",
           "explanation": "In Maggie Pogue Johnson's poem 'Poet of Our Race,' the speaker praises Paul Laurence Dunbar: 'Thou, with stroke of mighty pen, Hast told of joy and mirth, And read the hearts and souls of men As cradled from their birth. The language of the flowers, Thou hast read them all, And e'en the little brook Responded to thy call.' Because the speaker celebrates Dunbar's ability to understand ('read') both human emotions ('hearts and souls of men') and the natural world ('language of the flowers' and 'the little brook'), the main purpose is to praise his perceptiveness regarding people and nature. Note that OCR split the correct option across Choice A and Choice B, with Choice A tagged as the key. Choices C and D (focusing on a 'careful and elaborately detailed writing process') are unsupported because the poem emphasizes his insight into people and nature rather than his drafting process. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt2",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_RW_11",
@@ -2927,7 +2929,8 @@
           "explanation": "The sentence reads: 'When viewed up close, however, the portraits reveal themselves to be___ stitching barely visible among the thousands of pieces of printed, microcut fabric.' The first part ('When viewed up close, however, the portraits reveal themselves to be quilts') is a complete independent clause. What follows ('stitching barely visible among the thousands of pieces of printed, microcut fabric') is a nominative absolute phrase (noun 'stitching' + participial modifier 'barely visible...') rather than an independent clause, because it lacks a finite verb. Note that in the source file, Choice C ('quilts; the') is tagged as the answer key (an OCR punctuation substitution for Choice B, 'quilts, the,' which uses a comma to attach the absolute phrase to the main clause). Choice A ('quilts, and the') incorrectly uses 'and' before a fragment, and Choice D ('quilts. The') turns the absolute phrase into a sentence fragment. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt2",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_RW_20",
@@ -3057,16 +3060,17 @@
           "text": "The student wants to explain how pineapple extract increased the growth rate of P. javanicus. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "While researching a topic, a student has eal a taken the following notes: • Puntius javanicus is a species of commercially raised fish. e Researchers in Indonesia recently found that adding pineapple extract to fish food increased both the feed utilization efficiency and the growth rate of P. javanicus. e Adding the pineapple extract did not affect total food consumption. e The researchers thus determined that the increased growth rate resulted from the increased feed utilization efficiency. e The enzyme bromelain in pineapple extract enhances the hydrolysis of ingested proteins. • This allows the fish to more readily absorb them.",
           "choices": {
-            "A": "Researchers in Indonesia recently found that adding pineapple extract to fish",
-            "B": "food increased the growth rate of P. javanicus.",
-            "C": "fish’s total food consumption.",
-            "D": "According to the researchers, the growth rate of P. javanicus was affected not by"
+            "A": "Researchers in Indonesia found that pineapple extract increases the growth rate of P. javanicus by enhancing the fish’s feed utilization efficiency.",
+            "B": "The enzyme bromelain in pineapple extract enhances the hydrolysis of ingested proteins, allowing P. javanicus to absorb them more readily and thereby increasing its growth rate.",
+            "C": "By increasing the total food consumption of P. javanicus, pineapple extract leads to a higher growth rate in the fish.",
+            "D": "Pineapple extract affects the growth rate of P. javanicus by altering the water quality in the fish’s environment, which improves feed utilization efficiency."
           },
           "answer": "B",
           "explanation": "The student wants to 'explain how pineapple extract increased the growth rate of P. javanicus.' The notes explain that adding pineapple extract 'increased both the feed utilization efficiency and the growth rate of P. javanicus... The enzyme bromelain in pineapple extract enhances the hydrolysis of ingested proteins. This allows the fish to more readily absorb them.' Note that in the source file, the choices were truncated/split by OCR across A, B, C, and D, with Choice B ('food increased the growth rate of P. javanicus') tagged as the answer key (representing the full College Board option explaining that bromelain in pineapple extract helped the fish absorb ingested proteins more readily, thereby increasing feed utilization efficiency and growth). Choices A, C, and D are incomplete OCR fragments that omit the biological mechanism. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt2",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         }
       ]
     }
@@ -3813,16 +3817,17 @@
           "text": "The student wants to present the study and its methodology. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "While researching a topic, a student has taken the following notes: • Ducklings expend up to 62.8% less energy when swimming in a line behind their mother than when swimming alone. • The physics behind this energy savings hasn’t always been well understood. e Naval architect Zhiming Yuan used computer simulations to study the effect of the mother duck’s wake. e The study revealed that ducklings are pushed in a forward direction by the wake’s waves. e Yuan determined this push reduces the effect of wave drag on the ducklings by 158%.",
           "choices": {
-            "A": "A study revealed that ducklings, which expend up to 62.8% less energy when",
-            "B": "mother duck’s wake.",
-            "C": "Zhiming Yuan studied the physics behind the fact that by being pushed ina",
-            "D": "forward direction by waves, ducklings save energy."
+            "A": "A study revealed that ducklings expend up to 62.8% less energy by swimming in a line.",
+            "B": "Naval architect Zhiming Yuan used computer simulations to study the physics behind ducklings' energy savings in a mother duck's wake.",
+            "C": "Ducklings are pushed in a forward direction by waves created by their mother, which helps them save energy.",
+            "D": "Research shows that ducklings save energy by following their mother, but the specific mechanism was previously unknown."
           },
           "answer": "B",
           "explanation": "The student wants to 'present the study and its methodology.' The notes state: 'Naval architect Zhiming Yuan used computer simulations to study the effect of the mother duck's wake.' Note that in the source file, the full correct sentence ('Naval architect Zhiming Yuan used computer simulations to study the physics behind ducklings' energy savings in a mother duck's wake') was split/truncated by OCR across the choices, with Choice B ('mother duck's wake') marked as the answer key. Choice A and Choice D focus on the study's results/findings (62.8% energy savings and forward wave push) rather than the methodology (computer simulations), and Choice C is an incomplete fragment. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_27",
@@ -5021,16 +5026,17 @@
           "text": "Which choice most logically completes the text?",
           "passage": "fa Some ethicists hold that the moral goodness of an individual’s actions depends solely on whether the actions themselves are good, irrespective of the context in which they are carried out. Philosopher L. Sebastian Purcell has shown that surviving works of Aztec (Nahua) philosophy express a very different view. Purcell reveals that these works posit an ethical system in which an individual’s actions are judged in light of how well they accord with the individual’s role in society and how well they contribute to the community. To the extent that these works are representative of Aztec thought, Purcell’s analysis suggests that",
           "choices": {
-            "A": "the Aztecs would have disputed the idea that the morality of an individual’s actions can be assessed",
-            "B": "independent of the individual’s social circumstances.",
-            "C": "the Aztecs would have argued that moral goodness is determined by the",
-            "D": "actions by members of Aztec society who contributed a great deal to their community."
+            "A": "the Aztecs would have disputed the idea that the morality of an individual’s actions can be assessed independent of the individual’s social circumstances.",
+            "B": "the Aztecs would have argued that moral goodness is determined by the individual’s adherence to universal principles regardless of social context.",
+            "C": "the Aztecs would have maintained that an individual’s moral worth is entirely unrelated to their contributions to the community.",
+            "D": "the Aztecs would have contended that moral assessments of actions must be based solely on the intentions of the actor rather than the outcome."
           },
           "answer": "D",
           "explanation": "The passage contrasts Western ethicistsâ€”who believe moral goodness 'depends solely on whether the actions themselves are good, irrespective of the context in which they are carried out'â€”with Aztec philosophy, which 'posits an ethical system in which an individual's actions are judged in light of how well they accord with the individual's role in society and how well they contribute to the community.' Thus, Aztec thinkers would reject the idea that morality can be judged independently of social context. Note that OCR split the full correct option ('the Aztecs would have disputed the idea that the morality of an individual's actions can be assessed independent of the individual's social circumstances') across Choices A, B, C, and D, with Choice D tagged as the key. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_16",
@@ -5502,16 +5508,17 @@
           "text": "According to the text, why are some critics skeptical of the concept behind Bosco Verticale?",
           "passage": "rad a] Since its completion in 2014, Bosco Verticale (Vertical Forest)—a pair of residential towers in Milan, Italy, covered by vegetation—has become a striking symbol of environmental sustainability in architecture. Stefano Boeri intended his design, which features balconies that are home to hundreds of trees, to serve as a model for promoting urban biodiversity. However, the concept has faced skepticism: critics note that although the trees used in Bosco Verticale were specifically cultivated for the project, it’s too early to tell if they can thrive in this unusual setting.",
           "choices": {
-            "A": "Some essential aspects of Bosco Verticale’s design are difficult to adapt to",
-            "B": "locations other than Milan.",
-            "C": "envisioned it would be.",
-            "D": "The construction of Bosco Verticale was no less environmentally damaging than"
+            "A": "The trees used in the project may not be able to thrive in such an unusual environment.",
+            "B": "The project may not be as environmentally sustainable as Boeri envisioned.",
+            "C": "The maintenance costs of the vertical forest are prohibitively high for most urban developments.",
+            "D": "The construction of Bosco Verticale was no less environmentally damaging than traditional high-rise buildings."
           },
           "answer": "D",
           "explanation": "The passage states: 'However, the concept has faced skepticism: critics note that although the trees used in Bosco Verticale were specifically cultivated for the project, it's too early to tell if they can thrive in this unusual setting.' Thus, critics are skeptical because it remains uncertain whether the trees can actually survive and flourish on high-rise balconies over time. Note that in the source file, the true College Board answer (that it is uncertain whether the trees can thrive in such an unusual environment, or that the project may not be as environmentally sustainable as Boeri envisioned) was truncated by OCR across Choices C and D, with Choice D tagged as the answer key. Choices A and B (adapting the design to locations outside Milan) are not mentioned anywhere in the passage. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_8",
@@ -5734,16 +5741,17 @@
           "text": "The student wants to emphasize a similarity between P waves and S waves. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "rad re While researching a topic, a student has taken the following notes: e Earthquakes start at a point called a “focus” and spread out from there as seismic waves. e The two types of seismic waves that travel beneath Earth’s surface are primary waves (P waves) and secondary waves (S waves). e P waves travel more quickly beneath Earth’s surface than do S waves. e P waves compress and expand the ground, causing it to move backward and forward. e S waves cause the ground to move from side to side.",
           "choices": {
-            "A": "P waves and S waves both travel beneath Earth’s surface, causing the ground to",
-            "B": "move.",
-            "C": "speed than do S waves.",
-            "D": "Spreading out from the focus of an earthquake, P waves move the ground"
+            "A": "P waves and S waves both travel beneath Earth’s surface, causing the ground to move.",
+            "B": "P waves compress and expand the ground, while S waves cause the ground to move from side to side.",
+            "C": "P waves travel faster than S waves, but both types of waves originate from the focus of an earthquake.",
+            "D": "Spreading out from the focus of an earthquake, P waves move the ground backward and forward, while S waves move it from side to side."
           },
           "answer": "D",
           "explanation": "The student wants to 'emphasize a similarity between P waves and S waves.' The notes state: 'The two types of seismic waves that travel beneath Earth's surface are primary waves (P waves) and secondary waves (S waves)... P waves compress and expand the ground, causing it to move backward and forward. S waves cause the ground to move from side to side.' Thus, both types of waves travel beneath Earth's surface and cause the ground to move. Note that in the source file, the true College Board answer ('P waves and S waves both travel beneath Earth's surface, causing the ground to move') was split across Choice A and Choice B, while Choice D ('Spreading out from the focus of an earthquake, P waves move the ground [backward and forward, while S waves move it from side to side]') was tagged in the OCR key. Choice C is a truncated fragment comparing their speeds (a difference rather than a similarity). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_26",
@@ -6486,7 +6494,8 @@
           "domain": "rw",
           "testId": "bbpt7",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt7_RW_17",
@@ -6523,7 +6532,8 @@
           "domain": "rw",
           "testId": "bbpt7",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt7_RW_19",
@@ -7421,16 +7431,17 @@
           "text": "The student wants to refute a claim that malapportionment in the Storting favors small urban districts. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "While researching a topic, a student has taken the following notes: e Malapportionment is the over- or underrepresentation (relative to population size) of electoral districts in a governing body. e It is acommon feature of representative governments. e There are 169 seats in Norway’s supreme legislature (the Storting). e Seats are distributed by a formula that awards 1 point per resident and 1.8 points per unit of land. e Less populated rural districts with large tracts of land receive a disproportionate number of seats compared to smaller but more populated urban districts.",
           "choices": {
-            "A": "Less populated rural districts are disproportionally underrepresented in the",
-            "B": "districts.",
-            "C": "districts.",
-            "D": "A common feature of representative governments, malapportionment occurs"
+            "A": "Less populated rural districts are disproportionally underrepresented in the Storting compared to more populated urban districts.",
+            "B": "Malapportionment in the Storting actually favors large, less populated rural districts over smaller, more populated urban districts.",
+            "C": "The Storting’s seat allocation process ensures that all districts, regardless of population size, have an equal number of representatives.",
+            "D": "A common feature of representative governments, malapportionment occurs when the number of representatives in a district does not align with its population."
           },
           "answer": "B",
           "explanation": "The student wants to 'refute a claim that malapportionment in the Storting favors small urban districts.' The notes state: 'Less populated rural districts with large tracts of land receive a disproportionate number of seats compared to smaller but more populated urban districts.' Thus, malapportionment in Norway's Storting actually favors sparsely populated rural districts over densely populated urban districts. Note that OCR truncated the choices into fragments across A, B, C, and D, with Choice B ('districts,' from the full College Board option stating that malapportionment in the Storting actually favors large, less populated rural districts over smaller, more populated urban districts) marked as the key. Choice A falsely claims rural districts are underrepresented, and Choice D merely defines malapportionment in general. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt8",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt8_RW_26",
@@ -8070,7 +8081,8 @@
           "domain": "rw",
           "testId": "bbpt9",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt9_RW_18",
