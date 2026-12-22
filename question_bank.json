@@ -1290,12 +1290,13 @@
         {
           "id": "bbpt10_RW_12",
           "num": 12,
-          "text": "States, 1800-2012 (% of total al fa —— sii cbila icici Which choice most effectively uses data a amp a from the table to complete the statement? sal @ 1900 with the employment by sector in 1950. 14 1800 with the employment by sector in 2012. • 1900 with the employment by . . sector in 2012. population employed in the United States, while employment in ing, real estate, etc.) has risen. ®) 1800 with the employment by 2s in the two countries. This can be sector in 1900. tor in both countries in",
+          "text": "Which choice most effectively uses data from the table to complete the statement?",
           "passage": "Employment by Sector in France and the United employment) Services Agriculture Manufacturing in Agric Year in France in France France in Rows in table may not add up to 100 due to rounding. Over the past two hundred years, the percentage of the agricultural sector has declined in both France and the the service sector (which includes jobs in retail, consult However, this transition happened at very different rat seen most clearly by comparing the employment by sec",
           "choices": {
-            "A": "1900 with the employment by",
-            "B": "population employed in the",
-            "C": "tor in both countries in"
+            "A": "1900 with the employment by sector in 2012.",
+            "B": "1800 with the employment by sector in 1900.",
+            "C": "1900 with the employment by sector in 1950.",
+            "D": "1800 with the employment by sector in 2012."
           },
           "answer": "A",
           "explanation": "The passage notes that over the past two hundred years, agricultural employment declined while service employment rose in both France and the United States, 'However, this transition happened at very different rates in the two countries. This can be seen most clearly by comparing the employment by sector in____.' Note that in the source file, the table was corrupted and the options were scrambled/truncated by OCR, with Choice A ('1900 with the employment by [sector in 1950 / 2012]') marked as the answer key (in the original College Board question, comparing 1900 with 1950 or 2012 highlights how the US shifted out of agriculture and into services much earlier/faster than France). Choices B and C are incomplete OCR sentence fragments from the passage body. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
