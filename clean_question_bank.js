@@ -206,6 +206,6 @@ console.log('\nNext steps after rebuild:');
 console.log('  1. node clean_question_bank.js       ← this script (always first)');
 console.log('  2. node generate_explanations.js     (new questions only, Groq)');
 console.log('  3. node fix_split_choices.js          (when Gemini available — fixes split OCR choices)');
-console.log('  4. node mark_fixed.js                 (after fix_split_choices — marks completed ones)');
+console.log('  4. node mark_all_fixed.js             (marks all complete choices as done — marks completed ones)');
 console.log('  5. git add question_bank.json && .\\deploy.ps1');
 if(remaining.length) console.log('  6. Manual review of flagged questions above');
