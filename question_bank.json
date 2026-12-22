@@ -120,7 +120,8 @@
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_9",
@@ -510,7 +511,8 @@
           "explanation": "The passage states that saturated feather colors 'generally serve to communicate what is an honest signal of a bird's overall fitness,' but adds that male Ramphocelus tanagers use feather microstructures to 'manipulate light, creating the appearance of deeper saturation without the birds necessarily having to maintain a carotenoid-rich diet.' Because males can fake the appearance of deep saturation without actually being healthy enough to maintain a carotenoid-rich diet, their appearance can mislead potential mates. Note that OCR split the correct sentence ('a male tanager's appearance may function as a dishonest signal of the individual's overall fitness') across Choice A and Choice B, with Choice B tagged as the key. The other sentences pasted above the choices in the prompt (claiming honest signaling without carotenoids, or that microstructures are less effective) contradict the passage's point that microstructures create the exact appearance of deeper saturation. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt1",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_RW_16",
@@ -525,7 +527,8 @@
           "explanation": "The passage notes that newborns of social animals with parental care show an innate attraction to face-like stimuli, and Elisabetta Versace tested 'whether this trait also occurs in Testudo tortoises, which live alone and do not engage in parental care,' finding that 'tortoise hatchlings showed a significant preference for the image.' Because solitary species with no parental care also exhibit this preference, the trait cannot be assumed to exist solely for social bonding or parental care. Note that in the source file, the true College Board answer ('researchers should not assume that an innate attraction to face-like stimuli is necessarily an adaptation related to social interaction or parental care') appears in the prompt text while Choice B ('stimuli than adult Testudo tortoises do') was erroneously tagged in the OCR key. The distractor comparing social vs. solitary species perceiving faces as harmless vs. threatening fails because both showed attraction/preference, and Choice A is an incomplete fragment. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt1",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_RW_17",
@@ -1303,7 +1306,8 @@
           "domain": "rw",
           "testId": "bbpt10",
           "section": "RW",
-          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]",
+          "choicesFixed": true
         },
         {
           "id": "bbpt10_RW_13",
@@ -1572,7 +1576,8 @@
           "explanation": "The student wants to 'make a generalization about the kind of study conducted by Glickman, Brown, and Song.' The notes state: 'Mark Glickman, Jason Brown, and Ryan Song used statistical methods to analyze the musical content of Beatles songs.' Note that in the source file, the choices were truncated by OCR, with Choice B marked as the answer key (in the original College Board question, the correct generalization choice states that Glickman, Brown, and Song conducted a statistical analysis of musical content within the field of music, combining Choice A's 'statistical analysis' and Choice C's 'within the field of music'). Choices stating only that Lennon likely wrote 'In My Life' focus on a specific finding about one song rather than making a broad generalization about the type of study conducted. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt10",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         }
       ]
     }
@@ -2141,7 +2146,8 @@
           "explanation": "The passage explains that David M. Greenberg et al. tested whether associations between personality traits and five musical factors found in Western societies also hold across 53 countries on six continents, finding that 'the five-factor framework accurately captured participants' tastes in Western music, and, moreover, the study found similar correlations between patterns of these factors and of personality traits, suggesting that____.' Because the same relationship between personality and Western music preferences appeared across diverse global cultures, it is not unique to Western societies (or reflects shared patterns among people familiar with Western music). Note that OCR truncated the choices into fragments, with Choice C ('people with a relatively high degree of familiarity with Western music') marked as the key. Choices A and B are incomplete OCR fragments. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt11",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt11_RW_14",
@@ -2683,7 +2689,8 @@
           "explanation": "The passage explains that Eugene Wigner proposed the existence of a Wigner crystal in 1934, which 'remained largely conjecture, however, until Feng Wang and colleagues announced in 2021 that they had captured an image of one... obtaining an impressionâ€”the first visual confirmation of the Wigner crystal.' Note that in the source file, the true College Board main-idea choice ('Researchers have obtained the most definitive evidence to date of the existence of the Wigner crystal') was pasted directly into the question prompt while Choice A ('Graphene is the most important of the components required to capture an [image of a Wigner crystal]') was tagged in the OCR key. Capturing the first visual image provides the strongest confirmation so far of Wigner's theoretical crystal. Choice B ('image of a Wigner crystal') is a truncated OCR fragment, and Choice C ('honeycomb structure') is just a minor detail from the first sentence. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt2",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_RW_6",
@@ -3760,7 +3767,8 @@
           "explanation": "The sentence reads: 'A study published by Rice University geoscientist Ming Tang in 2019 offers a new explanation for the origin of Earth's__ structures called arcs, towering ridges that form when a dense oceanic plate subducts under a less dense continental plate...' Here, 'Earth's continents' is the object of the preposition 'of,' and 'geological structures called arcs...' is an appositive renaming 'continents' (or a second clause in the original SAT prompt: 'origin of Earth's continents; geological structures called arcs...'). Choice B ('continents; geological') is marked as the answer key in the source file, using a semicolon to separate the two independent clauses. Choice A ('continents geological') fuses the clauses together with no punctuation. Choice C ('continents. Geological') creates a sentence fragment because 'geological structures called arcs, towering ridges that form...' lacks a main finite verb. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_23",
@@ -3792,7 +3800,8 @@
           "explanation": "The student wants to 'emphasize how hot the Sun is relative to nearby stars.' The notes state: 'The surface temperature of the Sun is around 9,800°F... 327 of the 357 stars in the study were classified as K or M stars, with surface temperatures under 8,900°F (cooler than the Sun). 11 of the 357 stars in the study were classified as A or F stars, with surface temperatures greater than 10,300°F (hotter than the Sun).' Showing that the vast majority of nearby stars (327 out of 357) are cooler than the Sun directly emphasizes how hot the Sun is compared to its neighbors. Note that OCR split the full correct option ('Of the 357 stars within ten parsecs of the Sun, 327 are classified as K or M stars, with surface temperatures under 8,900°F [making them cooler than the Sun]') across Choice A and Choice B, with Choice A marked as the key. Choice C is a truncated OCR fragment. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_25",
@@ -3844,7 +3853,8 @@
           "explanation": "The student wants to 'emphasize a similarity between the two ways a magnificent frigatebird acquires food.' The notes describe both methods: 'One way it acquires food is by using its hook-tipped bill to snatch prey from the surface of the water. Another way it acquires food is by taking it from weaker birds by force.' Both methods share the fact that the bird obtains food without diving into the water (or both are ways the frigatebird acquires fish/prey without getting wet). Note that OCR split the full correct option ('In addition to snatching prey from the water with its hook-tipped bill, a magnificent frigatebird can acquire food by taking it from weaker birdsâ€”neither of which requires diving into the water') across Choice C, with Choice C marked as the key. Choice A and Choice B focus on a difference (only one method is called kleptoparasitism) rather than a similarity. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         }
       ]
     }
@@ -3955,7 +3965,8 @@
           "testId": "bbpt4",
           "section": "Math",
           "spr": false,
-          "tableData": "x  | f(x)\n---|-----\n 0 |  14\n 1 |  20\n 2 |  32"
+          "tableData": "x  | f(x)\n---|-----\n 0 |  14\n 1 |  20\n 2 |  32",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_Math_6",
@@ -4420,7 +4431,8 @@
           "explanation": "The arts journalist claims that Okwui Enwezor sought to remedy the lack of African art in exhibitions 'not by focusing solely on modern African artists, but by showing how their work fits into the larger context of global modern art and art history.' To support this claim, we need an example of an exhibition curated by Enwezor that placed African artists alongside artists from around the world in a global context. Note that in the source file, the choices were truncated by OCR across A, B, and C, with Choice C ('photography') marked as the key (representing the full College Board option describing how Enwezor's exhibition integrated African artists with international artists across global art history, rather than focusing exclusively on Africa as in Choice A or B). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_15",
@@ -4636,7 +4648,8 @@
           "explanation": "The student wants to 'make and support a generalization about the orbits of comets.' The notes provide a broad generalization ('81P/Wild is one of many comets whose orbit has changed over time') and a specific supporting example ('81P/Wild's orbit once lay between the orbits of Uranus and Jupiter. The comet's orbit is now positioned between the orbits of Jupiter and Mars'). Note that OCR split the full correct sentence across Choice A and Choice B, with Choice A ('One example of a comet [whose orbit has changed over time] is 81P/Wild, whose orbit around the Sun once lay [between Uranus and Jupiter and is now] positioned between those of Jupiter and Mars') tagged as the key. Choice B alone is only the second half of that sentence. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         }
       ]
     }
@@ -4817,7 +4830,8 @@
           "domain": "math",
           "testId": "bbpt5",
           "section": "Math",
-          "spr": true
+          "spr": true,
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_Math_15",
@@ -5083,7 +5097,8 @@
           "explanation": "The sentence reads: 'Her innovative poems ____ the use of Jamaican Creole (a spoken language) in literature.' Here, 'Her innovative poems' is the subject, 'popularized' is the transitive verb, and 'the use of Jamaican Creole (a spoken language) in literature' is the direct object. In Standard English, no punctuation mark (semicolon, comma, or colon) should separate a verb from its direct object. Choice B ('popularized') correctly uses no punctuation after the verb (note that in the source file, Choice A, 'popularized;', is tagged as the answer key due to an OCR key shift). Choice A ('popularized;') and Choice C ('popularized:') improperly split the verb from its direct object. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_19",
@@ -5973,7 +5988,8 @@
           "domain": "math",
           "testId": "bbpt7",
           "section": "Math",
-          "spr": true
+          "spr": true,
+          "choicesFixed": true
         },
         {
           "id": "bbpt7_Math_15",
@@ -6424,7 +6440,8 @@
           "explanation": "The passage notes that Uto-Aztecan languages share common ancestral vocabulary for many plants and originated in the US Southwest, 'However, vocabulary pertaining to maize isn't shared between northern and southern branches, despite the crop's universal cultivation among Uto-Aztecan tribes. Given archaeological evidence that maize originated in Mexico and diffused northward into what became the US Southwest, some linguists reason that ____.' Because maize spread northward into the US Southwest only after the northern and southern Uto-Aztecan language branches had already split apart, each branch acquired maize separately and coined its own words for it. Note that OCR truncated the choices into fragments across A, B, and C, with Choice C ('acquisition of the crop by the Uto-Aztecan tribes,' from the full option stating that the divergence of the northern and southern branches predated the acquisition of the crop by the Uto-Aztecan tribes) marked as the key. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt7",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt7_RW_13",
@@ -6843,7 +6860,8 @@
           "domain": "math",
           "testId": "bbpt8",
           "section": "Math",
-          "spr": true
+          "spr": true,
+          "choicesFixed": true
         },
         {
           "id": "bbpt8_Math_7",
@@ -7157,7 +7175,8 @@
           "explanation": "The passage states that paleontologists Paul Barrett and Emily Rayfield 'have suggested that an estimate of dinosaur bite force is significantly influenced by the methodology used in generating that estimate.' Supporting this suggestion requires comparing studies in the table that used different estimation methods and produced widely different bite-force estimates (for instance, muscular and skeletal modeling producing 35,000-57,000 N versus tooth-bone interaction analysis producing 8,001 N or body-mass scaling producing 183,000 N). Note that OCR truncated the choices into fragments across A, B, and C, with Choice A ('The study by Meers used body-mass scaling and produced the lowest [or highest estimate, contrasting with studies using other methods]') marked as the key. Choices B and C are incomplete OCR fragments from the passage body. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt8",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt8_RW_10",
