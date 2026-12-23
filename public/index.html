@@ -834,7 +834,7 @@ function finishTest() {
   var total = currentQuestions.length;
   var omitted = total - answered;
 
-  // Count correct (only if answers are known)
+  // Count correct/incorrect (only for questions with known answers)
   var correct = 0, incorrect = 0;
   currentQuestions.forEach(function(q) {
     if (!q.correct) return;
@@ -843,18 +843,40 @@ function finishTest() {
     if (chosen === q.correct) correct++; else incorrect++;
   });
 
+  // SAT scaled score estimate (200-800)
+  // Approximates College Board raw-to-scaled conversion
+  function estimateSATScore(c, t) {
+    if (t === 0) return null;
+    return Math.round((200 + (c / t) * 600) / 10) * 10;
+  }
+
   var mc = document.getElementById('mainContent');
   var scoreHtml = '';
-  if (correct > 0 || incorrect > 0) {
+  var hasAnswers = correct > 0 || incorrect > 0;
+  if (hasAnswers) {
+    var satScore = estimateSATScore(correct, correct + incorrect);
     var pct = Math.round(correct / (correct + incorrect) * 100);
-    scoreHtml = '<div class="score-big">' + pct + '%</div><div class="score-label">' + correct + ' correct of ' + (correct + incorrect) + ' answered</div>';
+    var col = satScore >= 700 ? '#22c55e' : satScore >= 550 ? '#f59e0b' : '#ef4444';
+    scoreHtml =
+      '<div class="score-big" style="color:' + col + '">' + satScore + '</div>' +
+      '<div class="score-label">Estimated SAT Section Score (200–800)</div>' +
+      '<div style="display:flex;gap:24px;justify-content:center;margin-top:12px;font-size:14px">' +
+        '<span style="color:var(--green)">✓ ' + correct + ' correct</span>' +
+        '<span style="color:var(--red)">✗ ' + incorrect + ' incorrect</span>' +
+        '<span style="color:var(--muted)">— ' + omitted + ' omitted</span>' +
+      '</div>' +
+      '<div style="font-size:12px;color:var(--muted);margin-top:6px">' + pct + '% accuracy · ' + correct + ' of ' + (correct+incorrect) + ' answered</div>';
   } else {
-    scoreHtml = '<div class="score-big">' + answered + '</div><div class="score-label">questions answered of ' + total + '</div>';
+    scoreHtml = '<div class="score-big">' + answered + '</div><div class="score-label">questions answered of ' + total + ' (no answer key available)</div>';
   }
 
   var sectionLabel = currentSection === 'RW' ? 'Reading & Writing' : 'Math';
+  var testLabel = currentTest === 'simulation' ? 'Simulation' : 'Practice Test ' + currentTest.replace('bbpt','');
   mc.innerHTML = '<div class="score-banner">' + scoreHtml +
-    '<div style="font-size:13px;color:var(--muted);margin-top:8px">Practice Test ' + currentTest.replace('bbpt','') + ' &mdash; ' + sectionLabel + '</div>' +
+    '<div style="font-size:13px;color:var(--muted);margin-top:12px">' + testLabel + ' — ' + sectionLabel + '</div>' +
+    '<div style="font-size:11px;color:var(--muted);margin-top:6px;padding:6px 12px;background:rgba(79,142,247,.05);border-radius:6px;max-width:420px;margin-left:auto;margin-right:auto">' +
+    'ⓘ Estimated score based on raw accuracy. Official SAT scores use equating and may differ.' +
+    '</div>' +
     '<div style="display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap">' +
     '<button class="btn-secondary" onclick="reviewAnswers()">&#128269; Review Answers</button>' +
     '<button class="btn-secondary" onclick="showHome()">&#127968; Back to Tests</button>' +
