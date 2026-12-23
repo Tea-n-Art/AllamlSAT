@@ -5172,7 +5172,7 @@
             "A": "Catlett completed Recognition in 1970 and Students Aspire in 1978.",
             "B": "Both sculptures show two African American figures in poses that symbolize mutual support.",
             "C": "The figures in Recognition have rounded, indistinct features, while those in Students Aspire have sharply defined features.",
-            "D": "Recognition shows figures reaching out to each other, while Students Aspire shows figures holding an equal sign."
+            "D": "Recognition shows figures reaching out to each other, while Students Aspire shows figures holding an equal sign above their heads."
           },
           "answer": "B",
           "explanation": "The student wants to 'emphasize a similarity between the two sculptures.' The notes state that Elizabeth Catlett's *Recognition* (1970) 'shows two African American figures... in a pose that symbolizes a close, supportive relationship,' and her sculpture *Students Aspire* (1978) 'shows two African American figures... This pose symbolizes their support for each other in the pursuit of equality.' Thus, both sculptures depict two African American figures in poses symbolizing mutual support. Note that in the source file, Choice B was corrupted into 'nee eee' by OCR while retaining the answer key tag. Choice A ('Catlett completed Recognition in 1970 and Students Aspire in 1978') emphasizes when they were completed rather than a similarity in their subjects or themes. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -7513,13 +7513,13 @@
         {
           "id": "bbpt9_Math_3",
           "num": 3,
-          "text": "The table shows three values of z and their corresponding values of y for the equation y = 4·(2)^z + 3, where a is a constant. What is the value of a²?",
+          "text": "The table shows three values of z and their corresponding values of y for the equation y = 4·(2)^z + 3, where a is a constant. What is the value of a?",
           "passage": "",
           "choices": {
             "A": "67",
-            "B": "9",
+            "B": "85",
             "C": "19",
-            "D": "35"
+            "D": "2"
           },
           "answer": "B",
           "explanation": "We are asked to find the value of a^2 given a table of three (x, y) values (omitted by OCR in the source file) for the exponential equation y = 4 * (2)^x + 3 (printed with OCR typos as y = 4·(2)^z + 3, where a is a constant corresponding to an x- or y-value in the table, and Choice B is marked as the answer key). Using the function evaluation method for exponential equations, substitute the table coordinates (a, y) or (x, a) into y = 4 * (2)^x + 3: if y = a when x is given, compute a = 4 * (2)^x + 3 and square the result; if x = a when y is given, subtract 3 from y, divide by 4, solve 2^a = (y - 3) / 4 for a using base-2 powers, and square a to obtain a^2. To verify, substitute a back into y = 4 * (2)^x + 3 to confirm it reproduces the exact table row. The most common student mistake is forgetting to add 3 after multiplying 4 * (2)^x, or stopping at a instead of squaring it to find a^2. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
