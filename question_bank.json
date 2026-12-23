@@ -1767,7 +1767,7 @@
         {
           "id": "bbpt11_Math_13",
           "num": 13,
-          "text": "The histogram summarizes data set A, which represents the number of points per player earned by 50 players of a game. [See histogram] A new player earns 18 points playing the game, and this number of points is added to data set A to create data set B with 51 values. Which of the following must be true? I. The median number of points per player for data set B is less than the median number of points per player for data set A. II. The mean number of points per player for data set B is less than the mean number of points per player for data set A.",
+          "text": "The histogram summarizes data set A, which represents the number of points per player earned by 50 players of a game. [See histogram] A new player earns 18 points playing the game, and this number of points is added to data set A to create data set B with 51 values. Which of the following must be true?\nI. The median number of points per player for data set B is less than the median number of points per player for data set A.\nII. The mean number of points per player for data set B is less than the mean number of points per player for data set A.",
           "passage": "",
           "choices": {
             "A": "The mean of data set B is greater than the mean of data set A.",
@@ -2030,7 +2030,7 @@
         {
           "id": "bbpt11_RW_7",
           "num": 7,
-          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely disagree about the answer to which question concerning the portion of the Mount McRae Shale rock‑core corresponding to 2.5 Ga?",
+          "text": "Based on the texts, Anbar et al. (Text 1) and Slotznick et al. (Text 2) would most likely disagree about the answer to which question concerning the portion of the Mount McRae Shale rock-core corresponding to 2.5 Ga?",
           "passage": "Text 1 Chemically analyzing bulk rock-core samples from Australia’s Mount McRae Shale, Ariel Anbar et al. found a transient but significant increase in molybdenum (Mo) at a point corresponding to roughly 2.5 billion years ago (Ga). On Earth, Mo is released mainly through oxidative weathering of minerals; Anbar et al. therefore concluded that atmospheric oxygen briefly increased 2.5 Ga, then returned to its earlier negligible level. Text 2 Sarah Slotznick et al. reexamined the Mount McRae Shale core. Since chemically analyzing bulk samples can occlude contextual details, Slotznick et al. also employed high- resolution microscopy, which revealed volcanic debris—a known Mo host—around 2.5 Ga and microfractures in the surrounding matrix. The researchers assert that fluid could have reached the debris through the microfractures and initiated oxidative weathering long after debris deposition.",
           "choices": {
             "A": "Does the increase in Mo in that portion suggest that atmospheric oxygen levels were not negligible before 2.5 Ga²",
@@ -8034,7 +8034,7 @@
         {
           "id": "bbpt9_RW_14",
           "num": 14,
-          "text": "In a study of the cognitive abilities of white‑faced capuchin monkeys (*Cebus imitator*), researchers neglected to control for the physical difficulty of the tasks they used to evaluate the monkeys. Consequently, differences in how quickly the monkeys solved various problems might instead simply reflect differences in the physical dexterity required to manipulate the testing apparatuses. Therefore, the researchers' measurements of success on these tasks could suggest that there are differences in cognitive ability among the monkeys even though",
+          "text": "In a study of the cognitive abilities of white-faced capuchin monkeys (Cebus imitator), researchers neglected to control for the physical difficulty of the tasks they used to evaluate the monkeys. Consequently, differences in how quickly the monkeys solved various problems might instead simply reflect differences in the physical dexterity required to manipulate the testing apparatuses. Therefore, the researchers' measurements of success on these tasks could suggest that there are differences in cognitive ability among the monkeys even though",
           "passage": "",
           "choices": {
             "A": "could suggest that there are differences in cognitive ability among the monkeys even though such differences may not actually exist.",
