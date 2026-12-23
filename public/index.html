@@ -837,10 +837,10 @@ function finishTest() {
   // Count correct/incorrect (only for questions with known answers)
   var correct = 0, incorrect = 0;
   currentQuestions.forEach(function(q) {
-    if (!q.correct) return;
+    if (!q.answer) return;
     var chosen = answers[q.id];
     if (!chosen) return;
-    if (chosen === q.correct) correct++; else incorrect++;
+    if (chosen === q.answer) correct++; else incorrect++;
   });
 
   // SAT scaled score estimate (200-800)
