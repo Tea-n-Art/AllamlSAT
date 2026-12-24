@@ -47,6 +47,8 @@ const CUTOFF_ALLOWLIST = new Set([
   'bbpt11_Math_19','bbpt3_Math_13',
   // Passage-referencing questions where text ends with "writing," (quote follows in passage)
   'bbpt10_RW_9',
+  // Math questions where text ends with an equation (e.g. "= 0") — valid
+  'bbpt3_Math_2',
 ]);
 each((q) => {
   if (CUTOFF_ALLOWLIST.has(q.id)) return;
