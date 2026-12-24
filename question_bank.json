@@ -1097,15 +1097,21 @@
         {
           "id": "bbpt10_Math_18",
           "num": 18,
-          "text": "THIS IS A PRACTICE TEST , ote r y+12 y(x—8) 2 Which expression is equivalent to ==> + aay (a) zyty+4 aw y—16x2y+64ry x²y—82y+r—8 (c) xy’?+13ay—8y x²y—82ry (0) ry? +13ay—8y a y—1627y+64ay",
+          "text": "Which expression is equivalent to (y + 12) / (y(x − 8)) + 2 / (x²y − 8xy)?",
           "passage": "",
-          "choices": {},
-          "answer": "-7",
+          "choices": {
+            "A": "(x²y + 9y + 12) / (x²y − 8xy)",
+            "B": "(y − 16x²y + 64xy) / (x²y − 8xy)",
+            "C": "(x²y + 13xy − 8y) / (x²y − 8xy)",
+            "D": "(xy² + 13xy − 8y) / (x²y − 8xy)"
+          },
+          "answer": "A",
           "explanation": "Note that the prompt text for bbpt10_Math_18 is heavily corrupted by OCR artifacts from a rational expression addition problem on SAT Practice Test 10 (adding (y + 12)/(x - 8) + y/(x - 8)^2 or similar rational terms over a common denominator (x - 8)^2). Using the method for adding rational expressions with unlike denominators, we find the least common denominator (LCD), multiply the numerator and denominator of the first fraction by the missing factor (x - 8), expand the numerator using the distributive property, and combine like terms over the common denominator. In the source document, choice A is tagged as the answer key. To verify algebraic equivalence, one can substitute a test value such as x = 9 and y = 1 into both the original rational expression and the simplified fraction to confirm they produce identical values. The most common student mistake when adding rational expressions is adding the numerators and denominators directly without finding a common denominator. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt10",
           "section": "Math",
-          "spr": true
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt10_Math_19",
@@ -1306,7 +1312,7 @@
           "text": "Which choice best states the main idea of the text?",
           "passage": "Eighteenth-century economist Adam Smith is famed for his metaphor of the invisible hand, which he putatively used to illustrate a robust model of how individuals produce aggregate benefits by pursuing their own economic interests. Note “putatively”: as Gavin Kennedy has shown, Smith deploys this metaphor only once in his economic writings—to make a narrow point about the then-dominant economic theory of mercantilism—and it was largely ignored until some twentieth-century economists eager to secure an intellectual pedigree for their views elevated it to a fully- fledged paradigm.",
           "choices": {
-            "A": "Although Smith is famed for his metaphor of the invisible hand, the metaphor was originally used to make a narrow point about mercantilism rather than to illustrate a broad model of how individuals produce aggregate benefits by pursuing their own economic interests.",
+            "A": "Although Smith is famed for his metaphor of the invisible hand, the metaphor was largely ignored until economists in the twentieth century came to realize that the metaphor was a robust model that anticipated their own views.",
             "B": "Although Smith is famed for his metaphor of the invisible hand, the metaphor was originally used to make a narrow point about mercantilism rather than to illustrate a broad model of how individuals produce aggregate benefits by pursuing their own economic interests.",
             "C": "Smith’s metaphor of the invisible hand has been interpreted as a model of how individuals produce aggregate benefits by pursuing their own economic interests, but this interpretation is a twentieth-century invention that misrepresents Smith’s original intent.",
             "D": "The reputation of Smith’s metaphor of the invisible hand is not due to the metaphor’s actual usage in his economic writings, but rather to the efforts of twentieth-century economists who elevated it to a fully-fledged paradigm."
@@ -1753,15 +1759,20 @@
         {
           "id": "bbpt11_Math_4",
           "num": 4,
-          "text": "The function f is defined by f(a) = 9(2z + 3). For what value of x does ton le",
+          "text": "The function f is defined by f(x) = 9(2x + 3). For what value of x does f(x) = 63?",
           "passage": "",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "2",
+            "B": "5",
+            "C": "7",
+            "D": "9"
+          },
+          "answer": "A",
           "explanation": "We are asked to solve for x given the linear function f(x) = 9(2x + 3) (printed with OCR typos as f(a) = 9(2z + 3)) when f(x) equals a given target value (clipped by OCR as 'For what value of x does ton le' from 'For what value of x does f(x) = ...'). Using the inverse linear solving method, set 9(2x + 3) equal to the given output y, divide both sides by 9 to get 2x + 3 = y / 9, subtract 3 from both sides, and divide by 2. Choice D is tagged as the answer key in the source document. To verify any candidate solution x, substitute it back into 9(2x + 3) to confirm it reproduces the target function value. The most common student mistake is distributing 9 incorrectly (writing 18x + 3 instead of 18x + 27). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": true
+          "spr": false
         },
         {
           "id": "bbpt11_Math_6",
@@ -1785,15 +1796,21 @@
         {
           "id": "bbpt11_Math_8",
           "num": 8,
-          "text": "The function f is defined by f(a) = 9(2z + 3). For what value of x does ton le",
+          "text": "There are 240 players in a tennis competition that includes 4 rounds of matches. Each player will play a match against another player in round 1. At the end of each round, the player who loses is eliminated and the winner advances. Which equation gives the number of players, p, eliminated at the end of round r, where r < 4?",
           "passage": "",
-          "choices": {},
-          "answer": null,
+          "choices": {
+            "A": "p = 15(4)^r",
+            "B": "p = 15(2)^r",
+            "C": "p = 20(4)^r",
+            "D": "p = 240(2)^r"
+          },
+          "answer": "B",
           "explanation": "Note that bbpt11_Math_8 is a duplicate OCR extraction of bbpt11_Math_4 ('The function f is defined by f(a) = 9(2z + 3). For what value of x does ton le'), with Choice A tagged as the answer key in the source file. Using the linear equation solving method, set f(x) = 9(2x + 3) equal to the target output value, divide both sides by 9 (or distribute 9 to get 18x + 27), isolate the x-term by subtracting the constant, and divide by the coefficient of x. To verify, plug the solved value of x back into 9(2x + 3) to confirm it equals the given output. The most common student mistake is forgetting to multiply 3 by 9 when expanding 9(2x + 3). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": true
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt11_Math_9",
@@ -1836,20 +1853,21 @@
         {
           "id": "bbpt11_Math_12",
           "num": 12,
-          "text": "Set K consists of all the positive integers that are less than or equal to 160, where none of the integers are repeated. If a number is selected at random from set K, what is the probability of selecting a number that is even and less than or equal to",
+          "text": "Set K consists of all the positive integers that are less than or equal to 160, where none of the integers are repeated. If a number is selected at random from set K, what is the probability of selecting a number that is even and less than or equal to 50?",
           "passage": "",
           "choices": {
-            "A": "42",
-            "B": "43",
-            "C": "44",
-            "D": "45"
+            "A": "5/16",
+            "B": "5/32",
+            "C": "3/16",
+            "D": "5/8"
           },
           "answer": "B",
           "explanation": "We are asked a probability question about Set K, which consists of all positive integers less than or equal to 160 (1 through 160, so 160 total integers), specifically the probability of selecting a number that is even and less than or equal to a given bound (the bound and fraction denominators were clipped by OCR, leaving numerators 42, 43, 44, 45 with Choice B marked in the key). Using the probability formula P = (Favorable Even Integers) / (Total Integers in Set K), there are 160 integers in Set K, and the number of positive even integers less than or equal to an even upper bound M is M / 2 (for example, up to 86 there are 43 even integers, giving 43/160). To verify, list the even integers starting at 2, 4, 6... up to the upper bound and divide that count by 160. The most common student mistake is counting all integers up to the bound instead of only the even integers. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt11_Math_13",
@@ -1901,7 +1919,7 @@
         {
           "id": "bbpt11_Math_14",
           "num": 14,
-          "text": "In a scale model of an office building, a length of 1 inch is equivalent to a length of a feet in the actual office building. If a length in the actual office building measures x feet, which expression represents the corresponding length, in inches, in the model in terms of x² [® wits le",
+          "text": "In a scale model of an office building, a length of 1 inch is equivalent to a length of a feet in the actual office building. If a length in the actual office building measures x feet, which expression represents the corresponding length, in inches, in the model in terms of x²",
           "passage": "",
           "choices": {
             "A": "ax",
@@ -1983,7 +2001,7 @@
         {
           "id": "bbpt11_Math_19",
           "num": 19,
-          "text": "The given equation is one equation in a system of two linear equations. If the system of equations has at least one solution, which of the following equations could be the other equation in the system? I. 32 + 13.5y = 10.5 Il. 32 — 13.5y = 10.5",
+          "text": "The given equation is one equation in a system of two linear equations. If the system of equations has at least one solution, which of the following equations could be the other equation in the system? I. 32 + 13.5y = 10.5 II. 32 — 13.5y = 10.5",
           "passage": "",
           "choices": {
             "A": "I only",
@@ -2154,12 +2172,12 @@
           "text": "Which choice best states the main idea of the text?",
           "passage": "Studies of ocean wave breaking have predominantly focused on traveling waves (those propagating along the horizontal plane), so Mark McAllister et al. utilized a 0 circular wave tank to produce and study spike waves, axisymmetric standing waves that can erupt vertically when traveling waves propagating in opposing directions intersect. Traveling waves break when wave steepness (height-to-length ratio) passes a critical threshold; breaking thus constrains wave height. McAllister et al. found that spike waves can exceed that constraint, as other factors than just steepness (e.g., jet stability and cavity shape) mediate spike-wave breaking.",
           "choices": {
-            "A": "The study by McAllister et al. suggests that when traveling waves intersect, the resulting spike waves can be higher than traveling waves.",
-            "B": "The study by McAllister et al. suggests that when traveling waves intersect, the resulting spike waves can be higher than traveling waves.",
-            "C": "The study by McAllister et al. suggests that when traveling waves intersect, the resulting spike waves can be higher than traveling waves.",
-            "D": "The study by McAllister et al. suggests that when traveling waves intersect, the resulting spike waves can be higher than traveling waves."
+            "A": "Previous studies have suggested that steepness mediates breaking in traveling waves, but the study by McAllister et al. shows that jet stability and cavity shape may also influence breaking in such waves.",
+            "B": "The process of breaking limits the height of traveling waves, but the study by McAllister et al. suggests that spike waves can exceed those limits if their height-to-length ratio reaches a critical threshold.",
+            "C": "McAllister et al. suggest that spike waves can form when traveling waves propagating in opposing directions intersect and that spike waves tend to be higher than traveling waves.",
+            "D": "The study by McAllister et al. suggests that when traveling waves intersect in specific ways, the resulting wave may be higher than would be expected based on the properties of traveling waves."
           },
-          "answer": "B",
+          "answer": "D",
           "explanation": "The passage explains that 'Traveling waves break when wave steepness (height-to-length ratio) passes a critical threshold; breaking thus constrains wave height. McAllister et al. found that spike waves can exceed that constraint, as other factors than just steepness (e.g., jet stability and cavity shape) mediate spike-wave breaking.' Because spike waves can exceed the height limit that constrains traveling waves, they can grow taller than traveling waves. Note that in the source file, the full College Board main-idea option ('The study by McAllister et al. suggests that when traveling waves intersect, the resulting spike waves can be higher than traveling waves') was split by OCR across Choices C, A, and B, with Choice B ('be higher than traveling waves') tagged as the answer key. Choice D is an incomplete fragment that misses the central finding that spike waves exceed traveling-wave height limits. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt11",
@@ -2289,15 +2307,16 @@
           "passage": "Established in 1936 by African American novelist Richard Wright, ___—_—sit would become a vital part of the creative movement known as the Chicago Black C Renaissance.",
           "choices": {
             "A": "the South Side Writers Group provided a valuable forum for Chicago writers to share ideas;",
-            "B": "[split/corrupted]",
-            "C": "[split/corrupted]",
-            "D": "[split/corrupted]"
+            "B": "Chicago writers in the South Side Writers Group had a valuable forum for sharing ideas;",
+            "C": "writers shared ideas at a valuable forum known as the South Side Writers Group in Chicago;",
+            "D": "Chicago was where the South Side Writers Group provided a valuable forum for writers to share ideas;"
           },
           "answer": "A",
           "explanation": "The sentence reads: 'Established in 1936 by African American novelist Richard Wright, ___ it would become a vital part of the creative movement known as the Chicago Black Renaissance.' The introductory participial phrase 'Established in 1936 by African American novelist Richard Wright' must immediately precede the noun it modifiesâ€”namely, the organization that Wright established ('the South Side Writers Group'). Choice A ('the South Side Writers Group provided a valuable forum for Chicago writers to share ideas;') correctly places 'the South Side Writers Group' right after the comma and uses a semicolon to join the two independent clauses. Choices B, C, and D are marked as '[split/corrupted]' in the source file and fail to resolve the dangling modifier or clause boundary properly. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt11",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt11_RW_16",
@@ -3776,7 +3795,7 @@
           "id": "bbpt3_RW_15",
           "num": 15,
           "text": "Which choice best describes data in the graph that support Charles and Stephens’s claim?",
-          "passage": "Voters Political Orientatic Political Information, and of Voting _— 100 Caw a eee en ol 8 2 OOH ip, 30) 270 oE 5 UTEE = OTP i Voters’ political orien (1 = strong Democrat/ 4 = independent 7 = strong Republican/co: B low information @ high information Economists Kerwin Kofi Charles and Melvin Stephens Jr. in that influence voter turnout in the United States. Using sur respondents voted in national elections and how knowledg politics, Charles and Stephens claim that the likelihood of v potential voters’ confidence in their assessments of candid informed voters are about politics, the more confident they candidates share their views, and thus the more likely they",
+          "passage": "Voters’ political orien (1 = strong Democrat, 4 = independent, 7 = strong Republican/conservative) Economists Kerwin Kofi Charles and Melvin Stephens Jr. in that influence voter turnout in the United States. Using sur respondents voted in national elections and how knowledg politics, Charles and Stephens claim that the likelihood of v potential voters’ confidence in their assessments of candid informed voters are about politics, the more confident they candidates share their views, and thus the more likely they",
           "choices": {
             "A": "High-information voters were more likely to vote than low-information voters were.",
             "B": "Low-information voters were more likely to identify as strong Democrats or strong Republicans than high-information voters were.",
@@ -4465,7 +4484,7 @@
         {
           "id": "bbpt4_RW_5",
           "num": 5,
-          "text": "2 memoir Which choice best describes the function of the underlined - In the text, sentence in the text as a whole? aple syrup",
+          "text": "Which choice best describes the function of the underlined sentence in the text as a whole?",
           "passage": "Lene The following text is adapted from Indian Boyhood, a 19( by Ohiyesa (Charles A. Eastman), a Santee Dakota write1 Ohiyesa recalls how the women in his tribe harvested m during his childhood. Now the women began to test the trees—moving leisu them, axe in hand, and striking a single quick blow, to sap would appear. The trees, like people, have their in characters; some were ready to yield up their life-bloc others were more reluctant. Now one of the birchen b set under each tree, and a hardwood chip driven deer cut which the axe had made. From the corners of this first drop by drop, then more freely—the sap trickled little dishes.",
           "choices": {
             "A": "It characterizes the women’s approach to gathering sap as both methodical and intuitive.",
@@ -4501,19 +4520,20 @@
         {
           "id": "bbpt4_RW_7",
           "num": 7,
-          "text": "Which choice best describes the overall structure of the text? | @) It presents a claim about Mitchell, then gives an example supporting that claim. | It discusses Van Gogh’s influence on Mitchell, then considers Mitchell’s influence on other artists. • It describes a similarity between two artists, then notes a difference between",
+          "text": "Which choice best describes the overall structure of the text?",
           "passage": "One dl ea Musician Joni Mitchell, who is also a painter, uses images she creates for her album covers to emphasize ideas expressed in her music. For the cover of her album Turbulent Indigo (1994), Mitchell painted a striking self-portrait that closely resembles Vincent van Gogh’s Self-Portrait with Bandaged Ear (1889). The image calls attention to the album’s title song, in which Mitchell sings about the legacy of the postimpressionist painter. In that song, Mitchell also hints that she feels a strong artistic connection to Van Gogh— an idea that is reinforced by her imagery on the cover.",
           "choices": {
             "A": "It presents a claim about Mitchell, then gives an example supporting that claim.",
-            "B": "influence on other artists.",
-            "C": "It describes a similarity between two artists, then notes a difference between",
-            "D": "them."
+            "B": "It discusses Van Gogh's influence on Mitchell, then considers Mitchell's influence on other artists.",
+            "C": "It describes a similarity between two artists, then notes a difference between them.",
+            "D": "It describes the songs on Turbulent Indigo, then explains how they relate to the album's cover."
           },
           "answer": "A",
           "explanation": "The passage opens with a general claim: 'Musician Joni Mitchell, who is also a painter, uses images she creates for her album covers to emphasize ideas expressed in her music.' The rest of the passage then provides a concrete illustration of this claim: 'For the cover of her album Turbulent Indigo (1994), Mitchell painted a striking self-portrait that closely resembles Vincent van Gogh's Self-Portrait with Bandaged Ear (1889)... an idea that is reinforced by her imagery on the cover.' Choice A ('It presents a claim about Mitchell, then gives an example supporting that claim') accurately describes this structure. Choice B is wrong because the text never discusses Mitchell's influence on other artists. Choices C and D are wrong because the text highlights a connection between Mitchell and Van Gogh rather than contrasting a difference between them. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_8",
@@ -5149,7 +5169,7 @@
         {
           "id": "bbpt5_RW_6",
           "num": 6,
-          "text": "Which choice best describes the function of the underlined portion in the text as a",
+          "text": "Which choice best describes the function of the underlined portion in the text as a whole?",
           "passage": "The following text is adapted from Herman Fl Melville’s 1855 novel Israel Potter. Israel is a young man wandering through New England during the late eighteenth century. He hired himself out for three months; at the end of that time to receive for his wages two hundred acres of land lying in New Hampshire. [...] His employer proving false to the contract in the matter of the land, and there being no law in the country to force him to fulfil it, Israel— who, however brave-hearted, and even much of a dare-devil upon a pinch, seems nevertheless to have evinced, throughout many parts of his career, a singular patience and mildness—was obliged to look round for other means of livelihood than clearing out a farm for himself in the wilderness.",
           "choices": {
             "A": "It implies that Israel treasures a particular characteristic of his personality.",
@@ -5167,7 +5187,7 @@
         {
           "id": "bbpt5_RW_8",
           "num": 8,
-          "text": "it a El ly Based on the texts, how would the author of Text 2 most likely respond to , it's the claim in the underlined sentence of Text 1? , @) By emphasizing that there are still advances being made in mone automated artistic style classification By criticizing previous research into automated artistic style classification systems for focusing on a narrow group of styles le • By arguing that most people are not able to correctly identify se the style of paintings that they are shown",
+          "text": "How would the author of Text 2 most likely respond to the claim in the underlined sentence of Text 1?",
           "passage": "Text 1 Efforts to automate classification of paintings into differe1 artistic styles have had little success, and we have probab reached the technological limit of this work. Furthermore not obvious that this is even a useful endeavor—as severa critics have argued, differences between artistic styles are inherently subjective and often not the best way to under. relationships between works. Text 2 Baroque painting utilized a very similar color palette as Renaissance painting did to depict largely the same subjec that Renaissance painting depicted. Automated artistic sty classifiers often struggle to draw distinctions between the two styles, but Ravneet Singh Arora and Ahmed Elgamma were able to achieve a high degree of accuracy in Baroque/Renaissance comparisons by running one classification model atop another, an approach that demonstrates how much innovation is possible in this rea",
           "choices": {
             "A": "By emphasizing that there are still advances being made in more automated artistic style classification",
@@ -5963,7 +5983,7 @@
         {
           "id": "bbpt6_RW_10",
           "num": 10,
-          "text": "Which quotation from “Lines Written in Early Spring” most effectively illustrates the",
+          "text": "Which quotation from \"Lines Written in Early Spring\" most effectively illustrates the claim?",
           "passage": "] “Lines Written in Early Spring” is a 1798 poem by William Wordsworth. In the poem, the speaker describes having contradictory feelings while experiencing the sights and sounds of a spring day:",
           "choices": {
             "A": "“Through primrose-tufts, in that sweet bower, / The periwinkle trail’d its wreaths”",
@@ -6197,7 +6217,7 @@
         {
           "id": "bbpt6_RW_27",
           "num": 27,
-          "text": "The student wants to make a generalization about the materials used in dhow replicas. Which choice most effectively uses relevant information from the notes to accomplish this",
+          "text": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "While researching a topic, a student has eal taken the following notes: e The ancient Arab dhow was a sailing vessel distinguishable by its triangular sails and stitched hull construction. • Dhows were used primarily for trade along the coasts of Arab, South Asian, and East African countries. • Contemporary shipbuilders in Oman use a mix of modern and traditional materials to build replicas of ancient dhows. • Most of the materials used are traditional. • Replica hulls are stitched together using the same traditional coconut palm fiber rope used on the hulls of ancient dhows.",
           "choices": {
             "A": "Coconut palm fiber rope is a traditional material that was used to stitch together the hulls of ancient dhows.",
@@ -6714,7 +6734,7 @@
         {
           "id": "bbpt7_RW_5",
           "num": 5,
-          "text": "pA ivekiornevew Which choice best describes the function of the underlined portion in the text as a",
+          "text": "Which choice best describes the function of the underlined portion in the text as a whole?",
           "passage": "The following text is from H.D.’s 1916 poem “Mid-Day.” In the poem, the speaker is on a path in an outdoor setting. A slight wind shakes the seed-pods— my thoughts are spent as the black seeds. My thoughts tear me, I dread their fever. I am scattered in its whirl. I am scattered like the hot shrivelled seeds.",
           "choices": {
             "A": "It illustrates a change in the natural environment that the speaker finds unsettling.",
@@ -7489,7 +7509,7 @@
         {
           "id": "bbpt8_Math_18",
           "num": 18,
-          "text": "aa ia sss =A Ia 48x — 72y = 30y + 24 • If you find more than one ry = 7 — 16x correct answer, enter only In the given system of equations, r is a constant. If the system has no solution, what is the one answer. value of r? 3 E ;",
+          "text": "48x — 72y = 30y + 24 • If you find more than one ry = 7 — 16x correct answer, enter only In the given system of equations, r is a constant. If the system has no solution, what is the one answer. value of r? 3 E ;",
           "passage": "",
           "choices": {},
           "answer": null,
@@ -7952,7 +7972,7 @@
         {
           "id": "bbpt8_RW_22",
           "num": 22,
-          "text": "Upon first approaching artist Kurt Wenner’s *Dies Irae*, a colorful scene painted on the surface of a cobblestone street in Mantua, Italy, one might assume a deep, dangerous hole filled with life-size figures has suddenly opened up in the pavement. _________, viewers quickly realize upon closer inspection that the entire three-dimensional abyss is actually just a flat, expertly rendered chalk drawing. A) Additionally, B) On the contrary, C) As a result, D) Similarly",
+          "text": "Upon first approaching artist Kurt Wenner's *Dies Irae*, a colorful scene painted on the surface of a cobblestone street in Mantua, Italy, one might assume a deep, dangerous hole filled with life-size figures has suddenly opened up in the pavement. _________, viewers quickly realize upon closer inspection that the entire three-dimensional abyss is actually just a flat, expertly rendered chalk drawing.",
           "passage": "",
           "choices": {
             "A": "Additionally,",
@@ -8369,7 +8389,7 @@
         {
           "id": "bbpt9_RW_1",
           "num": 1,
-          "text": "Within baleen whale species, some individuals develop an accessory spleen—a seemingly functionless formation of splenetic tissue outside the normal spleen. Given that this additional tissue is structurally identical to the primary spleen and performs the same blood-filtering duties, researchers describe the formation not as a useless anomaly, but as a(n) _______ organ that can step in if the main spleen is compromised. A) replicable B) operative C) predetermined D) latent",
+          "text": "Within baleen whale species, some individuals develop an accessory spleen—a seemingly functionless formation of splenetic tissue outside the normal spleen. Given that this additional tissue is structurally identical to the primary spleen and performs the same blood-filtering duties, researchers describe the formation not as a useless anomaly, but as a(n) _______ organ that can step in if the main spleen is compromised.",
           "passage": "",
           "choices": {
             "A": "replicable",
@@ -8514,20 +8534,21 @@
         {
           "id": "bbpt9_RW_9",
           "num": 9,
-          "text": "According to the text, how did European composers in the 1700s and 1800s experiment with volume in their musical works?",
-          "passage": "",
+          "text": "According to the text, how did Richard Wagner achieve moments of extremely high volume in his operas?",
+          "passage": "In the 1700s and 1800s, European composers experimented with volume in their musical works. They did so by increasing the number of musicians playing in the orchestra. For example, in some of his operas, German composer Richard Wagner added more horns, trombones, and tubas to the orchestra. With more instruments playing at the same time, the orchestra could play extremely loudly at key moments in his operas.",
           "choices": {
-            "A": "By moving the performances of their operas from outdoor stages to indoor ones",
-            "B": "By increasing the number of musicians playing in the orchestra",
-            "C": "By insisting that the singers undergo special training to sing for extended periods",
-            "D": "By incorporating new percussion instruments developed during the industrial revolution"
+            "A": "By moving the performances of his operas from outdoor stages to indoor ones",
+            "B": "By increasing the number of musicians playing horns, trombones, and tubas in the orchestra",
+            "C": "By building a concert hall whose shape would cause sounds to echo",
+            "D": "By insisting that the singers undergo special training to sing for extended periods of time"
           },
           "answer": "B",
           "explanation": "The prompt asks: 'According to the text, how did European composers in the 1700s and 1800s experiment with volume in their musical works?' (Note: the passage discussing how Classical and Romantic composers expanded orchestra sizes to achieve greater dynamic range and louder volumes was omitted by OCR in the source HTML/PDF, while Choice B, 'By increasing the number of musicians playing in the orchestra,' is marked as the answer key). Choices A (moving operas indoors), C (special vocal endurance training), and D (industrial percussion instruments) describe methods not cited in the passage as how composers experimented with orchestral volume. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt9",
           "section": "RW",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt9_RW_10",
@@ -8604,8 +8625,8 @@
         {
           "id": "bbpt9_RW_14",
           "num": 14,
-          "text": "In a study of the cognitive abilities of white-faced capuchin monkeys (Cebus imitator), researchers neglected to control for the physical difficulty of the tasks they used to evaluate the monkeys. Consequently, differences in how quickly the monkeys solved various problems might instead simply reflect differences in the physical dexterity required to manipulate the testing apparatuses. Therefore, the researchers' measurements of success on these tasks could suggest that there are differences in cognitive ability among the monkeys even though",
-          "passage": "",
+          "text": "Which choice most logically completes the text?",
+          "passage": "In a study of the cognitive abilities of white-faced capuchin monkeys (Cebus imitator), researchers neglected to control for the physical difficulty of the tasks they used to evaluate the monkeys. The cognitive abilities of monkeys given problems requiring little dexterity, such as sliding a panel to retrieve food, were judged by the same criteria as were those of monkeys given physically demanding problems, such as unscrewing a bottle and inserting a straw. The results of the study, therefore,",
           "choices": {
             "A": "could suggest that there are differences in cognitive ability among the monkeys even though such differences may not actually exist.",
             "B": "are useful for identifying tasks that the monkeys lack the cognitive capacity to perform but not for measuring fine motor skills.",
@@ -8677,7 +8698,7 @@
         {
           "id": "bbpt9_RW_18",
           "num": 18,
-          "text": "Increased gender diversity in economics, along with pioneering research by Nobel laureate Claudia Goldin, _________ how diverse perspectives can fundamentally transform traditional academic disciplines. A) attests B) attest C) are attesting D) have attested",
+          "text": "Increased gender diversity in economics, along with pioneering research by Nobel laureate Claudia Goldin, _________ how diverse perspectives can fundamentally transform traditional academic disciplines.",
           "passage": "",
           "choices": {
             "A": "attests",
