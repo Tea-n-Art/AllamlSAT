@@ -13,7 +13,7 @@ Browser → sat.allaml.ai → Cloudflare (DNS only) → Fly.io (Docker) → Node
 - **Backend**: Node.js + Express 5, single `server.js`
 - **Frontend**: `public/index.html`, vanilla JS, no framework
 - **Hosting**: Fly.io — app `allaml-sat`, region `iad`, 256MB machine (~$1.94/mo)
-- **AI Tutor**: Groq API (primary, free tier) → Ollama (local fallback)
+- **AI Tutor**: Groq `openai/gpt-oss-20b` (primary) → Gemini `gemini-3.5-flash` / `gemini-3.1-flash-lite` (fallback) → rule-based
 - **Question Bank**: Pre-built JSON from OCR'd Bluebook PDFs
 
 ---
@@ -34,6 +34,19 @@ C:\AllamlSAT\
 │   └── index.html             # Frontend SPA — Bluebook-like test UI
 ├── question_bank.json         # Pre-built question bank (committed to repo)
 ├── build_question_bank.js     # Node script — parses OCR text into question_bank.json
+├── clean_question_bank.js     # MASTER PIPELINE — run after every rebuild (9 steps)
+├── generate_explanations.js   # Pre-generates explanations via Groq (resume-safe)
+├── generate_missing_explanations.js  # Generates explanations for SPR/missing questions
+├── fix_split_choices.js       # Reconstructs OCR-split choices via Gemini (resume-safe)
+├── infer_answers.js           # Infers missing MCQ answers via Gemini (resume-safe)
+├── mark_all_fixed.js          # Marks all complete choices as choicesFixed:true
+├── import_explanations.js     # Imports Gemini batch explanation responses
+├── deep_scan.js               # Comprehensive character-level scan, writes scan_report.txt
+├── _audit_graphs.js           # Audits questions referencing graphs; flags missing graph data
+├── _full_audit.js             # Comprehensive 18-category audit of all questions + passages
+├── _status.js                 # Quick status: garbage, SPR bad answers, partial choices
+├── _breakdown.js              # Per-test answer coverage breakdown
+├── test_gemini2.js            # Tests which Gemini models are currently available
 ├── ocr_pdfs.py                # Python script — OCRs PDFs to text using Tesseract
 ├── render_pdf_pages.py        # Python helper — renders PDF pages to PNG via PyMuPDF
 ├── run_builder.ps1            # Runs OCR + build in background with logging
@@ -45,6 +58,7 @@ C:\AllamlSAT\
 ├── ecosystem.config.js        # PM2 config for local dev (port 7001)
 ├── start_sat.ps1              # Local dev startup (PM2 + Cloudflare tunnel)
 ├── sat-tunnel-config.yml      # Cloudflare tunnel config (local only)
+├── backups/                   # Local backups of key files (gitignored)
 ├── Digital SAT BBPT#*.pdf     # Source PDFs (gitignored, local only)
 ├── ocr_text/                  # OCR output text files (gitignored, local only)
 └── builder.log                # Background build log (gitignored)
@@ -116,9 +130,36 @@ The OCR step processes all `Digital SAT BBPT#*.pdf` files and writes text to `oc
 node build_question_bank.js
 ```
 
-Runs in seconds. Outputs `question_bank.json` with all questions and answers.
+### Step 3 — Run the master cleaning pipeline
 
-### Step 3 — Commit and deploy
+```powershell
+node clean_question_bank.js
+```
+
+Always run this after any rebuild. Fixes mojibake, garbage prefixes, superscripts, applies all graph/table data, validates answers.
+
+### Step 4 — Generate explanations (new questions only)
+
+```powershell
+node generate_explanations.js
+```
+
+### Step 5 — Fix split choices and infer missing answers
+
+```powershell
+node test_gemini2.js          # check which Gemini model is available
+node fix_split_choices.js     # reconstruct OCR-split choices via Gemini
+node mark_all_fixed.js        # mark all complete choices as done
+node infer_answers.js         # infer missing MCQ answers via Gemini
+```
+
+### Step 6 — Run full audit
+
+```powershell
+node _full_audit.js           # 0 issues expected — fix anything flagged before deploying
+```
+
+### Step 7 — Commit and deploy
 
 ```powershell
 git add question_bank.json
@@ -131,7 +172,12 @@ git add question_bank.json
 2. Extract answer key from the corresponding zip bundle if not already extracted
 3. Run `.\run_builder.ps1` (skips already-processed PDFs)
 4. Run `node build_question_bank.js`
-5. `git add question_bank.json && .\deploy.ps1`
+5. Run `node clean_question_bank.js`
+6. Run `node generate_explanations.js`
+7. Run `node fix_split_choices.js` then `node mark_all_fixed.js`
+8. Run `node infer_answers.js`
+9. Run `node _full_audit.js` — fix any issues before deploying
+10. `git add question_bank.json && .\deploy.ps1`
 
 ---
 
@@ -237,13 +283,13 @@ The Wrangler OAuth token is at:
 
 ## AI Tutor
 
-The AI tutor uses **Groq** (free tier) as primary with **Ollama** as local fallback.
+The AI tutor uses **Groq** (free tier) as primary with **Gemini** as fallback.
 
-- Primary model: `llama-3.3-70b-versatile` (text chat)
-- Vision model: `qwen/qwen3.8-27b` (used during PDF OCR build only)
-- Fallback: Ollama at `http://localhost:11434` with `llama3.2:3b`
-
-The tutor is context-aware — when a student is on a specific question it receives the question text, their chosen answer, and the correct answer, enabling step-by-step explanations.
+- Primary model: `openai/gpt-oss-20b` via Groq (1000 req/day)
+- Fallback: `gemini-3.5-flash` → `gemini-3.1-flash-lite` on 429 (`GEMINI_API_KEY`)
+- Rule-based fallback always available (no API needed)
+- `gemini-3.8-flash` = 503 high demand — do not use
+- Check model availability: `node test_gemini2.js`
 
 ### Setting the Groq API key
 

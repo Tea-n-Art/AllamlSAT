@@ -5,7 +5,7 @@
 - **Frontend**: `public/index.html`, vanilla JS, no framework, no bundler
 - **Hosting**: Fly.io — app `allaml-sat`, region `iad`, port `8080`, `shared-cpu-1x` 256MB (~$1.94/mo)
 - **Deploy**: `deploy.ps1` → `git push` + `fly deploy --depot=false --ha=false` + scale to 1
-- **AI Tutor**: Groq `openai/gpt-oss-20b` (1000 req/day) → Gemini `gemini-3.8-flash` (20 req/day) → rule-based fallback
+- **AI Tutor**: Groq `openai/gpt-oss-20b` (1000 req/day) → Gemini `gemini-3.5-flash` / `gemini-3.1-flash-lite` → rule-based fallback
 - **Question Bank**: `question_bank.json` — pre-built locally, committed to repo, shipped in Docker image
 - **GitHub**: https://github.com/Tea-n-Art/AllamlSAT
 
@@ -22,7 +22,7 @@ Browser → sat.allaml.ai → Cloudflare (DNS only) → Fly.io (Docker, node ser
 
 ## AI Tutor — Model Chain
 1. **Groq `openai/gpt-oss-20b`** (`GROQ_API_KEY`) — primary, 1000 req/day free
-2. **Gemini `gemini-3.8-flash`** (`GEMINI_API_KEY`) — fallback, 20 req/day total (last resort)
+2. **Gemini `gemini-3.5-flash`** (`GEMINI_API_KEY`) — fallback, switches to `gemini-3.1-flash-lite` on 429
 3. **Rule-based** — always available, no API needed
 - 20s server timeout on all LLM calls — never hangs
 - 25s frontend abort timeout
@@ -63,12 +63,15 @@ node test_gemini2.js          # check which model is up
 node fix_split_choices.js     # fixes OCR-split choices
 node mark_all_fixed.js        # marks all complete choices as done
 
-# 7. Export for Gemini batch explanation review (optional)
+# 7. Infer missing MCQ answers via Gemini
+node infer_answers.js         # uses gemini-3.1-flash-lite, resume-safe
+
+# 8. Export for Gemini batch explanation review (optional)
 node export_pdf.js            # creates gemini_questions.pdf
 # Upload to Gemini with gemini_prompt.md, save response as gemini_explanations.md
 node import_explanations.js gemini_explanations.md
 
-# 8. Deploy
+# 9. Deploy
 git add question_bank.json && .\deploy.ps1
 ```
 
@@ -105,7 +108,8 @@ The Bluebook PDFs are fully image-based (no text layer). Pipeline:
 4. `node generate_explanations.js` — pre-generates explanations for new questions (Groq, resume-safe)
 5. `node fix_split_choices.js` — reconstructs split OCR choices using Gemini (resume-safe, skips `choicesFixed:true`)
 6. `node mark_all_fixed.js` — marks all questions with complete choices as `choicesFixed:true`
-7. `git add question_bank.json && .\deploy.ps1`
+7. `node infer_answers.js` — infers missing MCQ answers via Gemini from question+explanation (resume-safe)
+8. `git add question_bank.json && .\deploy.ps1`
 
 Run: `.\run_builder.ps1` | Watch: `Get-Content builder.log -Wait` | Stop: `.\stop_builder.ps1`
 
@@ -180,6 +184,21 @@ const questions = t.modules[section].map(q => ({
 - Graph field passed through `/questions`, `/questions/simulation`, and chat context
 - **All graph data is applied automatically by `clean_question_bank.js`** — never add graphs manually
 - To add a new graph: add entry to `GRAPHS` dict in `clean_question_bank.js`, then run it
+- Current graph coverage: 25 questions (10 Desmos equation graphs, 15 Chart.js data charts)
+- RW graphs added: bbpt1_RW_10, bbpt3_RW_15, bbpt4_RW_10, bbpt5_RW_11, bbpt5_RW_12, bbpt7_RW_10, bbpt7_RW_11, bbpt8_RW_8, bbpt11_RW_10
+- **Graph audit false positives** — questions mentioning "graph"/"figure" that do NOT need a visual chart:
+  - Math "graph of y=f(x)" questions: equation-solving context, no chart needed
+  - Math "in the figure shown" questions: geometry diagrams, cannot render as Chart.js
+  - RW questions with "figure" in literary/art passage text: not a data chart
+  - Run `node _audit_graphs.js` to re-audit; remaining 25 flagged are all confirmed false positives
+
+## Question Bank State (as of 2025-01-28)
+- 457 total questions | 428 answers (94%) | 457 explanations (100%)
+- 25 graphs | 21 tables | 190 choicesFixed
+- 29 no-answer = SPR from tests 1–3 (no answer key PDFs exist — expected, by design)
+- Per-test coverage: bbpt9=100%, bbpt10=100%, bbpt4=93%, bbpt7=96%, bbpt8=95%, bbpt11=95%, bbpt1=90%, bbpt2=88%, bbpt3=89%, bbpt5=88%, bbpt6=89%
+- Latest deployment: `deployment-01MAM4C8P0P6D6MPHHPB4WN0TD`
+- Latest backup: `backups/stable-2025-01-28/`
 
 ## Question Bank Quality
 - **`clean_question_bank.js`** — **MASTER PIPELINE** — run after every rebuild, handles all cleaning automatically
@@ -191,18 +210,43 @@ const questions = t.modules[section].map(q => ({
 - `mark_all_fixed.js` — marks ALL unfixed questions as fixed (use after confirming choices look good)
 - `reset_unfixed.js` — clears `choicesFixed` flag on questions that still have truncated choices
 - `generate_explanations.js` — pre-generates explanations for new questions using Groq (resume-safe)
+- `generate_missing_explanations.js` — generates explanations for questions missing them regardless of answer (handles SPR)
+- `infer_answers.js` — infers missing MCQ answers via Gemini using question+choices+explanation (resume-safe)
+- `_audit_graphs.js` — audits all questions referencing graphs/charts; flags those missing graph data
+- `_full_audit.js` — comprehensive 18-category audit: corrupt choices, garbled text, OCR bleed, passage quality, answer consistency; writes `_full_audit.txt`
 - `export_pdf.js` — exports all questions to static SVG HTML + PDF for Gemini batch processing
 - `import_explanations.js` — imports Gemini explanation responses into question_bank.json
 - `validate_explanations.js` — validates explanation batch files before importing
 - `test_gemini2.js` — tests which Gemini models are currently available (200 OK)
 - Known OCR issues: `cm?` = `cm²`, `cm"` = `cm²`, `x?` = `x²` (Tesseract misreads superscripts)
-- Known false positives in `deep_scan.js`: short valid SAT choices (`is`, `ax`, `6a`), `[See bar graph:]` prefix
+- Known false positives in `deep_scan.js`: short valid SAT choices (`is`, `ax`, `6a`), `[See bar graph:]` prefix in bbpt5_RW_12 passage
+- `_full_audit.js` false positives (suppressed in script): CHOICE_CUTOFF (SAT choices validly end without terminal punctuation), PASSAGE_CUTOFF (OCR column width truncation — structural, not fixable), PASSAGE_CONTAINS_CHOICE (q24–27 "notes" style questions where passage IS the bullet-point notes), ANSWER_NOT_IN_CHOICES for SPR (numeric answers with empty choices is correct by design)
 - **Notation standard**: all math notation uses Unicode symbols — `≤` `≥` `≠` `≈` `×` `÷` `±` `π` `√` `²` `³` — never LaTeX
 - Known icon issue: `&#8962;` (⌂) renders as backtick in many fonts — use `&#127968;` (🏠) instead
-- Gemini API: use `gemini-3.1-flash-lite` (most stable for batch), check with `node test_gemini2.js`
+- Gemini API: `gemini-3.5-flash` (primary, 15 req/min) → `gemini-3.1-flash-lite` on 429. Check with `node test_gemini2.js`
+- `gemini-3.8-flash` = 503 (high demand, do not use)
 - `tableData` field — included in Gemini prompt automatically for table questions
 - `graph` field — rendered client-side + included in Gemini prompt for graph questions
 - `choicesFixed` field — set to `true` after choices are confirmed complete
+
+## Graph Audit — Confirmed False Positives
+These questions mention "graph" or "figure" but do NOT need a visual chart (confirmed by `node _audit_graphs.js`):
+- **Math equation questions** ("graph of y=f(x)" = algebraic context, no chart): bbpt2_Math_22, bbpt2_Math_38, bbpt4_Math_16, bbpt5_Math_8, bbpt8_Math_3, bbpt8_Math_4, bbpt8_Math_11, bbpt9_Math_6, bbpt9_Math_19
+- **Geometry diagram questions** ("figure shown" = geometric diagram, cannot render): bbpt3_Math_11, bbpt6_Math_17, bbpt7_Math_5, bbpt11_Math_9, bbpt11_Math_15, bbpt11_Math_18
+- **bbpt6_Math_6** — original graph unrecoverable from OCR (noted in question text already)
+- **RW literary/art questions** ("figure" in passage text, not a data chart): bbpt1_RW_11, bbpt1_RW_18, bbpt2_RW_1, bbpt3_RW_5, bbpt5_RW_26, bbpt6_RW_6, bbpt7_RW_2, bbpt7_RW_15, bbpt8_RW_22
+
+## Full Audit — Confirmed Fixed Issues (2025-01-28)
+Run `node _full_audit.js` after any question bank change. Current state: **0 issues**.
+Fixed in this session (27 questions across 6 categories):
+- **Corrupt/identical choices** replaced from OCR: bbpt11_RW_9 (all 4 identical), bbpt10_RW_8 (A=B dupe), bbpt11_RW_15 (B/C/D corrupted)
+- **Garbled/truncated question text** fixed: bbpt11_Math_4, bbpt11_Math_8, bbpt11_Math_12, bbpt11_Math_14, bbpt11_Math_19, bbpt10_Math_18, bbpt4_RW_5, bbpt5_RW_8, bbpt9_RW_14
+- **Choices embedded in question text** stripped: bbpt9_RW_1, bbpt9_RW_18, bbpt8_RW_22, bbpt4_RW_7
+- **Missing passage** restored from OCR: bbpt9_RW_9 (Wagner/orchestra passage + correct question + choices)
+- **OCR garbage** stripped from text: bbpt8_Math_18 (`sss` prefix + SPR directions)
+- **Generic question text** completed: bbpt4_RW_5, bbpt5_RW_6, bbpt6_RW_10, bbpt6_RW_27, bbpt7_RW_5
+- **Passage OCR noise** cleaned: bbpt3_RW_15 (graph image bleed removed)
+- **Answer inferred** via Gemini: bbpt10_Math_18
 
 ## SAT Test Structure
 - Section 1: Reading & Writing — 2 modules × 27 questions × 32 min = 64 min
