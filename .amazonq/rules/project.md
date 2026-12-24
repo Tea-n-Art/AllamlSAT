@@ -196,13 +196,14 @@ const questions = t.modules[section].map(q => ({
   - RW questions with "figure" in literary/art passage text: not a data chart
   - Run `node _audit_graphs.js` to re-audit; remaining 25 flagged are all confirmed false positives
 
-## Question Bank State (as of 2025-01-28)
+## Question Bank State (as of 2025-12-24)
 - 457 total questions | **457 answers (100%)** | 457 explanations (100%)
-- 25 graphs | 21 tables | 191 choicesFixed
+- 25 graphs | 22 tables | 191 choicesFixed
 - 0 no-answer questions — complete coverage achieved
+- 0 truncated passages — all 27 completed
 - Per-test coverage: all tests 100% except bbpt2=95%, bbpt3=96%, bbpt5=94%, bbpt6=92%
-- Latest deployment: `deployment-01MAMGH69Y2EF2TV5PJ47E8Q5E`
-- Latest backup: `backups/stable-2025-01-28/`
+- Latest deployment: `deployment-01MAMRN7GMYJ76GVB9VW0EZVVM`
+- Latest backup: `backups/stable-2025-12-24/`
 
 ## SPR Answer Recovery — Process for Missing Equations/Figures
 When OCR fails to capture equations, graphs, or figures for SPR questions:
@@ -241,7 +242,9 @@ When OCR fails to capture equations, graphs, or figures for SPR questions:
 - `test_gemini2.js` — tests which Gemini models are currently available (200 OK)
 - Known OCR issues: `cm?` = `cm²`, `cm"` = `cm²`, `x?` = `x²` (Tesseract misreads superscripts)
 - Known false positives in `deep_scan.js`: short valid SAT choices (`is`, `ax`, `6a`), `[See bar graph:]` prefix in bbpt5_RW_12 passage
-- `_full_audit.js` false positives (suppressed in script): CHOICE_CUTOFF (SAT choices validly end without terminal punctuation), PASSAGE_CUTOFF (OCR column width truncation — structural, not fixable), PASSAGE_CONTAINS_CHOICE (q24–27 "notes" style questions where passage IS the bullet-point notes), ANSWER_NOT_IN_CHOICES for SPR (numeric answers with empty choices is correct by design)
+- `_full_audit.js` false positives (suppressed in script): CHOICE_CUTOFF (SAT choices validly end without terminal punctuation), PASSAGE_CONTAINS_CHOICE (q24–27 "notes" style questions where passage IS the bullet-point notes), ANSWER_NOT_IN_CHOICES for SPR (numeric answers with empty choices is correct by design)
+- `_dump_truncated.js` — scans for passages/questions ending mid-sentence; should report 0 after all fixes applied
+- `_scan_passages.js` — targeted OCR artifact scan (Ina, EF prefix, stray letters, Abd'a8tart, etc.)
 - **Notation standard**: all math notation uses Unicode symbols — `≤` `≥` `≠` `≈` `×` `÷` `±` `π` `√` `²` `³` — never LaTeX
 - Known icon issue: `&#8962;` (⌂) renders as backtick in many fonts — use `&#127968;` (🏠) instead
 - Gemini API: `gemini-3.5-flash` (primary, 15 req/min) → `gemini-3.1-flash-lite` on 429. Check with `node test_gemini2.js`
@@ -257,33 +260,46 @@ These questions mention "graph" or "figure" but do NOT need a visual chart (conf
 - **bbpt6_Math_6** — original graph unrecoverable from OCR (noted in question text already)
 - **RW literary/art questions** ("figure" in passage text, not a data chart): bbpt1_RW_11, bbpt1_RW_18, bbpt2_RW_1, bbpt3_RW_5, bbpt5_RW_26, bbpt6_RW_6, bbpt7_RW_2, bbpt7_RW_15, bbpt8_RW_22
 
-## Full Audit — Confirmed Fixed Issues (2025-01-28)
-Run `node _full_audit.js` + `node _deep_audit.js` + `node _answer_audit.js` + `node _answer_sense_check.js` after any question bank change. Current state: **0 issues across all audits**.
-Fixed in this session (total 100+ questions across 10 categories):
-- **Corrupt/identical choices** replaced from OCR: bbpt11_RW_9 (all 4 identical), bbpt10_RW_8 (A=B dupe), bbpt11_RW_15 (B/C/D corrupted)
-- **Garbled/truncated question text** fixed: bbpt11_Math_4, bbpt11_Math_8, bbpt11_Math_12, bbpt11_Math_14, bbpt11_Math_19, bbpt10_Math_18, bbpt4_RW_5, bbpt5_RW_8, bbpt9_RW_14
-- **OCR right-column bleed** (choices in question text) stripped: bbpt9_RW_1, bbpt9_RW_18, bbpt8_RW_22, bbpt4_RW_7, bbpt11_RW_2, bbpt11_RW_3, bbpt11_RW_4, bbpt11_RW_18, bbpt11_RW_19, bbpt11_RW_20
-- **Missing passages** restored from OCR: bbpt9_RW_9 (Wagner/orchestra), bbpt10_RW_6 (jazz tap dance)
-- **OCR garbage** stripped from text: bbpt8_Math_18 (`sss` prefix + SPR directions)
-- **Generic question text** completed: bbpt4_RW_5, bbpt5_RW_6, bbpt6_RW_10, bbpt6_RW_27, bbpt7_RW_5
-- **Passage garbage prefixes** stripped: bbpt3_RW_12, bbpt5_RW_9, bbpt5_RW_16, bbpt5_RW_17, bbpt6_RW_6–21, bbpt6_RW_25, bbpt8_RW_23, bbpt9_RW_24 (rad re/rad a]/fag] a]/dl 3] etc.)
-- **Additional passage prefixes** stripped (second pass): bbpt1_RW_8, bbpt1_RW_11–14, bbpt1_RW_16, bbpt2_RW_7–10, bbpt2_RW_12–13, bbpt2_RW_15, bbpt2_RW_20, bbpt2_RW_26, bbpt5_RW_13, bbpt5_RW_15, bbpt5_RW_21, bbpt6_RW_9–10, bbpt6_RW_15, bbpt7_RW_8, bbpt8_RW_13, bbpt9_RW_10, bbpt9_RW_25, bbpt9_RW_27 (a 3]/a 4]/al fa/al oil/dl 3]/real is/mal is] etc.)
-- **Additional passage prefixes** stripped (third pass): bbpt3_RW_13–22, bbpt4_RW_6–8, bbpt4_RW_13, bbpt4_RW_15–18, bbpt4_RW_20–23, bbpt4_RW_25, bbpt5_RW_18 (One dl ea/One dl ay — inline variant without newlines)
-- **`e` bullet OCR artifact fixed**: 34 notes-style passages had `e Capital` instead of `• Capital`; `clean_question_bank.js` Step 2 now converts all three patterns (`\n e`, `: e`, `. e` before capital letter)
-- **RW graph passages cleaned**: 5 passages had OCR chart image noise polluting the text (bbpt3_RW_15, bbpt4_RW_10, bbpt5_RW_11, bbpt8_RW_8, bbpt11_RW_10); replaced with `[See graph: ...]` placeholder + clean passage text
-- **Passage inline OCR artifacts fixed**: 30 passages had stray letters (W, V, E, L, Z), stray numbers (0, 1, 7, 8), doubled letters, and OCR symbols stripped from mid-sentence positions
-- **Question text garbage prefixes stripped**: 24 questions had `ee dl`, `ad bs`, `a rreenetille`, `tile`, `fae | a`, `'he student` and similar OCR prefix artifacts stripped from question text; curly-quote starts fixed (e.g. `'he student` → `The student`)
-- **Backslash artifacts fixed**: LaTeX `\%` → `%`, stray `\` removed from 4 questions
-- **`_answer_sense_check.js` false positive allowlist expanded**: bbpt2_RW_18, bbpt2_RW_20 added (grammar questions with legitimately long answer choices)
-- **RW graphs moved to passage pane**: `#graphContainer` now renders in the left passage pane for RW questions so students can see the chart alongside the passage text
-- **Stale explanations regenerated** (referenced wrong answer letter): 62 questions across bbpt1–11; model chain gemini-3.5-flash → gemini-3.1-flash-lite → groq
-- **Wrong answer corrected**: bbpt8_RW_23 was C → A (question asks to emphasize distance; A has "sixty-two-mile-long")
-- **SPR answers recovered**: 29 previously unanswered SPR questions solved via OCR answer keys, mathematical computation, Gemini API, and manual Gemini PDF lookup
-- **SPR mislabeling fixed**: bbpt7_Math_26 corrected from spr=true to spr=false (MCQ), answer=B
-- **Bleed detection hardened**: `clean_question_bank.js` Step 3 auto-strips both `| (A) text | ay |` and `| @) text |` patterns plus trailing pipes; fixed 34 additional questions (bbpt2–6 RW, bbpt6 Math)
-- **Placeholder explanations regenerated**: 19 questions had generic/OCR-omitted explanations replaced with accurate ones via Gemini
-- **Truncated passages reconstructed**: bbpt8_RW_6 (merger Text 1/Text 2 with `lowerin`/`arguec`/`advers` truncations), bbpt10_RW_24 and bbpt5_RW_27 (pineapple/sensitive-info notes passages completed from OCR), bbpt2_RW_27 (`eal a` garbage removed), bbpt3_RW_2 (stray comma after `hibernate`)
+## Full Audit — Confirmed Fixed Issues (2025-12-24)
+Run `node _full_audit.js` + `node _deep_audit.js` + `node _answer_audit.js` + `node _answer_sense_check.js` + `node _dump_truncated.js` after any question bank change. Current state: **0 issues across all audits, 0 truncated passages**.
+
+### Session 1 (initial quality sweep — 100+ questions):
+- **Corrupt/identical choices** replaced: bbpt11_RW_9, bbpt10_RW_8, bbpt11_RW_15
+- **Garbled/truncated question text** fixed: bbpt11_Math_4/8/12/14/19, bbpt10_Math_18, bbpt4_RW_5, bbpt5_RW_8, bbpt9_RW_14
+- **OCR right-column bleed** stripped: bbpt9_RW_1/18, bbpt8_RW_22, bbpt4_RW_7, bbpt11_RW_2/3/4/18/19/20
+- **Missing passages** restored: bbpt9_RW_9 (Wagner/orchestra), bbpt10_RW_6 (jazz tap dance)
+- **Passage garbage prefixes** stripped (3 passes): 60+ passages across bbpt1–9 (rag], rad, fag], mal, al fa, a 3], dl 3], real is, One dl ea, etc.)
+- **`e` bullet OCR artifact fixed**: 34 notes-style passages; `clean_question_bank.js` Step 2 converts `\n e Capital` → `\n • Capital`
+- **RW graph passages cleaned**: bbpt3_RW_15, bbpt4_RW_10, bbpt5_RW_11, bbpt8_RW_8, bbpt11_RW_10
+- **Passage inline OCR artifacts fixed**: 30 passages (stray W/V/E/L/Z/0/1, doubled letters)
+- **Question text garbage prefixes stripped**: 24 questions (ee dl, ad bs, tile, fae | a, 'he student etc.)
+- **Backslash artifacts fixed**: LaTeX `\%` → `%`, stray `\` from 4 questions
+- **`_answer_sense_check.js` allowlist**: bbpt2_RW_18, bbpt2_RW_20, bbpt11_RW_15, bbpt11_RW_16
+- **Stale explanations regenerated**: 62 questions across bbpt1–11
+- **Wrong answer corrected**: bbpt8_RW_23 C → A
+- **SPR answers recovered**: 29 previously unanswered SPR questions
+- **SPR mislabeling fixed**: bbpt7_Math_26 spr=true → spr=false (MCQ), answer=B
+- **Bleed detection hardened**: `clean_question_bank.js` Step 3 auto-strips `| @) text |` + trailing pipes; 34 additional questions fixed
+- **Placeholder explanations regenerated**: 19 questions
+- **Truncated passages reconstructed**: bbpt8_RW_6, bbpt10_RW_24, bbpt5_RW_27, bbpt2_RW_27, bbpt3_RW_2
 - **Truncated question text completed**: bbpt7_RW_2, bbpt8_RW_1, bbpt8_RW_4
+
+### Session 2 (passage OCR artifact sweep — 19 fixes across 12 questions):
+- **Stray letter/symbol artifacts stripped**: bbpt1_RW_16 (`_` `~` `(—` `= `), bbpt1_RW_27 (`7] a]`), bbpt2_RW_2 (stray `A`), bbpt2_RW_21 (`C4]` stray `E` `_` `f` `>`), bbpt2_RW_22 (stray `A`, `Asia- .`, `]`), bbpt7_RW_14 (`EF` prefix), bbpt10_RW_25 (stray `E`), bbpt11_RW_15 (`___—_—sit` → `___`, `Black C` → `Black Chicago`)
+- **OCR ligature**: bbpt2_RW_15 `Mufioz` → `Muñoz-Rodríguez`
+- **OCR digit in name**: bbpt7_RW_14 `Abd'a8tart` → `Abd'astart`
+- **Passage content**: bbpt2_RW_14 (`a] "` `ensuring = that` `their me agricultural`), bbpt4_RW_20 (added `The`), bbpt4_RW_26 (`Ina` → `In a`, `Innear` → `In near`), bbpt5_RW_17 (`Ina` → `In a`), bbpt7_RW_10 (`Ina` → `In a`)
+- **Question text**: bbpt2_RW_14 (`(hich` → `Which`, stripped choice bleed), bbpt2_RW_22 (`=nglish` → `English`), bbpt10_RW_25 (stripped choice bleed)
+- **bbpt8_RW_9**: garbled OCR table reconstructed as clean markdown; `paleontologists F Emily` → `paleontologists like Emily`; `force n significantly` → `force is significantly`
+- **`Ina`/`Innear` auto-fix** added to `clean_question_bank.js` Step 3
+- **bbpt8_RW_9 + bbpt10_RW_12 table data** added to `clean_question_bank.js` Step 6 (tables: 21 → 22)
+
+### Session 3 (complete all 27 truncated passages):
+- **14 intentional blanks** (`____` marker added): bbpt2_RW_13/14/15, bbpt3_RW_14/16/17, bbpt4_RW_16, bbpt5_RW_15, bbpt6_RW_14, bbpt7_RW_12/13/14, bbpt8_RW_13/14, bbpt11_RW_14
+- **8 OCR-damaged passages reconstructed**: bbpt1_RW_10 (coral/oxygenation), bbpt5_RW_8 (Text 1+2 automation/art), bbpt5_RW_10 (placebo study), bbpt5_RW_12 (lizard speed), bbpt7_RW_10 (urban expansion), bbpt7_RW_11 (Chinese imports + question text restored), bbpt10_RW_12 (France/US employment), bbpt4_RW_26 (auks landing, final bullet: "only around 10%")
+- **5 partial truncations completed**: bbpt1_RW_27 (final bullet period), bbpt3_RW_14 (`____`), bbpt4_RW_10 (`____`), bbpt5_RW_13 (`____`), bbpt11_RW_12 (`____` + table placeholder)
+- **`____` blank auto-marker** added to `clean_question_bank.js` Step 3
+- **0 truncated passages remaining**
 
 ## SAT Test Structure
 - Section 1: Reading & Writing — 2 modules × 27 questions × 32 min = 64 min
