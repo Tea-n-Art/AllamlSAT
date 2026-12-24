@@ -108,6 +108,17 @@ each((q) => {
     flag(q.id, '10_SHORT_TEXT', `Question text suspiciously short: "${t}"`);
 });
 
+// ── 8b. OCR right-column bleed: choices embedded in question text ───────────
+const BLEED_PATS = [
+  /[|]?\s*[@©(]\s*[A-D0]\s*[).].*[|]\s*(ay|By|ey|Dy|Oy)/i,
+  /[|]\s*(ay|By|ey|Dy|Oy)\s*[|]/i,
+];
+each((q) => {
+  const t = q.text || '';
+  for (const pat of BLEED_PATS)
+    if (pat.test(t)) { flag(q.id, '10b_CHOICE_BLEED_IN_TEXT', `Choices leaked into question text: "...${t.slice(-100)}"`); break; }
+});
+
 // ── 9. Missing explanation ────────────────────────────────────────────────
 each((q) => {
   if (!q.explanation || q.explanation.trim().length < 30)

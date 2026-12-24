@@ -88,6 +88,10 @@ each(q=>{
   if(q.text){
     let t=q.text;
     for(const pat of SPR_PATTERNS) t=t.replace(pat,'');
+    // Strip OCR right-column bleed: choices leaked into question text
+    // Pattern: "Which choice ...? | (A) text | ay | ..." or "...? (@) text | ay"
+    t=t.replace(/\s*[|]?\s*[@©(]\s*[A-D0]\s*[).]\s*[^?]*\|\s*(ay|By|ey|Dy|Oy).*$/s,'');
+    t=t.replace(/\s*[|]\s*[@©(]\s*[A-D]\s*[).].*$/s,'');
     t=t.replace(/\s+/g,' ').trim();
     if(t.length>20) q.text=t;
   }
