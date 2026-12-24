@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // clean_question_bank.js — Master pipeline: run after EVERY question bank rebuild
 // Handles ALL known OCR/cleanup issues automatically:
-//   mojibake, ¢ bullets, garbage prefixes, SPR directions, superscripts,
+//   mojibake, ¢ bullets, garbage prefixes (30+ variants: rag], rad, fag], mal, al fa,
+//   a 3], dl 3], real is, mal is], One/dl ea, ee/dl, ——/a, etc.),
+//   SPR directions, superscripts,
 //   OCR right-column choice bleed (| @) text | and | (A) text | ay | patterns),
 //   answer validation, graph data, table data, split-choice detection, coverage report.
 // Usage: node clean_question_bank.js
