@@ -1,0 +1,10 @@
+bbpt5_RW_26
+text: The student wants to emphasize a similarity between the two sculptures. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+choices: {"A":"Catlett completed Recognition in 1970 and Students Aspire in 1978.","B":"nee eee"}
+answer: B
+---
+bbpt9_Math_3
+text: The table shows three values of z and their corresponding values of y for the equation y = 4·(2)^z + 3, where a is a constant. What is the value of a²?
+choices: {"A":"67","B":"eee es"}
+answer: B
+---

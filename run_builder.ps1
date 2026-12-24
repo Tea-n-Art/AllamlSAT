@@ -17,6 +17,16 @@ if (Test-Path $PID_FILE) {
     Remove-Item $PID_FILE -Force
 }
 
+# Load .env if present
+if (Test-Path 'C:\AllamlSAT\.env') {
+    Get-Content 'C:\AllamlSAT\.env' | ForEach-Object {
+        if ($_ -match '^([A-Z_]+)=(.+)$') {
+            [System.Environment]::SetEnvironmentVariable($Matches[1], $Matches[2].Trim(), 'Process')
+        }
+    }
+    Write-Host "Loaded .env" -ForegroundColor Gray
+}
+
 # Run OCR + parse as a single background job
 $script = @"
 cd C:\AllamlSAT

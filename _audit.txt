@@ -1,0 +1,50 @@
+bbpt1_Math_5 [A]: The average number of trees per hectare in the park
+bbpt1_Math_5 [B]: The total number of trees in the park
+bbpt10_Math_15 [A]: 5
+bbpt10_Math_21 [A]: 2
+bbpt10_Math_21 [B]: 5
+bbpt10_Math_21 [C]: 6
+bbpt11_Math_16 [A]: 2
+bbpt11_Math_16 [D]: 4
+bbpt3_Math_7 [A]: 0
+bbpt3_Math_7 [B]: 4
+bbpt3_Math_14 [C]: 4
+bbpt3_Math_14 [D]: 9
+bbpt4_Math_1 [A]: 5
+bbpt4_Math_8 [D]: 3
+bbpt4_Math_10 [B]: 3
+bbpt4_Math_13 [A]: 1
+bbpt4_Math_13 [B]: 4
+bbpt4_Math_13 [C]: 9
+bbpt4_Math_19 [C]: 1
+bbpt4_Math_20 [A]: 6
+bbpt4_Math_20 [B]: 9
+bbpt4_Math_22 [C]: 1
+bbpt4_Math_22 [D]: 2
+bbpt4_RW_5 [B]: It personifies the trees to illustrate how they varied in ho
+bbpt5_RW_26 [B]: nee eee
+bbpt6_Math_9 [A]: 5
+bbpt6_Math_9 [B]: 7
+bbpt6_Math_9 [C]: 9
+bbpt6_Math_12 [A]: 1
+bbpt6_Math_12 [B]: 2
+bbpt6_Math_12 [C]: 3
+bbpt6_Math_12 [D]: 4
+bbpt6_RW_7 [A]: The trees used in the project may not be able to thrive in s
+bbpt7_Math_9 [C]: 1
+bbpt7_Math_9 [D]: 3
+bbpt7_Math_16 [C]: 6
+bbpt7_Math_19 [A]: 5
+bbpt7_Math_19 [C]: 6
+bbpt7_Math_26 [A]: 3
+bbpt7_Math_26 [B]: 2
+bbpt7_RW_27 [D]: The attendees of the 1927 Solvay Conference were among the p
+bbpt9_Math_3 [B]: eee es
+bbpt9_Math_8 [A]: 2
+bbpt9_Math_8 [B]: 4
+bbpt9_Math_8 [C]: 8
+bbpt9_Math_19 [B]: 0
+bbpt9_Math_19 [C]: 4
+bbpt9_RW_10 [A]: Participants who had been looking at the trees helped the ex
+bbpt9_RW_10 [C]: Participants who did not help the experimenter pick up the p
+total: 49

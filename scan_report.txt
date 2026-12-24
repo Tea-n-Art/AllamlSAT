@@ -1,0 +1,5 @@
+bbpt10_RW_20	RW	choice_A	Very short choice (truncated?)	choice A="is"
+bbpt11_Math_14	Math	choice_A	Very short choice (truncated?)	choice A="ax"
+bbpt2_Math_2	Math	choice_D	Very short choice (truncated?)	choice D="6a"
+bbpt5_RW_12	RW	passage	OCR artifacts	[See bar graph: Number of Lizard Species by Percent of Maximal Speed Used When P
+bbpt8_RW_15	RW	choice_D	Very short choice (truncated?)	choice D="is"

@@ -1,0 +1,15 @@
+bbpt1_Math_17
+text: In the given system of equations, t is a constant. If the system has no solution, what is the value of t?
+
+bbpt2_Math_1
+text: The solution to the given system of equations is (a, y). What is the value of y?
+
+bbpt2_Math_20
+text: Given the system of equations 48x − 72y = 30y + 24 and ry = 7 − 16z, where r is a constant, if the system has no solution, what is the value of r?
+
+bbpt2_Math_21
+text: V22—c _ V22—c2 + 39 In the given equation, c is a positive constant. Which of the following is one of the solutions to the given equation?
+
+bbpt3_Math_3
+text: What percentage of 300 is 75?
+

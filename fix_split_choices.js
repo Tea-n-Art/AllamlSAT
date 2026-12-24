@@ -16,6 +16,9 @@ if (fs.existsSync('.env')) {
 const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.error('Set GEMINI_API_KEY'); process.exit(1); }
 
+// Try 3.5-flash first, fall back to 3.1-flash-lite on 429
+let MODEL = 'gemini-3.5-flash';
+
 function callGemini(prompt) {
   return new Promise((resolve, reject) => {
     const body = JSON.stringify({
@@ -24,7 +27,7 @@ function callGemini(prompt) {
     });
     const req = https.request({
       hostname: 'generativelanguage.googleapis.com',
-      path: `/v1beta/models/gemini-3.1-flash-lite:generateContent?key=${encodeURIComponent(KEY)}`,
+      path: '/v1beta/models/' + MODEL + ':generateContent?key=' + encodeURIComponent(KEY),
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) }
     }, res => {
@@ -32,7 +35,7 @@ function callGemini(prompt) {
       res.on('end', () => {
         try {
           const j = JSON.parse(d);
-          if (res.statusCode !== 200) { reject(new Error('HTTP ' + res.statusCode + ': ' + d.slice(0,100))); return; }
+          if (res.statusCode !== 200) { reject(new Error('HTTP ' + res.statusCode + ': ' + d.slice(0,200))); return; }
           resolve(j.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || '');
         } catch(e) { reject(e); }
       });
@@ -44,22 +47,26 @@ function callGemini(prompt) {
 
 function needsChoiceFix(q) {
   if (q.choicesFixed) return false; // already done
-  if (!q.explanation) return false;
-  if (!q.choices || Object.keys(q.choices).length < 4) return false;
-  return /split.*OCR|OCR.*split|Choice.*fragment|fragment.*Choice|truncated.*OCR|OCR.*truncated|split across|split by OCR|garbled.*choice|choice.*garbled/i.test(q.explanation);
+  if (q.spr) return false;          // SPR questions have no A-D choices
+  const keys = Object.keys(q.choices || {});
+  // Fix if fewer than 4 choices (OCR column split) OR explanation mentions split
+  if (keys.length > 0 && keys.length < 4) return true;
+  if (keys.length === 4 && q.explanation &&
+    /split.*OCR|OCR.*split|Choice.*fragment|fragment.*Choice|truncated.*OCR|OCR.*truncated|split across|split by OCR|garbled.*choice|choice.*garbled/i.test(q.explanation)) return true;
+  return false;
 }
 
 async function fixChoices(q) {
-  const prompt = `This is a Digital SAT question. The answer choices were garbled by OCR and split incorrectly across A/B/C/D.
+  const keys = Object.keys(q.choices || {});
+  const prompt = `This is an official Digital SAT question. The answer choices were cut off by OCR — only ${keys.length} of 4 choices were captured. Reconstruct all 4 correct answer choices (A, B, C, D).
 
-The explanation below describes what the CORRECT choices should be. Extract the 4 correct answer choices from the explanation.
+Question: ${q.text.slice(0, 400)}
+${q.passage ? 'Passage context: ' + q.passage.slice(0, 300) : ''}
+Partial choices captured by OCR: ${JSON.stringify(q.choices)}
+Correct answer: ${q.answer || 'unknown'}
+${q.explanation ? 'Explanation hint: ' + q.explanation.slice(0, 500) : ''}
 
-Question: ${q.text.slice(0, 300)}
-Current garbled choices: ${JSON.stringify(q.choices)}
-Correct answer: ${q.answer}
-Explanation: ${q.explanation.slice(0, 800)}
-
-Return ONLY a JSON object with the 4 correct choices:
+Return ONLY a JSON object with all 4 correct choices, no markdown:
 {"A": "full choice text", "B": "full choice text", "C": "full choice text", "D": "full choice text"}`;
 
   const reply = await callGemini(prompt);
@@ -99,12 +106,15 @@ async function main() {
         console.log('SKIP (no valid JSON)');
       }
       if ((i+1) % 10 === 0) fs.writeFileSync('question_bank.json', JSON.stringify(qb, null, 2));
-      await new Promise(r => setTimeout(r, 4000));
+      await new Promise(r => setTimeout(r, 5000)); // 5s = 12 req/min, under 15/min limit
     } catch(e) {
       if (e.message.includes('429')) {
-        console.log('RATE LIMIT - waiting 65s...');
-        await new Promise(r => setTimeout(r, 65000));
-        i--;
+        // Switch model on rate limit
+        const other = MODEL === 'gemini-3.5-flash' ? 'gemini-3.1-flash-lite' : 'gemini-3.5-flash';
+        console.log('RATE LIMIT on ' + MODEL + ' - switching to ' + other + ', waiting 30s...');
+        MODEL = other;
+        await new Promise(r => setTimeout(r, 30000));
+        i--; // retry same question
       } else {
         console.log('ERROR:', e.message.slice(0,60));
         errors++;

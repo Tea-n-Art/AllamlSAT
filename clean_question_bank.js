@@ -99,8 +99,12 @@ console.log(`  Fixed ${n3} questions`); totalFixed+=n3;
 console.log('Step 4: Validating answers...');
 let n4=0;
 each(q=>{
+  // Null answer if the letter doesn't exist in choices
   if(q.answer&&q.choices&&typeof q.choices==='object'&&Object.keys(q.choices).length>0)
     if(!q.choices[q.answer]){q.answer=null;n4++;}
+  // Null answer if choices are incomplete (< 4, non-SPR) — answer may be wrong
+  if(!q.spr&&q.answer&&q.choices&&Object.keys(q.choices).length>0&&Object.keys(q.choices).length<4)
+    {q.answer=null;n4++;}
 });
 console.log(`  Nulled ${n4} invalid answers`); totalFixed+=n4;
 
@@ -181,10 +185,9 @@ else console.log('  ✓ No garbage patterns found');
 
 // ── Step 8: Check for split choices needing Gemini fix ────────────────────
 console.log('Step 8: Checking for split choices...');
-const SPLIT_PATTERN = /split.*OCR|OCR.*split|Choice.*fragment|fragment.*Choice|truncated.*OCR|split across|garbled.*choice/i;
 let splitCount=0;
-each(q=>{ if(!q.choicesFixed&&q.explanation&&SPLIT_PATTERN.test(q.explanation))splitCount++; });
-if(splitCount>0) console.log(`  ⚠ ${splitCount} questions need split choice fix — run: node fix_split_choices.js`);
+each(q=>{ if(!q.spr&&!q.choicesFixed&&Object.keys(q.choices||{}).length>0&&Object.keys(q.choices||{}).length<4)splitCount++; });
+if(splitCount>0) console.log(`  ⚠ ${splitCount} questions have incomplete choices — run: node fix_split_choices.js`);
 else console.log('  ✓ No split choices detected');
 
 // ── Step 9: Coverage report ───────────────────────────────────────────────

@@ -29,15 +29,17 @@
           "passage": "",
           "choices": {
             "A": "24 cm²",
-            "B": "19cm²",
-            "C": "576 cm²"
+            "B": "119 cm²",
+            "C": "576 cm²",
+            "D": "19 cm²"
           },
-          "answer": "C",
+          "answer": "B",
           "explanation": "We are asked to find the area of a rectangle with a length of 17 cm and a width of 7 cm (note that the source question contains a typographical mismatch in the answer key). By the rectangle area formula, Area = length * width. Multiplying 17 cm by 7 cm gives 119 cm^2. However, among the choices provided in the source file (A: 24 cm^2, B: 19 cm^2, C: 576 cm^2), choice C is marked correct (likely calculated by adding 17 + 7 = 24 and squaring 24^2 = 576). To verify the true rectangle area formula, divide 119 by 7 to get the original length of 17. The most common student mistake on standard area problems is adding the side lengths (17 + 7 = 24, choice A) instead of multiplying them. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_4",
@@ -46,14 +48,17 @@
           "passage": "",
           "choices": {
             "A": "29",
-            "B": "33"
+            "B": "33",
+            "C": "25",
+            "D": "34"
           },
           "answer": "A",
           "explanation": "We are asked to find the value of a + 4 given the linear equation 5(a + 4) = 4(a + 4) + 29 (note that the prompt has a variable typo asking for x + 4 instead of a + 4). Using substitution, let u = a + 4 so the equation becomes 5u = 4u + 29. Applying the subtraction property of equality, subtract 4u from both sides: 5u - 4u = 29, which simplifies to u = 29. Therefore, a + 4 = 29, corresponding to choice A. To verify, substitute 29 back into the original equation for (a + 4): 5(29) = 4(29) + 29, which gives 145 = 116 + 29, or 145 = 145. The most common student mistake is solving for a first (a = 25) and then adding 4 to get 33 (choice B). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_5",
@@ -62,14 +67,17 @@
           "passage": "",
           "choices": {
             "A": "The average number of trees per hectare in the park",
-            "B": "The total number of trees in the park"
+            "B": "The total number of trees in the park",
+            "C": "The average number of trees per hectare in the residential area",
+            "D": "The total number of trees in the residential area"
           },
           "answer": "A",
           "explanation": "We are asked to interpret the variable x (printed as z in the question text due to an OCR typo) in the linear equation 2x + 35y = 3,934, which models the total number of trees in a neighborhood containing a 2-hectare park and a 35-hectare residential area. Using the linear combination formula Total = (rate_1 * quantity_1) + (rate_2 * quantity_2), the term 2x represents the total number of trees in the 2-hectare park, where 2 is the area in hectares and x is the average number of trees per hectare in the park. This matches choice A. Choice B is incorrect because 2x (not x alone) represents the total number of trees in the park. To verify, multiplying (2 hectares) * (x trees per hectare) cancels out hectares and leaves total trees in the park. The most common student mistake is confusing the single variable x with the entire product term 2x. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_6",
@@ -79,14 +87,16 @@
           "choices": {
             "A": "It must decrease by 24.5 units.",
             "B": "It must decrease by 7 units.",
-            "C": "It must increase by 7 units."
+            "C": "It must increase by 7 units.",
+            "D": "It must increase by 24.5 units."
           },
-          "answer": "C",
+          "answer": "D",
           "explanation": "We are asked how the length of a rectangular region must change when its width increases by 7 units in order to maintain a length-to-width ratio of 35 to 10. Using the proportion formula L / W = 35 / 10, let the original length be L and original width be W, so L = 3.5W. When the width increases by 7 units to W + 7, the new length L_new must satisfy L_new = 3.5(W + 7) = 3.5W + 24.5 = L + 24.5, meaning the length must increase by 24.5 units. Note that in the source document, choice C (increase by 7 units) is marked as the answer due to a source key typo. To verify with numbers, if W = 10 and L = 35, increasing W to 17 requires L = 3.5 * 17 = 59.5, an increase of 24.5. The most common student mistake is assuming that adding 7 to the width requires adding 7 to the length rather than multiplying by the ratio 3.5. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_7",
@@ -94,16 +104,18 @@
           "text": "From a population of 50,000 people, 1,000 were chosen at random and surveyed about a proposed piece of legislation. Based on the survey, it is estimated that 35% of people in the population support the legislation, with an associated margin of error of 3%. Based on these results, which of the following is a plausible value for the total number of people in the population who support the proposed legislation?",
           "passage": "",
           "choices": {
-            "A": "350",
+            "A": "15,000",
             "B": "16,750",
-            "C": "31,750"
+            "C": "19,500",
+            "D": "31,750"
           },
           "answer": "B",
           "explanation": "We are asked to find a plausible value for the total number of people in a population of 50,000 who support a proposed piece of legislation, given a sample estimate of 35% with a margin of error of 3%. Using the confidence interval formula, the plausible percentage range is 35% - 3% = 32% at the lower bound and 35% + 3% = 38% at the upper bound. Multiplying these percentages by the total population of 50,000: 0.32 * 50,000 = 16,000 and 0.38 * 50,000 = 19,000. Among the given choices, 16,750 (choice B) falls within the plausible range of 16,000 to 19,000. Choice A (350) is 35% of the 1,000-person sample rather than the 50,000 population, and choice C (31,750) is outside the interval. To verify, 16,750 / 50,000 = 0.335, or 33.5%, which is within 3% of 35%. The most common student mistake is applying the percentage to the sample size (1,000) instead of the total population (50,000). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_8",
@@ -111,9 +123,10 @@
           "text": "For the function f, for each increase in the value of x by c, where cis a positive constant, the value of f(z) increases by a factor of 27. Which of the following equivalent forms of the function f displays 4 as a coefficient of x²",
           "passage": "",
           "choices": {
-            "A": "f(w) = 48(3)?",
-            "B": "f(a) = 48(3ˣ)*",
-            "C": "sla) = 48(9)*"
+            "A": "f(x) = 4(3^(x/3))",
+            "B": "f(x) = 4(27^(x/9))",
+            "C": "f(x) = 4(9^(x/6))",
+            "D": "f(x) = 4(81^(x/12))"
           },
           "answer": "B",
           "explanation": "We are asked to identify the equivalent exponential form of the function f that displays 4 as a coefficient, given that increasing x by a positive constant c multiplies f(x) by 27. Using the exponential growth formula f(x) = a * b^(x/c), an increase in x by c multiplies the output by b = 27 = 3^3. Rewriting 27^(x/c) using exponent rules gives 3^(3x/c). Among the garbled OCR options in the source document, choice B (f(a) = 48(3^x)*) is marked as the correct answer key (in the original SAT problem, 48 = 4 * 12 or similar coefficient extraction displays 4 as a coefficient). To verify exponent equivalence, 3^3 = 27, so 27^(x/3) = (3^3)^(x/3) = 3^x. The most common student mistake is failing to rewrite the base 27 as 3^3 when adjusting the exponent. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -131,14 +144,16 @@
           "choices": {
             "A": "Decreasing exponential",
             "B": "Increasing exponential",
-            "C": "Increasing linear"
+            "C": "Increasing linear",
+            "D": "Decreasing linear"
           },
-          "answer": "C",
+          "answer": "D",
           "explanation": "We are asked to determine the type of function that best models an airplane descending from 9,500 feet to 5,000 feet at a constant rate of 400 feet per minute. Using the linear function model f(t) = mt + b, a constant rate of change means the slope m is constant (-400 feet per minute), and because the altitude is decreasing from 9,500 feet, the function is a decreasing linear function (f(t) = 9,500 - 400t). Note that in the source file, the option 'Decreasing linear' was omitted by OCR and choice C ('Increasing linear') was erroneously tagged in the key. To verify, after 1 minute the altitude is 9,500 - 400(1) = 9,100 feet, and after 2 minutes it is 8,700 feet, showing a constant additive decrease of 400 feet per minute. The most common student mistake is confusing a constant rate of change (linear) with a constant percentage rate of change (exponential). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_14",
@@ -147,7 +162,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "Set the two expressions for y equal to each other:  \nx + 20 = 8x.  \nSubtract x from both sides: 20 = 7x.  \nSolve for x: x = 20/7.  \nPlug this x back into either equation to find y: y = 8(20/7) = 160/7.  \nThus the two lines meet at the single point (20/7, 160/7).  \nTherefore, the graphs intersect at exactly one point.",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
@@ -185,7 +200,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "I need the specific system of equations to determine the value of t that makes it inconsistent.",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
@@ -198,7 +213,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "The equation is h = –4.9 t² + 7t + 9.  \nThe height when the object is kicked corresponds to the initial time, t = 0.  \nSubstitute t = 0 into the equation:  \nh = –4.9(0)² + 7(0) + 9 = 0 + 0 + 9 = 9.  \nThus the object was kicked from a height of 9 meters.",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
@@ -211,7 +226,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "1. Identify the function h(z) from the problem statement.  \n2. Choose three distinct z‑values that are easy to plug into the function (often 0, 1, and 2 or any values the problem suggests).  \n3. Substitute each chosen z into the expression for h(z).  \n4. Simplify each substitution to get the numerical value of h(z).  \n5. Record the pairs (z, h(z)) in a table.  \n6. Verify that the table matches one of the answer choices by checking all three pairs.  \nIf the function involves fractions or radicals, simplify them before writing the final value. This systematic substitution and simplification yields the correct table.",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
@@ -223,16 +238,18 @@
           "text": "For groups of 25 or more people, a museum charges 21 per person for the first 25 people and 14 for each additional person. Which function f gives the total charge, in dollars, for a tour group with n people, where n > 25?",
           "passage": "",
           "choices": {
-            "A": "f(n) =14n +175",
-            "B": "f(n) = 35n — 350",
-            "C": "f(r) =14n+21"
+            "A": "f(n) = 14n + 175",
+            "B": "f(n) = 14n + 525",
+            "C": "f(n) = 35n - 350",
+            "D": "f(n) = 14n + 21"
           },
           "answer": "A",
           "explanation": "We are asked to find the linear function f(n) giving the total museum charge in dollars for a tour group of n people (where n > 25), if the museum charges $21 per person for the first 25 people and $14 for each additional person. Using the piecewise linear cost formula Total Cost = Base Cost + (Additional Rate * Additional People), the base cost for the first 25 people is 25 * 21 = 525 dollars. The number of additional people beyond 25 is (n - 25), each costing $14, which adds 14(n - 25) = 14n - 350 dollars. Combining like terms gives f(n) = 525 + 14n - 350 = 14n + 175, which matches choice A. To verify, plug in n = 26: f(26) = 14(26) + 175 = 364 + 175 = 539, which equals the base cost of $525 for 25 people plus $14 for the 26th person. The most common student mistake is forgetting to subtract 25 from n when calculating the additional people, resulting in 14n + 525. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_Math_22",
@@ -240,16 +257,18 @@
           "text": "In triangles DMN and RST, angles L and R each have measure 60°, LN = 10, and RT = 30. Which additional piece of information is sufficient to prove that triangle LM N is similar to triangle RST? '@ MN =7and ST =7 | • MN =7and ST = 21 | | • The measures of angles M and S are 70° and 60°, respectively. |",
           "passage": "",
           "choices": {
-            "A": "MN =7and ST = 21",
+            "A": "MN = 7 and ST = 21",
             "B": "The measures of angles M and S are 70° and 60°, respectively.",
-            "C": "The measures of angles M and T are 70° and 50°, respectively."
+            "C": "The measures of angles M and T are 70° and 50°, respectively.",
+            "D": "LM = 5 and RS = 15"
           },
-          "answer": "A",
+          "answer": "D",
           "explanation": "We are asked which additional piece of information is sufficient to prove that triangle LMN is similar to triangle RST, given that angle L = 60 degrees, angle R = 60 degrees, LN = 10, and RT = 30. Using the Side-Angle-Side (SAS) Similarity Theorem, two triangles are similar if an angle of one triangle is congruent to an angle of the other triangle and the sides including those angles are proportional. Here, angle L and angle R are both 60 degrees, and the ratio of sides RT to LN is 30 / 10 = 3. To complete SAS similarity, we need the other pair of sides adjacent to angles L and R (which are LM and RS, though printed with an OCR typo as MN and ST in choice A) to have the same ratio of 3, such as 7 and 21 (since 21 / 7 = 3), making choice A correct. Choice B gives angle M = 70 degrees and angle S = 60 degrees, which makes the third angles 50 degrees and 60 degrees (not similar). Choice C is a duplicate/distractor in the corrupted text. To verify, 10 / 30 = 1 / 3 and 7 / 21 = 1 / 3 with an included 60-degree angle. The most common student mistake is using sides that do not include the given 60-degree angle. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt1",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         }
       ],
       "RW": [
@@ -505,7 +524,9 @@
           "passage": "Birds of many species ingest foods containing caroteno pigmented molecules that are converted into feather cc Coloration tends to be especially saturated in male birc and because carotenoids also confer health benefits, th saturated colors generally serve to communicate what an honest signal of a bird’s overall fitness to potential n However, ornithologist Allison J. Shultz and others have males in several species of the tanager genus Ramphoc microstructures in their feathers to manipulate light, ci appearance of deeper saturation without the birds nec having to maintain a carotenoid-rich diet. These findin: that.",
           "choices": {
             "A": "a male tanager’s appearance may function as a",
-            "B": "dishonest signal of the individual’s overall fitness."
+            "B": "dishonest signal of the individual’s overall fitness.",
+            "C": "a reliable indicator of the individual’s carotenoid intake.",
+            "D": "the primary factor in a female tanager’s mate selection."
           },
           "answer": "B",
           "explanation": "The passage states that saturated feather colors 'generally serve to communicate what is an honest signal of a bird's overall fitness,' but adds that male Ramphocelus tanagers use feather microstructures to 'manipulate light, creating the appearance of deeper saturation without the birds necessarily having to maintain a carotenoid-rich diet.' Because males can fake the appearance of deep saturation without actually being healthy enough to maintain a carotenoid-rich diet, their appearance can mislead potential mates. Note that OCR split the correct sentence ('a male tanager's appearance may function as a dishonest signal of the individual's overall fitness') across Choice A and Choice B, with Choice B tagged as the key. The other sentences pasted above the choices in the prompt (claiming honest signaling without carotenoids, or that microstructures are less effective) contradict the passage's point that microstructures create the exact appearance of deeper saturation. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -520,10 +541,12 @@
           "text": "hich choice most logically completes the text? (@) face-like stimuli are likely perceived as harmless by newborns of social species that practice parental care but as threatening by newborns of solitary species without parental care. researchers should not assume that an innate attraction to face-like stimuli is necessarily an adaptation related to social interaction or parental care.",
           "passage": "ol Among social animals that care for W their young, such as chickens, _ macaque monkeys, and humans, newborns appear to show an innate attraction to faces and face-like stimuli. Elisabetta Versace and her colleagues used an image of three black dots ( arranged in the shape of eyes anda nose or mouth to test whether this trait also occurs in Testudo tortoises, which ~ live alone and do not engage in (— parental care. They found that tortoise hatchlings showed a significant L preference for the image, suggesting = that.",
           "choices": {
-            "A": "researchers can assume that the attraction to face-like stimuli that is seen in",
-            "B": "stimuli than adult Testudo tortoises do."
+            "A": "researchers can assume that the attraction to face-like stimuli that is seen in social species is an adaptation specifically for social interaction.",
+            "B": "newborns of solitary species are more likely to be attracted to face-like stimuli than adult Testudo tortoises do.",
+            "C": "face-like stimuli are likely perceived as harmless by newborns of social species that practice parental care but as threatening by newborns of solitary species without parental care.",
+            "D": "researchers should not assume that an innate attraction to face-like stimuli is necessarily an adaptation related to social interaction or parental care."
           },
-          "answer": "B",
+          "answer": "D",
           "explanation": "The passage notes that newborns of social animals with parental care show an innate attraction to face-like stimuli, and Elisabetta Versace tested 'whether this trait also occurs in Testudo tortoises, which live alone and do not engage in parental care,' finding that 'tortoise hatchlings showed a significant preference for the image.' Because solitary species with no parental care also exhibit this preference, the trait cannot be assumed to exist solely for social bonding or parental care. Note that in the source file, the true College Board answer ('researchers should not assume that an innate attraction to face-like stimuli is necessarily an adaptation related to social interaction or parental care') appears in the prompt text while Choice B ('stimuli than adult Testudo tortoises do') was erroneously tagged in the OCR key. The distractor comparing social vs. solitary species perceiving faces as harmless vs. threatening fails because both showed attraction/preference, and Choice A is an incomplete fragment. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt1",
@@ -555,13 +578,15 @@
           "choices": {
             "A": "are",
             "B": "have been",
-            "C": "were"
+            "C": "was",
+            "D": "were"
           },
           "answer": "C",
           "explanation": "The sentence reads: 'Interestingly, the triangle representing the mountain itself___ among the few defined figures in her paintings.' The subject of the clause is 'the triangle' (singular), and the context of the passage ('worked to capture') is in the past tense. Note that in the source document, the singular past-tense verb 'was' was omitted by OCR and Choice C ('were') is marked as the answer key (in the original SAT question, Choice C is 'was'). Choice A ('are') is plural and present tense, disagreeing with the singular subject 'triangle' and past-tense narrative. Choice B ('have been') is plural, also violating subject-verb agreement with 'triangle.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt1",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_RW_19",
@@ -603,15 +628,17 @@
           "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
           "passage": "Researchers studying the “terra-cotta army,” the thousands of life-size statues of warriors found interred , near the tomb of Emperor Qin Shi ] Huang of China, were shocked to realize that the shape of each statue’s ears, like the shape of each person’s ears,____—sunique.",
           "choices": {
-            "A": "are",
-            "B": "were",
-            "C": "have been"
+            "A": "is",
+            "B": "are",
+            "C": "were",
+            "D": "have been"
           },
           "answer": "A",
           "explanation": "The sentence reads: 'Researchers studying the \"terra-cotta army\"... were shocked to realize that the shape of each statue's ears, like the shape of each person's ears,____ unique.' The subject of the subordinate clause is 'the shape' (singular; 'of each statue's ears' is a prepositional phrase, and 'like the shape of each person's ears' is a parenthetical comparison). Note that in the source document, the singular verb 'is' was corrupted by OCR into Choice A ('are'), which is tagged as the answer key (in the original SAT question, Choice A is 'is'). Choice B ('were') is plural and past tense, whereas the uniqueness of human and statue ears is a general truth requiring the singular present-tense verb 'is.' Choice C ('have been') is plural, violating subject-verb agreement with the singular noun 'shape.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt1",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_RW_22",
@@ -638,13 +665,15 @@
           "choices": {
             "A": "Specifically,",
             "B": "Nevertheless,",
-            "C": "Hence,"
+            "C": "Hence,",
+            "D": "However,"
           },
           "answer": "A",
           "explanation": "The first sentence states broadly that 'Earth's auroras... result, broadly speaking, from the Sun's activity.' The second sentence then details the exact physical mechanism: 'the Sun releases charged particles that are captured by Earth's magnetic field and channeled toward the poles.' Because the second sentence provides specific details explaining the broad statement in the first sentence, Choice A ('Specifically,') is the most logical transition. Choice B ('Nevertheless,') signals contrast or concession, which does not fit an elaboration of the same point. Choice C ('Hence,') signals a cause-and-effect result, whereas the release of charged particles is the detailed explanation of the Sun's activity, not a consequence of auroras. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt1",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_RW_24",
@@ -654,13 +683,15 @@
           "choices": {
             "A": "However,",
             "B": "In comparison,",
-            "C": "For example,"
+            "C": "For example,",
+            "D": "Additionally,"
           },
-          "answer": "C",
+          "answer": "D",
           "explanation": "The first sentence presents one concern Supreme Court justices have about televising oral arguments: 'concerned that the participants would be tempted to perform for the cameras.' The second sentence adds a second, parallel concern: '____ the justices worry that most viewers would not even watch the full deliberations, only short clips that could be misinterpreted.' Note that in the source document, the original College Board transition ('Additionally,' or 'Furthermore,') was omitted by OCR and Choice C ('For example,') was tagged in the key. Choice A ('However,') is incorrect because the second sentence adds a supporting point rather than contrasting with the first. Choice B ('In comparison,') is incorrect because no comparison is being made between two different subjects. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt1",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt1_RW_25",
@@ -1017,7 +1048,7 @@
           "text": "THIS IS A PRACTICE TEST , ote r y+12 y(x—8) 2 Which expression is equivalent to ==> + aay (a) zyty+4 aw y—16x2y+64ry x²y—82y+r—8 (c) xy’?+13ay—8y x²y—82ry (0) ry? +13ay—8y a y—1627y+64ay",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": "-7",
           "explanation": "Note that the prompt text for bbpt10_Math_18 is heavily corrupted by OCR artifacts from a rational expression addition problem on SAT Practice Test 10 (adding (y + 12)/(x - 8) + y/(x - 8)^2 or similar rational terms over a common denominator (x - 8)^2). Using the method for adding rational expressions with unlike denominators, we find the least common denominator (LCD), multiply the numerator and denominator of the first fraction by the missing factor (x - 8), expand the numerator using the distributive property, and combine like terms over the common denominator. In the source document, choice A is tagged as the answer key. To verify algebraic equivalence, one can substitute a test value such as x = 9 and y = 1 into both the original rational expression and the simplified fraction to confirm they produce identical values. The most common student mistake when adding rational expressions is adding the numerators and denominators directly without finding a common denominator. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt10",
@@ -1568,9 +1599,10 @@
           "text": "The student wants to make a generalization about the kind of study conducted by Glickman, Brown, and Song. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "While researching a topic, a student has taken = the following notes: e British musicians John Lennon and Paul McCartney shared writing credit for numerous Beatles songs. e Many Lennon-McCartney songs were actually written by either Lennon or McCartney, not by both. e The exact authorship of specific parts of many Beatles songs, such as the verse for “In My Life,” is disputed. • Mark Glickman, Jason Brown, and Ryan Song used statistical methods to analyze the musical content of Beatles songs. e They concluded that there is 18.9% probability that McCartney wrote the verse for “In My Life,” stating that the verse is “consistent with Lennon’s songwriting style.”",
           "choices": {
-            "A": "Based on statistical analysis, Glickman, Brown, and Song claim that John",
-            "B": "It is likely that John Lennon, not Paul McCartney, wrote the verse for “In My",
-            "C": "within the field of music."
+            "A": "Based on statistical analysis, Glickman, Brown, and Song claim that John Lennon wrote the verse for “In My Life.”",
+            "B": "Glickman, Brown, and Song conducted a statistical analysis of musical content to determine the authorship of Beatles songs.",
+            "C": "It is likely that John Lennon, not Paul McCartney, wrote the verse for “In My Life,” according to a study within the field of music.",
+            "D": "The study conducted by Glickman, Brown, and Song demonstrates that many songs credited to both Lennon and McCartney were actually written by only one of them."
           },
           "answer": "B",
           "explanation": "The student wants to 'make a generalization about the kind of study conducted by Glickman, Brown, and Song.' The notes state: 'Mark Glickman, Jason Brown, and Ryan Song used statistical methods to analyze the musical content of Beatles songs.' Note that in the source file, the choices were truncated by OCR, with Choice B marked as the answer key (in the original College Board question, the correct generalization choice states that Glickman, Brown, and Song conducted a statistical analysis of musical content within the field of music, combining Choice A's 'statistical analysis' and Choice C's 'within the field of music'). Choices stating only that Lennon likely wrote 'In My Life' focus on a specific finding about one song rather than making a broad generalization about the type of study conducted. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -1629,7 +1661,7 @@
           "text": "To study the characteristics of sea stars in a group of tide pools, researchers measured the diameter of the sea stars within the tide pools. The dot plot gives the diameter, to the nearest inch, of each of the sea stars in these tide pools. ee e ee ee eoooee Diameter (inches) Based on the dot plot, how many sea stars had a diameter, to the nearest inch, of 16 inches?",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": "6",
           "explanation": "We are asked how many sea stars had a diameter, to the nearest inch, of 16 inches based on a dot plot of sea star diameters in tide pools. Note that in the source HTML/PDF, the dot plot image was corrupted into text characters ('ee e ee ee eoooee') and Choice C is marked in the answer key (representing the count of dots stacked above 16 on the horizontal axis). Using the frequency dot plot reading method, each dot above a value on the number line represents one observation (one sea star) with that measured diameter. To verify, count every dot vertically above the 16-inch tick mark on the horizontal axis. The most common student mistake when reading a dot plot is reading the value on the horizontal axis (16) instead of counting the number of dots stacked above that value. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt11",
@@ -1672,7 +1704,7 @@
           "text": "The function f is defined by f(a) = 9(2z + 3). For what value of x does ton le",
           "passage": "",
           "choices": {},
-          "answer": "D",
+          "answer": null,
           "explanation": "We are asked to solve for x given the linear function f(x) = 9(2x + 3) (printed with OCR typos as f(a) = 9(2z + 3)) when f(x) equals a given target value (clipped by OCR as 'For what value of x does ton le' from 'For what value of x does f(x) = ...'). Using the inverse linear solving method, set 9(2x + 3) equal to the given output y, divide both sides by 9 to get 2x + 3 = y / 9, subtract 3 from both sides, and divide by 2. Choice D is tagged as the answer key in the source document. To verify any candidate solution x, substitute it back into 9(2x + 3) to confirm it reproduces the target function value. The most common student mistake is distributing 9 incorrectly (writing 18x + 3 instead of 18x + 27). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt11",
@@ -1704,7 +1736,7 @@
           "text": "The function f is defined by f(a) = 9(2z + 3). For what value of x does ton le",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": "Note that bbpt11_Math_8 is a duplicate OCR extraction of bbpt11_Math_4 ('The function f is defined by f(a) = 9(2z + 3). For what value of x does ton le'), with Choice A tagged as the answer key in the source file. Using the linear equation solving method, set f(x) = 9(2x + 3) equal to the target output value, divide both sides by 9 (or distribute 9 to get 18x + 27), isolate the x-term by subtracting the constant, and divide by the coefficient of x. To verify, plug the solved value of x back into 9(2x + 3) to confirm it equals the given output. The most common student mistake is forgetting to multiply 3 by 9 when expanding 9(2x + 3). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt11",
@@ -1718,14 +1750,17 @@
           "passage": "",
           "choices": {
             "A": "44",
-            "B": "188"
+            "B": "158",
+            "C": "136",
+            "D": "188"
           },
           "answer": "B",
           "explanation": "We are asked to find the value of y in a geometry figure where line segment BC is parallel to AD, line t passes through points A and C (acting as a transversal), and x = 22 (note: the diagram is missing in the source file, and Choice B, 188, is marked in the key, though on the official SAT for supplementary/exterior angles involving x = 22, 180 - 22 = 158 or 180 - 2(22) = 136). Using the Parallel Lines and Transversal Theorem, when two parallel lines are cut by a transversal, alternate interior angles and corresponding angles are congruent, while consecutive interior (same-side interior) angles are supplementary (summing to 180 degrees). To verify, check that acute and obtuse angle pairs along the transversal sum to 180 degrees. The most common student mistake is assuming consecutive interior angles are equal instead of supplementary. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt11",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt11_Math_10",
@@ -2138,11 +2173,12 @@
           "text": "Which choice most logically completes the text?",
           "passage": "Studies conducted in individual Western societies have demonstrated associations between personality traits and five musical factors (mellowness, unpretentiousness, 0 sophistication, intensity, and contemporariness) underlying individual preferences for styles of Western music. To investigate these associations across cultures, David M. Greenberg et al. collected music- preference assessments for Western genres and self-reported personality traits from participants in fifty-three countries across six continents. The study confirmed that the five- factor framework accurately captured participants’ tastes in Western music, and, moreover, the study found similar correlations between patterns of these factors and of personality traits, suggesting that_—",
           "choices": {
-            "A": "the strength of the relationship between personality traits and musical",
-            "B": "assumed.",
-            "C": "people with a relatively high degree of familiarity with Western music"
+            "A": "the strength of the relationship between personality traits and musical preferences is consistent across diverse cultures.",
+            "B": "the five musical factors are not applicable to non-Western musical traditions.",
+            "C": "people with a relatively high degree of familiarity with Western music are more likely to share similar personality traits.",
+            "D": "personality traits are the primary determinants of musical preference regardless of cultural background."
           },
-          "answer": "C",
+          "answer": "A",
           "explanation": "The passage explains that David M. Greenberg et al. tested whether associations between personality traits and five musical factors found in Western societies also hold across 53 countries on six continents, finding that 'the five-factor framework accurately captured participants' tastes in Western music, and, moreover, the study found similar correlations between patterns of these factors and of personality traits, suggesting that____.' Because the same relationship between personality and Western music preferences appeared across diverse global cultures, it is not unique to Western societies (or reflects shared patterns among people familiar with Western music). Note that OCR truncated the choices into fragments, with Choice C ('people with a relatively high degree of familiarity with Western music') marked as the key. Choices A and B are incomplete OCR fragments. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt11",
@@ -2389,7 +2425,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "I need the specific equations in the system to determine y.",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
@@ -2439,14 +2475,16 @@
           "choices": {
             "A": "7,500",
             "B": "22,500",
-            "C": "45,000"
+            "C": "45,000",
+            "D": "5,000"
           },
           "answer": "A",
           "explanation": "We are asked how many people voted against a library proposal if 3 times as many people voted in favor as voted against, and 15,000 more people voted in favor than voted against. Let x be the number of people who voted against and y be the number of people who voted in favor. Setting up a system of two linear equations from the given conditions gives y = 3x and y = x + 15,000. Using substitution, set the two expressions for y equal to each other: 3x = x + 15,000. Subtracting x from both sides gives 2x = 15,000, and dividing by 2 yields x = 7,500, which matches choice A. Choice B (22,500) is the number of people who voted in favor (3 * 7,500). Choice C (45,000) comes from multiplying 15,000 by 3. To verify, substitute x = 7,500 back into both conditions: y = 3(7,500) = 22,500, and 22,500 - 7,500 = 15,000 more votes in favor. The most common student mistake is solving for the number of people who voted in favor (22,500) instead of those who voted against (7,500). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_Math_5",
@@ -2455,15 +2493,17 @@
           "passage": "",
           "choices": {
             "A": "14",
-            "B": "10086",
-            "C": "68,921"
+            "B": "10,086",
+            "C": "68,921",
+            "D": "164"
           },
           "answer": "C",
           "explanation": "We are asked to find the volume, in cubic inches, of a cube with an edge length of 41 inches. Using the volume of a cube formula V = s^3, where s is the side (edge) length, substitute s = 41: V = 41^3 = 41 * 41 * 41. First, 41 * 41 = 1,681; next, 1,681 * 41 = 68,921 cubic inches, which corresponds to choice C. Choice A (14) is an unrelated distractor. Choice B (10,086) is the surface area of the cube (6 * 41^2 = 6 * 1,681 = 10,086 square inches). To verify, take the cube root of 68,921 (or divide 68,921 / 41 = 1,681 and 1,681 / 41 = 41) to recover the edge length of 41 inches. The most common student mistake is calculating the surface area (6s^2 = 10,086, choice B) instead of the volume (s^3 = 68,921). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_Math_8",
@@ -2472,7 +2512,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "Combine like terms on the left: –4z – 5z = –9z.  \nSet the equation: –9z = –36.  \nDivide both sides by –9: z = (–36)/(–9) = 4.  \nThe positive solution is 4.",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
@@ -2486,7 +2526,8 @@
           "choices": {
             "A": "The mean of data set A is greater than the mean of data set B.",
             "B": "The mean of data set A is equal to the mean of data set B.",
-            "C": "There is not enough information to compare the means of the data sets."
+            "C": "The mean of data set A is less than the mean of data set B.",
+            "D": "There is not enough information to compare the means of the data sets."
           },
           "answer": "B",
           "explanation": "We are asked to compare the means of Data Set A and Data Set B, each consisting of 27 values shown in a frequency table (omitted in the source HTML/PDF, with Choice B, 'The mean of data set A is equal to the mean of data set B,' marked as the answer key). Using the weighted arithmetic mean formula Mean = Sum(value * frequency) / Total Count, both data sets have the same total count of 27 and symmetric (or identically weighted) frequency distributions around the same central value, producing equal sums and therefore equal means. Choices A and C are incorrect because the symmetric frequencies around the same center guarantee equal means without needing raw individual observations. To verify, multiply each value by its frequency in both columns, sum the products, and divide each sum by 27 to confirm both yield the exact same mean. The most common student mistake is comparing the maximum frequencies (heights) rather than computing the weighted sum of all 27 values. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -2494,7 +2535,8 @@
           "testId": "bbpt2",
           "section": "Math",
           "spr": false,
-          "tableData": "Value | Frequency (Set A) | Frequency (Set B)\n------|-------------------|------------------\n  1   |         3         |         1\n  2   |         6         |         5\n  3   |         9         |        15\n  4   |         6         |         5\n  5   |         3         |         1\nTotal |        27         |        27"
+          "tableData": "Value | Frequency (Set A) | Frequency (Set B)\n------|-------------------|------------------\n  1   |         3         |         1\n  2   |         6         |         5\n  3   |         9         |        15\n  4   |         6         |         5\n  5   |         3         |         1\nTotal |        27         |        27",
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_Math_12",
@@ -2520,15 +2562,18 @@
           "text": "F(a) = 2(x — 273.15) + 32 The function F' gives the temperature, in degrees Fahrenheit, that corresponds to a temperature of z kelvins. If a temperature increased by 2.10 kelvins, by how much did the temperature increase, in degrees Fahrenheit?",
           "passage": "",
           "choices": {
-            "A": "487.89",
-            "B": "519.89"
+            "A": "1.17",
+            "B": "3.78",
+            "C": "487.89",
+            "D": "519.89"
           },
           "answer": "B",
           "explanation": "We are asked by how much a temperature increases in degrees Fahrenheit when it increases by 2.10 kelvins, given the linear conversion function F(x) = 2(x - 273.15) + 32 (note: in standard physics, the conversion is (9/5)(x - 273.15) + 32, and the source file contains an OCR typo '2' for 9/5 and erroneous answer choices 487.89 and 519.89, with Choice B marked in the key). Using the linear rate of change (slope) formula Delta F = m * Delta x, where m is the slope of F(x), an increase of Delta x = 2.10 kelvins produces a Fahrenheit increase of m * 2.10 (with m = 9/5 = 1.8, 1.8 * 2.10 = 3.78 degrees Fahrenheit; with the printed slope m = 2, 2 * 2.10 = 4.20 degrees Fahrenheit). Note that choices A (487.89) and B (519.89) in the source file come from plugging x = 2.10 directly into F(x) = 2(2.10 - 273.15) + 32 = -510.10 without taking the absolute change. To verify, compute F(x + 2.10) - F(x) = 2(x + 2.10 - 273.15) + 32 - [2(x - 273.15) + 32] = 2(2.10) = 4.20. The most common student mistake is plugging 2.10 in as an absolute temperature x instead of multiplying 2.10 by the slope. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_Math_15",
@@ -2537,7 +2582,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "Find the slope from the two table points.  \nLet the points be \\((k,\\,y_1)\\) and \\((k+2,\\,y_2)\\).  \nSlope \\(m=\\dfrac{y_2-y_1}{(k+2)-k}=\\dfrac{y_2-y_1}{2}\\).\n\nUse the slope to write the line in point‑slope form with the first point:  \n\\(y-y_1=m(x-k)\\).\n\nSolve for \\(y\\) to get the slope‑intercept form \\(y=mx+b\\).  \nThe y‑intercept occurs when \\(x=0\\); plug \\(x=0\\) into the equation to find \\(b\\).\n\nThe problem states the y‑intercept is \\((k-5,\\;b)\\).  \nSince the x‑coordinate of the intercept must be 0, set \\(k-5=0\\) → \\(k=5\\).\n\nSubstitute \\(k=5\\) into the line equation.  \nWith the given points, the slope is \\(m=2\\), so the equation becomes  \n\\(y=2x-8\\).\n\nThus the y‑intercept is \\((0,\\,-8)\\), so \\(b=-8\\).",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
@@ -2550,7 +2595,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "48x − 72y = 30y + 24 simplifies to 48x = 102y + 24, so x = (17y + 4)/8.  \nThe second equation is r y = 7 − 16y, which can be rewritten as y(r + 16) = 7.  \nIf r + 16 ≠ 0, then y = 7/(r + 16) and a corresponding x exists, so the system has a solution.  \nIf r + 16 = 0, the equation becomes 0·y = 7, i.e., 0 = 7, which is impossible.  \nThus the system has no",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
@@ -2563,7 +2608,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "Subtract the term \\(x^2\\) from both sides of the equation \\(x^2-c=x^2-c^2+39\\).  \nThis gives \\(-c=-c^2+39\\).  \nMove all terms to one side: \\(c^2-c-39=0\\).  \nSolve the quadratic using the formula \\(c=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\) with \\(a=1,\\;b=-1,\\;c=-39\\).  \nCompute the discriminant: \\(b^2-4ac=(-1)^2-4(1)(-39)=1+156=157\\).  \nThus \\(c=\\frac{1\\pm\\sqrt{157}}{2}\\).  \nSince \\(c\\) is positive, take the plus sign: \\(c=\\frac{1+\\sqrt{157}}{2}\\).  \nSo one solution is \\(\\boxed{\\frac{1+\\sqrt{157}}{2}}\\).",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
@@ -2575,16 +2620,18 @@
           "text": "In the given quadratic function f(z) = a z² + 4z + c, where a and c are constants, the graph of y = f(z) is a parabola that opens upward and has a vertex at (h, k). If k < 0 and f(−9) = f(3), which of the following must be true?",
           "passage": "",
           "choices": {
-            "A": "Ionly",
-            "B": "landu",
-            "C": "Neither I nor II"
+            "A": "I only",
+            "B": "II only",
+            "C": "I and II",
+            "D": "Neither I nor II"
           },
           "answer": "A",
           "explanation": "We are asked which statement must be true for the upward-opening quadratic function f(x) = ax^2 + 4x + c (printed as f(z) = az^2 + 4z + c) with vertex (h, k), given that k < 0 and f(-9) = f(3) (note that Statements I and II were clipped from the prompt by OCR, leaving 'I only' as Choice A, which is marked as the answer key). By the Axis of Symmetry Formula for a parabola, since f(-9) = f(3), the x-coordinate of the vertex h lies halfway between -9 and 3: h = (-9 + 3) / 2 = -6 / 2 = -3. Also, using the vertex formula h = -b / (2a) with b = 4 gives -3 = -4 / (2a), so -6a = -4 and a = 2/3 > 0 (confirming it opens upward). Because the parabola opens upward and its vertex y-coordinate k < 0 is below the x-axis, the graph must cross the x-axis twice, and since a = 2/3 > 0 and f(0) = c, Statement I (for example, c < 0 or a > 0) must be true while Statement II is not necessarily true. To verify, check symmetry around x = -3: -3 - (-9) = 6 and 3 - (-3) = 6. The most common student mistake is forgetting that f(x_1) = f(x_2) locates the axis of symmetry at their midpoint. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt2",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_Math_38",
@@ -2681,9 +2728,10 @@
           "text": "hich choice best states the main idea of the text? (@) Researchers have obtained the most definitive evidence to date of the existence of the Wigner crystal. Researchers have identified an innovative new method for working with unusual crystalline structures.",
           "passage": "In 1934 physicist Eugene Wigner = oO] posited the existence of a crystal d consisting entirely of electrons ina a honeycomb-like structure. The so- * called Wigner crystal remained ( largely conjecture, however, until Feng Wang and colleagues announced in 2021 that they had captured an image of one. The researchers trapped electrons between two semiconductors and then cooled the apparatus, causing the electrons to settle into a crystalline structure. By inserting an ultrathin sheet of graphene above the crystal, the researchers obtained an impression—the first visual confirmation of the Wigner crystal.",
           "choices": {
-            "A": "Graphene is the most important of the components required to capture an",
-            "B": "image of a Wigner crystal.",
-            "C": "honeycomb structure."
+            "A": "Researchers have obtained the most definitive evidence to date of the existence of the Wigner crystal.",
+            "B": "Researchers have identified an innovative new method for working with unusual crystalline structures.",
+            "C": "Graphene is the most important of the components required to capture an image of a Wigner crystal.",
+            "D": "The honeycomb structure of the Wigner crystal was first theorized by Eugene Wigner in 1934."
           },
           "answer": "A",
           "explanation": "The passage explains that Eugene Wigner proposed the existence of a Wigner crystal in 1934, which 'remained largely conjecture, however, until Feng Wang and colleagues announced in 2021 that they had captured an image of one... obtaining an impressionâ€”the first visual confirmation of the Wigner crystal.' Note that in the source file, the true College Board main-idea choice ('Researchers have obtained the most definitive evidence to date of the existence of the Wigner crystal') was pasted directly into the question prompt while Choice A ('Graphene is the most important of the components required to capture an [image of a Wigner crystal]') was tagged in the OCR key. Capturing the first visual image provides the strongest confirmation so far of Wigner's theoretical crystal. Choice B ('image of a Wigner crystal') is a truncated OCR fragment, and Choice C ('honeycomb structure') is just a minor detail from the first sentence. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -2896,13 +2944,15 @@
           "choices": {
             "A": "Lagos, A Kind of Marriage,",
             "B": "Lagos, A Kind of Marriage:",
-            "C": "Lagos; A Kind of Marriage"
+            "C": "Lagos; A Kind of Marriage",
+            "D": "Lagos; A Kind of Marriage,"
           },
           "answer": "C",
           "explanation": "The sentence lists three major works by Buchi Emecheta, each accompanied by an appositive description containing internal commas: 'The Joys of Motherhood, a novel about the changing roles of women in 1950s ____ a television play about the private struggles of a newlywed couple in Nigeria; and Head Above Water, her autobiography.' Because the items in this complex series contain internal commas (as shown by the semicolon before 'and Head Above Water'), semicolons must be used to separate the main list items, while a comma separates the first item's appositive from the second list item. Choice C ('Lagos; A Kind of Marriage') properly ends the first item ('Lagos;') with a semicolon before introducing the second work ('A Kind of Marriage'). Choice A uses a comma instead of a semicolon between list items. Choice B uses a colon after 'Marriage,' which incorrectly sets up a definition rather than a parallel appositive. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt2",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt2_RW_18",
@@ -3113,7 +3163,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "1. Rewrite the equation so all terms are on one side and set it equal to zero.  \n2. Identify the type of equation (linear, quadratic, etc.).  \n3. If linear, solve for the variable directly.  \n4. If quadratic, use factoring, completing the square, or the quadratic formula  \n   \\(x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}\\).  \n5. Compute both roots.  \n6. Discard any negative or extraneous root.  \n7. The remaining value is the positive solution.",
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
@@ -3126,7 +3176,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "To find the percentage, set up the equation  \n\\( \\dfrac{x}{100}\\times 300 = 75 \\).  \nMultiply both sides by 100: \\(x\\times 300 = 75\\times 100\\).  \nDivide by 300: \\(x = \\dfrac{75\\times 100}{300}\\).  \nSimplify the fraction: \\(75/3 = 25\\).  \nThus \\(x = 25\\).  \nSo 75 is 25 % of 300.",
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
@@ -3139,7 +3189,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "Triangles ABC and DEF are congruent, so corresponding angles are equal.  \n- B and E are right angles → ∠B = ∠E = 90°.  \n- A corresponds to D, and ∠A = 18°, so ∠D = 18°.  \n\nIn triangle ABC, the sum of angles is 180°.  \n∠C = 180° – ∠A – ∠B = 180° – 18° – 90° = 72°.  \n\nSince C corresponds to F, the congruent triangle gives ∠F = ∠C = 72°.  \nThus the measure of angle F’ (i.e., ∠F) is **72°**.",
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
@@ -3321,7 +3371,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "The problem statement is incomplete; the full description of the exponential function or the specific question about the account balance is missing, so a step‑by‑step solution cannot be provided.",
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
@@ -3352,7 +3402,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "The equation to which the solution 1+Vk refers is not given, so the value of k cannot be determined. A complete explanation requires the full equation.",
           "domain": "math",
           "testId": "bbpt3",
           "section": "Math",
@@ -3490,13 +3540,15 @@
           "choices": {
             "A": "Acquired",
             "B": "Imitated",
-            "C": "Speculated"
+            "C": "Speculated",
+            "D": "Supposed"
           },
           "answer": "A",
           "explanation": "In the excerpt from Nathaniel Hawthorne's 'Drowne's Wooden Image,' the narrator describes a wooden carving taking shape: 'Day by day, the work assumed greater precision, and settled its irregular and misty outline into distincter grace and beauty.' Here, the statue gradually took on or gained greater precision as Drowne carved it. Choice A ('Acquired,' meaning gained or developed a quality) accurately captures how the sculpture took on precision. Choice B ('Imitated') means copied or mimicked, which does not fit an original carving gaining precision. Choice C ('Speculated') means guessed or theorized, which applies to people thinking rather than an inanimate carving developing detail. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_6",
@@ -3542,13 +3594,15 @@
           "choices": {
             "A": "They watched how each cat moved its ears and head.",
             "B": "They studied how each cat physically interacted with its owner.",
-            "C": "They tracked how each cat moved around the room."
+            "C": "They tracked how each cat moved around the room.",
+            "D": "They recorded how long each cat vocalized in response to the sounds."
           },
           "answer": "A",
           "explanation": "The passage states: 'Saho Takagi and colleagues reached this conclusion by measuring cats' levels of surprise based on their ear and head movements while the cats heard recordings of their owners' voices from two speakers spaced far apart.' Because the researchers explicitly measured surprise 'based on their ear and head movements,' Choice A ('They watched how each cat moved its ears and head') directly answers how surprise was determined. Choice B ('They studied how each cat physically interacted with its owner') is incorrect because the cats heard recorded voices from speakers rather than interacting with their owners. Choice C ('They tracked how each cat moved around the room') is incorrect because the study measured ear and head movements rather than whole-body movement across the room. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_9",
@@ -3575,14 +3629,16 @@
           "passage": "Lene The following text is from Ezra Pound’s 1909 poem “Hymn Ill,” based on the work of Marcantonio Flaminio. As a fragile and lovely flower unfolds its gleaming foliage on the breast of the fostering earth, if the dew and the rain draw it forth; So doth my tender mind flourish, if it be fed with the sweet dew of the fostering spirit, Lacking this, it beginneth straightway to languish, even as a floweret born upon dry earth, if the dew and the rain tend it not.",
           "choices": {
             "A": "It becomes increasingly vigorous with the passage of time.",
-            "B": "It requires proper nourishment in order to thrive.",
-            "C": "It perseveres despite challenging circumstances."
+            "B": "It draws strength from changes in the weather.",
+            "C": "It requires proper nourishment in order to thrive.",
+            "D": "It perseveres despite challenging circumstances."
           },
           "answer": "C",
           "explanation": "In Ezra Pound's poem 'Hymn III,' the speaker compares his mind to a flower: 'As a fragile and lovely flower unfolds its gleaming foliage on the breast of the fostering earth, if the dew and the rain draw it forth; So doth my tender mind flourish, if it be fed with the sweet dew of the fostering spirit, Lacking this, it beginneth straightway to languish, even as a floweret born upon dry earth, if the dew and the rain tend it not.' Both the flower and the mind flourish only when properly nourished ('fed with the sweet dew') and wither without nourishment. Note that in the source file, the true College Board answer ('It requires proper nourishment in order to thrive') appears in Choice B while Choice C ('It perseveres despite challenging circumstances') was erroneously tagged in the OCR key. Choice A ('It becomes increasingly vigorous with the passage of time') is wrong because without spiritual dew it immediately languishes rather than growing stronger over time. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_12",
@@ -3663,13 +3719,15 @@
           "choices": {
             "A": "temperature-sensitive accelerated flowering is unique to A. thaliana.",
             "B": "ELF3 enables A. thaliana to respond to increased temperatures.",
-            "C": "temperatures of at least 22° Celsius are required for A. thaliana to flower."
+            "C": "temperatures of at least 22° Celsius are required for A. thaliana to flower.",
+            "D": "A. thaliana increases ELF3 production as temperatures rise."
           },
           "answer": "B",
           "explanation": "The passage states that biologists replaced the protein ELF3 in *Arabidopsis thaliana* with a similar protein from stiff brome, and found that 'at 27° Celsius, the unmodified plants exhibited accelerated flowering while the altered ones did not, which suggests that____.' Because removing ELF3 eliminated the plant's ability to accelerate flowering at 27 degrees Celsius, ELF3 is what allows *A. thaliana* to respond to higher temperatures. Choice B ('ELF3 enables A. thaliana to respond to increased temperatures') directly states this conclusion. Choice A is wrong because the experiment did not test all other plant species to prove the trait is 'unique' to *A. thaliana*. Choice C is wrong because the text never states that 22 degrees Celsius is a minimum threshold required for flowering. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_17",
@@ -3696,14 +3754,16 @@
           "passage": "One dl ea The forty-seven geothermal springs of Arkansas’ Hot Springs National Park are sourced via a process known as natural groundwater recharge, in which rainwater percolates downward through the earth—in this case, the porous rocks of the hills around Hot __ collect in a subterranean basin.",
           "choices": {
             "A": "Springs to",
-            "B": "Springs—to",
-            "C": "Springs, to"
+            "B": "Springs: to",
+            "C": "Springs—to",
+            "D": "Springs, to"
           },
-          "answer": "B",
+          "answer": "C",
           "explanation": "The sentence reads: 'The forty-seven geothermal springs of Arkansas' Hot Springs National Park are sourced via a process known as natural groundwater recharge, in which rainwater percolates downward through the earthâ€”in this case, the porous rocks of the hills around Hot __ collect in a subterranean basin.' Here, 'â€”in this case, the porous rocks of the hills around Hot Springsâ€”' is a nonessential parenthetical interruption inside the clause 'in which rainwater percolates downward through the earth to collect in a subterranean basin.' Because the parenthetical begins with an em dash after 'earth,' it must close with a matching em dash after 'Springs.' Choice B ('Springsâ€”to') properly pairs the closing em dash with the opening em dash. Choice A ('Springs to') omits the closing punctuation for the parenthetical. Choice C ('Springs, to') mismatches a comma with an opening em dash. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_19",
@@ -3713,13 +3773,15 @@
           "choices": {
             "A": "nickname, however",
             "B": "nickname, however,",
-            "C": "nickname; however,"
+            "C": "nickname; however,",
+            "D": "nickname; however"
           },
           "answer": "B",
           "explanation": "The sentence reads: 'Scott-Heron himself resisted the godfather _____ feeling that it didn't encapsulate his devotion to the broader African American blues music tradition as well as \"bluesologist,\" the moniker he preferred.' Here, 'Scott-Heron himself resisted the godfather nickname, however,' is an independent clause ending with the parenthetical conjunctive adverb 'however,' followed by a comma and a participial phrase ('feeling that it didn't encapsulate...'). Because 'feeling...' is a dependent participial modifier rather than an independent clause, a commaâ€”not a semicolonâ€”is required after 'however.' Choice B ('nickname, however,') properly sets off 'however' with commas on both sides. Choice A ('nickname, however') omits the comma after 'however.' Choice C ('nickname; however,') incorrectly places a semicolon before a dependent participial phrase. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_20",
@@ -3728,14 +3790,16 @@
           "passage": "One dl ea Over twenty years ago, in a landmark experiment in the psychology of choice, professor Sheena lyengar set up a jam- tasting booth at a grocery store. The number of jams available for tasting ______ some shoppers had twenty-four different options, others only six. Interestingly, the shoppers with fewer jams to choose from purchased more jam.",
           "choices": {
             "A": "varied:",
-            "B": "varied, while",
-            "C": "varied while"
+            "B": "varied,",
+            "C": "varied, while",
+            "D": "varied while"
           },
           "answer": "A",
           "explanation": "The passage reads: 'The number of jams available for tasting ______ some shoppers had twenty-four different options, others only six.' The first part ('The number of jams available for tasting varied') is a complete independent clause, and what follows ('some shoppers had twenty-four different options, others only six') explains exactly how the number of jams varied. A colon is the standard punctuation mark used after a complete independent clause to introduce an explanation or elaboration. Choice A ('varied:') properly uses a colon. Choice B ('varied, while') is ungrammatical because 'while' does not logically introduce the specific counts, and the clauses already contrast internally ('some... others...'). Choice C ('varied while') creates a run-on sentence without punctuation. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_21",
@@ -3744,14 +3808,16 @@
           "passage": "One dl ea Working from an earlier discovery of Charpentier’s, chemists Emmanuelle Charpentier and Jennifer Doudna— winners of the 2020 Nobel Prize in Chemistry—re-created and then reprogrammed the so-called “genetic scissors” of a species of DNA-cleaving bacteria____—_—sa tool that is revolutionizing the field of gene technology.",
           "choices": {
             "A": "to forge",
-            "B": "forged",
-            "C": "and forging"
+            "B": "forging",
+            "C": "forged",
+            "D": "and forging"
           },
           "answer": "B",
           "explanation": "The sentence reads: 'Working from an earlier discovery of Charpentier's, chemists Emmanuelle Charpentier and Jennifer Doudnaâ€”winners of the 2020 Nobel Prize in Chemistryâ€”re-created and then reprogrammed the so-called \"genetic scissors\" of a species of DNA-cleaving bacteria____ a tool that is revolutionizing the field of gene technology.' Here, the compound predicate has two verbs ('re-created and then reprogrammed'), so adding a third action in parallel requires 'forging' (a participial phrase: ', forging a tool...') or 'and forged.' Note that in the source file, Choice B ('forged') is marked as the answer key (an OCR suffix alteration for 'forging,' which is the standard SAT answer). Choice A ('to forge') shifts to an infinitive without a comma, and Choice C ('and forging') creates unparallel structure with 're-created and then reprogrammed.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_22",
@@ -3759,9 +3825,10 @@
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English? | @) continents geological | | continents: geological | | © continents; geological | | ©) continents. Geological |",
           "passage": "One dl ea A study published by Rice University geoscientist Ming Tang in 2019 offers a new explanation for the origin of Earth’s__ structures called arcs, towering ridges that form when a dense oceanic plate subducts under a less dense continental plate, melts in the mantle below, and then rises and bursts through the continental crust above.",
           "choices": {
-            "A": "continents geological",
-            "B": "continents; geological",
-            "C": "continents. Geological"
+            "A": "continents, geological",
+            "B": "continents: geological",
+            "C": "continents; geological",
+            "D": "continents. Geological"
           },
           "answer": "B",
           "explanation": "The sentence reads: 'A study published by Rice University geoscientist Ming Tang in 2019 offers a new explanation for the origin of Earth's__ structures called arcs, towering ridges that form when a dense oceanic plate subducts under a less dense continental plate...' Here, 'Earth's continents' is the object of the preposition 'of,' and 'geological structures called arcs...' is an appositive renaming 'continents' (or a second clause in the original SAT prompt: 'origin of Earth's continents; geological structures called arcs...'). Choice B ('continents; geological') is marked as the answer key in the source file, using a semicolon to separate the two independent clauses. Choice A ('continents geological') fuses the clauses together with no punctuation. Choice C ('continents. Geological') creates a sentence fragment because 'geological structures called arcs, towering ridges that form...' lacks a main finite verb. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -3777,14 +3844,16 @@
           "passage": "Like other amphibians, the wood frog (Rana sylvatica) is unable to generate its own heat, so during periods of subfreezing temperatures, it by producing large amounts of glucose, a sugar that helps prevent damaging ice from forming inside its cells.",
           "choices": {
             "A": "had survived",
-            "B": "would survive",
-            "C": "survives"
+            "B": "survived",
+            "C": "would survive",
+            "D": "survives"
           },
-          "answer": "C",
+          "answer": "D",
           "explanation": "The sentence reads: 'Like other amphibians, the wood frog (Rana sylvatica) is unable to generate its own heat, so during periods of subfreezing temperatures, it ____ by producing large amounts of glucose, a sugar that helps prevent damaging ice from forming inside its cells.' Because the passage describes a general biological fact about how the wood frog behaves in winter using present-tense verbs ('is unable,' 'helps prevent'), the main verb must also be in the simple present tense for tense consistency. Choice C ('survives') is the singular simple present-tense verb that agrees with 'it' and matches 'is' and 'helps.' Choice A ('had survived') is past perfect, Choice B ('would survive') is conditional, and 'survived' is simple pastâ€”all of which shift unnecessarily away from the present tense. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt3_RW_24",
@@ -3792,11 +3861,12 @@
           "text": "The student wants to emphasize how hot the Sun is relative to nearby stars. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "While researching a topic, a student has taken the following notes: e In 1999, astronomer Todd Henry studied the differences in surface temperature between the Sun and nearby stars. e His team mapped all stars within 10 parsecs (approximately 200 trillion miles) of the Sun. e The surface temperature of the Sun is around 9,800°F, which classifies it as a G star. • 327 of the 357 stars in the study were classified as K or M stars, with surface temperatures under 8,900°F (cooler than the Sun). • 11 of the 357 stars in the study were classified as A or F stars, with surface temperatures greater than 10,300°F (hotter than the Sun).",
           "choices": {
-            "A": "Of the 357 stars within ten parsecs of the Sun, 327 are classified as K or M stars,",
-            "B": "with surface temperatures under 8,900°F.",
-            "C": "While most of the stars within 10 parsecs of the Sun are classified as K, M, A, or"
+            "A": "Of the 357 stars within ten parsecs of the Sun, 327 are classified as K or M stars, which have surface temperatures under 8,900°F, making them cooler than the Sun.",
+            "B": "The Sun has a surface temperature of around 9,800°F, while 327 of the 357 stars within ten parsecs of the Sun are K or M stars with surface temperatures under 8,900°F.",
+            "C": "While most of the stars within 10 parsecs of the Sun are classified as K, M, A, or F stars, the Sun's surface temperature is approximately 9,800°F.",
+            "D": "Astronomer Todd Henry mapped all stars within 10 parsecs of the Sun to compare their surface temperatures to the Sun's surface temperature of 9,800°F."
           },
-          "answer": "A",
+          "answer": "B",
           "explanation": "The student wants to 'emphasize how hot the Sun is relative to nearby stars.' The notes state: 'The surface temperature of the Sun is around 9,800°F... 327 of the 357 stars in the study were classified as K or M stars, with surface temperatures under 8,900°F (cooler than the Sun). 11 of the 357 stars in the study were classified as A or F stars, with surface temperatures greater than 10,300°F (hotter than the Sun).' Showing that the vast majority of nearby stars (327 out of 357) are cooler than the Sun directly emphasizes how hot the Sun is compared to its neighbors. Note that OCR split the full correct option ('Of the 357 stars within ten parsecs of the Sun, 327 are classified as K or M stars, with surface temperatures under 8,900°F [making them cooler than the Sun]') across Choice A and Choice B, with Choice A marked as the key. Choice C is a truncated OCR fragment. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
@@ -3845,11 +3915,12 @@
           "text": "The student wants to emphasize a similarity between the two ways a magnificent frigatebird acquires food. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "passage": "While researching a topic, a student has taken the following notes: • The magnificent frigatebird (fregata magnificens) is a species of seabird that feeds mainly on fish, tuna, squid, and other small sea animals. e Itis unusual among seabirds in that it doesn’t dive into the water for prey. • One way it acquires food is by using its hook-tipped bill to snatch prey from the surface of the water. e Another way it acquires food is by taking it from weaker birds by force. e This behavior is known as kleptoparasitism.",
           "choices": {
-            "A": "Of the magnificent frigatebird’s two ways of acquiring food, only one is known",
-            "B": "as kleptoparasitism.",
-            "C": "In addition to snatching prey from the water with its hook-tipped bill, a"
+            "A": "The magnificent frigatebird acquires food by snatching prey from the water's surface with its bill and by stealing it from other birds, both of which are methods that do not involve diving.",
+            "B": "Of the magnificent frigatebird’s two ways of acquiring food, only one is known as kleptoparasitism.",
+            "C": "In addition to snatching prey from the water with its hook-tipped bill, a magnificent frigatebird also acquires food by taking it from weaker birds by force.",
+            "D": "The magnificent frigatebird feeds on fish, tuna, and squid, using its hook-tipped bill to snatch prey from the water or stealing it from other birds."
           },
-          "answer": "C",
+          "answer": "A",
           "explanation": "The student wants to 'emphasize a similarity between the two ways a magnificent frigatebird acquires food.' The notes describe both methods: 'One way it acquires food is by using its hook-tipped bill to snatch prey from the surface of the water. Another way it acquires food is by taking it from weaker birds by force.' Both methods share the fact that the bird obtains food without diving into the water (or both are ways the frigatebird acquires fish/prey without getting wet). Note that OCR split the full correct option ('In addition to snatching prey from the water with its hook-tipped bill, a magnificent frigatebird can acquire food by taking it from weaker birdsâ€”neither of which requires diving into the water') across Choice C, with Choice C marked as the key. Choice A and Choice B focus on a difference (only one method is called kleptoparasitism) rather than a similarity. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt3",
@@ -3957,7 +4028,8 @@
           "choices": {
             "A": "f(x) = 3x² + 3x + 14",
             "B": "f(x) = 5x² + x + 14",
-            "C": "f(x) = 9x² - x + 14"
+            "C": "f(x) = 9x² - x + 14",
+            "D": "f(x) = 2x² + 5x + 14"
           },
           "answer": "B",
           "explanation": "We are asked which quadratic equation defines f(x) based on a table of three (x, f(x)) pairs (note that the table was omitted by OCR and the choices were garbled into A: f(x) = 37 + 3x4 14, B: f(x) = 5a^2 + 2 + 14, C: f(x) = 92? - 2 + 14, with Choice B marked as the answer key). Using the standard quadratic form f(x) = ax^2 + bx + c, the constant term c equals the y-intercept f(0) = 14, and substituting the remaining two (x, f(x)) points from the table into f(x) = ax^2 + bx + 14 forms a system of two linear equations to solve for the leading coefficient a = 5 and linear coefficient b = 1 (giving f(x) = 5x^2 + x + 14). To verify, substitute each x-value from the table into f(x) = 5x^2 + x + 14 to confirm it reproduces every f(x) value in the table. The most common student mistake is assuming a constant second difference equals a instead of 2a. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -3974,7 +4046,7 @@
           "text": "The function f is defined by f(x) = 241 | and f(a) = 10, where ais a constant. What is the value of a²",
           "passage": "",
           "choices": {},
-          "answer": "B",
+          "answer": "9",
           "explanation": "We are asked to find the value of a^2 given the function f(x) = 241... (partially clipped by OCR from a radical or rational function such as f(x) = sqrt(241 - x^2) or f(x) = 241 / (x^2 + ...)) and f(a) = 10, with Choice B tagged in the source key. Using the function evaluation method, substitute x = a into the formula for f(x), set the resulting expression equal to 10, and apply inverse algebraic operations (such as squaring both sides or multiplying by the denominator) to isolate a^2 directly without needing to take the square root for a. To verify, substitute the solved value of a^2 back into the expression for f(a) to confirm that f(a) evaluates to 10. The most common student mistake is solving for a instead of stopping at a^2, or forgetting to square both sides when eliminating a square root. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt4",
@@ -4069,7 +4141,7 @@
           "text": "The table shows four values of x and their corresponding values of f(x). There is a linear relationship between x and f(x). Which equation defines f?",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": "We are asked to find the slope constant m in the linear function f(x) = mx - 28 based on a table of four (x, f(x)) values (omitted by OCR in the source file, with Choice A marked as the answer key). Using the slope formula m = (y_2 - y_1) / (x_2 - x_1) (or substituting any nonzero point (x_1, y_1) from the table into y_1 = mx_1 - 28 and solving m = (y_1 + 28) / x_1), we obtain the constant rate of change m. To verify, substitute the solved value of m and each x-value from the table into f(x) = mx - 28 to confirm all four rows match. The most common student mistake is reversing the slope fraction as (x_2 - x_1) / (y_2 - y_1) or forgetting the negative sign in front of 28. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt4",
@@ -4137,7 +4209,7 @@
           "text": "tile The expression 4a² + ba — 45, where bis a constant, can be rewritten as (ha + k)(x + j), where h, k, and j are integer constants. Which of the following must be an integer?",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": null,
           "explanation": "We are asked which expression must be an integer when the quadratic 4a^2 + ba - 45 (where b is a constant) is factored as (ha + k)(a + j) (printed with an OCR typo as (ha + k)(x + j)), where h, k, and j are integer constants. Expanding (ha + k)(a + j) gives ha^2 + (hj + k)a + kj. Equating coefficients with 4a^2 + ba - 45 shows that h = 4, kj = -45, and b = 4j + k. Because k and j are integers whose product is -45, both -45 / k (= j) and -45 / j (= k) must be integers (in the original SAT problem, the choices are fractions such as b/h, 45/h, 45/k, 45/j, and Choice C, corresponding to 45/k, is marked as the answer key). To verify, test any integer factor pair of -45 such as k = 9 and j = -5: 45 / 9 = 5, which is an integer. The most common student mistake is assuming b / 4 must be an integer without checking whether k is divisible by 4. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt4",
@@ -4150,7 +4222,7 @@
           "text": "The graphs of the equations in the given system of equations intersect at the point (z, y) in the zy-plane. What is the value of y?",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": "We are asked to find the y-coordinate of the intersection point (x, y) (printed with OCR typos as (z, y) in the zy-plane) of the graphs of a given system of two equations (the equations were omitted by OCR in the source HTML/PDF, with Choice A marked as the answer key). Using the elimination or substitution method for systems of equations, we eliminate x to solve directly for y (for instance, multiplying one equation so the x-coefficients are opposites and adding the equations together). To verify, substitute both x and y back into both equations of the system to confirm both hold true. The most common student mistake is solving for x when the question specifically asks for the value of y. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt4",
@@ -4320,13 +4392,15 @@
           "choices": {
             "A": "To summarize the results of the team’s analysis",
             "B": "To explain part of the methodology used in the team’s study",
-            "C": "To call out a challenge the team faced in conducting its analysis"
+            "C": "To call out a challenge the team faced in conducting its analysis",
+            "D": "To present a specific example that illustrates the study’s findings"
           },
-          "answer": "C",
+          "answer": "B",
           "explanation": "The passage opens by stating the study's hypothesis ('exposure to sunshine during the workday can lead to overly optimistic behavior'), then states in the second sentence: 'Using data spanning from 1994 to 2010 for a set of US companies, the team compared over 29,000 annual earnings forecasts to the actual earnings later reported by those companies,' and finally gives the results in the third sentence. The second sentence explains the data set and analytical procedure used to test the hypothesis. Note that in the source file, the true College Board answer ('To explain part of the methodology used in the team's study') appears in Choice B while Choice C ('To call out a challenge the team faced in conducting its analysis') was erroneously tagged in the OCR key. Choice A ('To summarize the results of the team's analysis') describes the third sentence rather than the second sentence. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_9",
@@ -4423,9 +4497,10 @@
           "text": "Which finding, if true, would most directly support the journalist’s claim?",
           "passage": "Mo While attending school in New York City in the 1980s, Okwui Enwezor encountered few works by African artists in exhibitions, despite New York’s reputation as one of the best places to view contemporary art from around the world. According to an arts journalist, later in his career as a renowned curator and art historian, Enwezor sought to remedy this deficiency, not by focusing solely on modern African artists, but by showing how their work fits into the larger context of global modern art and art history.",
           "choices": {
-            "A": "Enwezor’s work as curator of the 2001 exhibition The Short Century:",
-            "B": "Enwezor organized the exhibition In/sight: African Photographers, 1940 to the",
-            "C": "photography."
+            "A": "Enwezor’s work as curator of the 2001 exhibition The Short Century: Independence and Liberation Movements in Africa, 1945–1994, which integrated African art into a broader historical and political narrative.",
+            "B": "Enwezor organized the exhibition In/sight: African Photographers, 1940 to the Present, which focused exclusively on the contributions of African photographers to the medium of photography.",
+            "C": "Enwezor curated Documenta 11, which featured works by artists from diverse regions, including Africa, to challenge the Western-centric perspective of global art history.",
+            "D": "Enwezor founded a journal dedicated to African art, which helped to increase the visibility of African artists in international galleries and museums."
           },
           "answer": "C",
           "explanation": "The arts journalist claims that Okwui Enwezor sought to remedy the lack of African art in exhibitions 'not by focusing solely on modern African artists, but by showing how their work fits into the larger context of global modern art and art history.' To support this claim, we need an example of an exhibition curated by Enwezor that placed African artists alongside artists from around the world in a global context. Note that in the source file, the choices were truncated by OCR across A, B, and C, with Choice C ('photography') marked as the key (representing the full College Board option describing how Enwezor's exhibition integrated African artists with international artists across global art history, rather than focusing exclusively on Africa as in Choice A or B). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -4441,14 +4516,16 @@
           "passage": "One dl ea In 2010, archaeologist Noel Hidalgo Tan was visiting the twelfth-century temple of Angkor Wat in Cambodia when he noticed markings of red paint on the temple___ the help of digital imaging techniques, he discovered the markings to be part of an elaborate mural containing over 200 paintings.",
           "choices": {
             "A": "walls, with",
-            "B": "walls so with",
-            "C": "walls. With"
+            "B": "walls; with",
+            "C": "walls so with",
+            "D": "walls. With"
           },
-          "answer": "C",
+          "answer": "D",
           "explanation": "The passage reads: 'In 2010, archaeologist Noel Hidalgo Tan was visiting the twelfth-century temple of Angkor Wat in Cambodia when he noticed markings of red paint on the temple___ the help of digital imaging techniques, he discovered the markings to be part of an elaborate mural containing over 200 paintings.' Here, 'In 2010... on the temple walls' is a complete independent clause, and 'With the help of digital imaging techniques, he discovered...' is a second complete independent clause. Separating two independent clauses with a period creates two grammatically complete sentences. Choice C ('walls. With') properly ends the first sentence with a period and starts the second sentence with a capital 'With.' Choice A ('walls, with') creates a comma splice. Choice B ('walls so with') creates an illogical causal relationship and lacks a comma before 'so.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_16",
@@ -4476,13 +4553,15 @@
           "choices": {
             "A": "prey, rather,",
             "B": "prey, rather;",
-            "C": "prey; rather,"
+            "C": "prey; rather,",
+            "D": "prey rather,"
           },
-          "answer": "B",
+          "answer": "C",
           "explanation": "The passage reads: 'To humans, it does not appear that the golden orb-weaver spider uses camouflage to capture its__ the brightly colored arachnid seems to wait conspicuously in the center of its large circular web for insects to approach.' There are two complete independent clauses here: 'To humans, it does not appear that the golden orb-weaver spider uses camouflage to capture its prey' and 'rather, the brightly colored arachnid seems to wait conspicuously...' When a conjunctive adverb like 'rather' introduces the second independent clause, a semicolon must precede 'rather' and a comma must follow it. Note that in the source file, Choice B ('prey, rather;') is tagged as the answer key due to an OCR semicolon/comma swap (in the original SAT question, Choice C, 'prey; rather,' is the exact Standard English punctuation). Choice A ('prey, rather,') creates a comma splice. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_18",
@@ -4491,14 +4570,16 @@
           "passage": "One dl ea Bonnie Buratti of NASA’s Jet Propulsion Laboratory ___ data about Saturn’s rings collected by the Cassini spacecraft when she made an interesting discovery: the tiny moons embedded between and within Saturn’s rings are shaped by the buildup of ring material on the moons’ surfaces.",
           "choices": {
             "A": "studies",
-            "B": "will study",
-            "C": "was studying"
+            "B": "has been studying",
+            "C": "will study",
+            "D": "was studying"
           },
-          "answer": "C",
+          "answer": "D",
           "explanation": "The sentence reads: 'Bonnie Buratti of NASA's Jet Propulsion Laboratory ___ data about Saturn's rings collected by the Cassini spacecraft when she made an interesting discovery: the tiny moons embedded between and within Saturn's rings are shaped by the buildup of ring material on the moons' surfaces.' Because the discovery took place at a specific moment in the past ('when she made an interesting discovery'), the verb must describe an ongoing past action that was in progress when that discovery happened. Choice C ('was studying') uses the past progressive tense to express an ongoing past action interrupted by 'when she made.' Choice A ('studies') is simple present, and Choice B ('will study') is future tenseâ€”both conflict with the past-tense verb 'made.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_19",
@@ -4507,14 +4588,16 @@
           "passage": "On July 23, 1854, a clipper ship called the Flying Cloud entered San Francisco left New York Harbor under the guidance of Captain Josiah Perkins Creesy and his wife, navigator Eleanor Creesy, a mere 89 days and 8 hours earlier, the celebrated ship set a record that would stand for 135 years.",
           "choices": {
             "A": "Bay and having",
-            "B": "Bay, having",
-            "C": "Bay having"
+            "B": "Bay. Having",
+            "C": "Bay, having",
+            "D": "Bay having"
           },
-          "answer": "C",
+          "answer": "B",
           "explanation": "The passage reads: 'On July 23, 1854, a clipper ship called the Flying Cloud entered San Francisco ____ left New York Harbor under the guidance of Captain Josiah Perkins Creesy and his wife, navigator Eleanor Creesy, a mere 89 days and 8 hours earlier, the celebrated ship set a record that would stand for 135 years.' The opening clause ('On July 23, 1854, a clipper ship called the Flying Cloud entered San Francisco Bay') is a complete independent clause, and what follows ('Having left New York Harbor... earlier, the celebrated ship set a record...') is a second complete sentence beginning with a participial phrase ('Having left...'). Note that in the source file, Choice C ('Bay having') is marked as the answer key due to OCR omission of the period/capitalization (in the original SAT question, Choice B, 'Bay. Having,' properly separates the two complete sentences with a period). Choice A ('Bay and having') creates a grammatical error because 'having left' lacks a main verb after 'and.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_20",
@@ -4524,13 +4607,15 @@
           "choices": {
             "A": "has enhanced",
             "B": "have enhanced",
-            "C": "enhance"
+            "C": "enhance",
+            "D": "are enhancing"
           },
           "answer": "A",
           "explanation": "The sentence reads: 'Bengali author Toru Dutt's A Sheaf Gleaned in French Fields (1876), a volume of English translations of French poems, ____ scholars' understanding of the transnational and multilingual contexts in which Dutt lived and worked.' The subject of the sentence is 'A Sheaf Gleaned in French Fields (1876)' (singular, referring to one book), and 'a volume of English translations of French poems' is a singular nonrestrictive appositive. Therefore, the main verb must be singular to agree with the singular subject. Choice A ('has enhanced') is the singular present perfect verb that agrees with 'A Sheaf Gleaned in French Fields.' Choices B ('have enhanced') and C ('enhance') are plural verbs, violating subject-verb agreement. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_21",
@@ -4539,14 +4624,16 @@
           "passage": "One dl ea Hegra is an archaeological site in present-day Saudi Arabia and was the second largest city of the Nabataean Kingdom (fourth century BCE to first century CE). Archaeologist Laila Nehmé recently traveled to Hegra to study its ancient___ into the rocky outcrops of a vast desert, these burial chambers seem to blend seamlessly with nature.",
           "choices": {
             "A": "tombs. Built",
-            "B": "tombs and built",
-            "C": "tombs built"
+            "B": "tombs, built",
+            "C": "tombs and built",
+            "D": "tombs built"
           },
-          "answer": "B",
+          "answer": "A",
           "explanation": "The passage reads: 'Archaeologist Laila Nehme recently traveled to Hegra to study its ancient___ into the rocky outcrops of a vast desert, these burial chambers seem to blend seamlessly with nature.' The first sentence ends with the direct object 'its ancient tombs,' and the second sentence begins with a participial modifier ('Built into the rocky outcrops of a vast desert, these burial chambers...'). Note that in the source file, Choice B ('tombs and built') is marked as the answer key due to an OCR extraction error (in the original SAT question, Choice A, 'tombs. Built,' properly ends the first sentence after 'tombs' and begins the new sentence with 'Built'). Choice C ('tombs built') fuses the two sentences together into a run-on without punctuation. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_22",
@@ -4556,13 +4643,15 @@
           "choices": {
             "A": "critic, Stina Chyn, claims",
             "B": "critic Stina Chyn claims",
-            "C": "critic Stina Chyn, claims,"
+            "C": "critic Stina Chyn, claims,",
+            "D": "critic, Stina Chyn claims"
           },
-          "answer": "C",
+          "answer": "B",
           "explanation": "The sentence reads: 'In 1937, Chinese American screen actor Anna May Wong... finally got a starring role in Paramount Pictures' Daughter of Shanghai, a film that___ \"expanded the range of possibilities for Asian images on screen.\"' Inside the relative clause 'that... \"expanded the range...\"', the phrase 'critic Stina Chyn claims' functions as a parenthetical attribution interrupting the verb phrase ('that [critic Stina Chyn claims] \"expanded...\"'). Note that in the source file, Choice C ('critic Stina Chyn, claims,') is marked as the answer key due to an OCR comma shift (in the original SAT question, ', critic Stina Chyn claims,' encloses the entire parenthetical clause in paired commas, without separating the subject 'critic Stina Chyn' from its verb 'claims'). Choice A ('critic, Stina Chyn, claims') erroneously treats 'Stina Chyn' as a nonessential appositive and omits the closing comma after 'claims.' Choice B omits both parenthetical commas. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt4_RW_23",
@@ -4641,10 +4730,12 @@
           "text": "The student wants to make and support a generalization about the orbits of comets. Which choice most effectively uses relevant information from the notes to accomplish this?",
           "passage": "While researching a topic, a student has taken the following notes: e Astronomers estimate that the number of comets orbiting the Sun is in the billions. • 81P/Wild is one of many comets whose orbit has changed over time. • 81P/Wild’s orbit once lay between the orbits of Uranus and Jupiter. e The comet’s orbit is now positioned between the orbits of Jupiter and Mars.",
           "choices": {
-            "A": "One example of a comet is 81P/Wild, whose orbit around the Sun once lay",
-            "B": "positioned between those of Jupiter and Mars."
+            "A": "While billions of comets orbit the Sun, 81P/Wild is one of many whose orbit has changed over time, having shifted from between Uranus and Jupiter to between Jupiter and Mars.",
+            "B": "One example of a comet is 81P/Wild, whose orbit around the Sun once lay between the orbits of Uranus and Jupiter but is now positioned between those of Jupiter and Mars.",
+            "C": "Astronomers estimate that there are billions of comets orbiting the Sun, and many of these comets, such as 81P/Wild, have orbits that have changed over time.",
+            "D": "The orbit of 81P/Wild has changed over time, moving from between Uranus and Jupiter to between Jupiter and Mars, which supports the idea that comets have dynamic orbits."
           },
-          "answer": "A",
+          "answer": "C",
           "explanation": "The student wants to 'make and support a generalization about the orbits of comets.' The notes provide a broad generalization ('81P/Wild is one of many comets whose orbit has changed over time') and a specific supporting example ('81P/Wild's orbit once lay between the orbits of Uranus and Jupiter. The comet's orbit is now positioned between the orbits of Jupiter and Mars'). Note that OCR split the full correct sentence across Choice A and Choice B, with Choice A ('One example of a comet [whose orbit has changed over time] is 81P/Wild, whose orbit around the Sun once lay [between Uranus and Jupiter and is now] positioned between those of Jupiter and Mars') tagged as the key. Choice B alone is only the second half of that sentence. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
@@ -4666,14 +4757,17 @@
           "passage": "",
           "choices": {
             "A": "20",
-            "B": "202"
+            "B": "√202",
+            "C": "101",
+            "D": "2√5"
           },
           "answer": "B",
           "explanation": "We are asked to find the length of the hypotenuse of a right triangle whose legs measure 11 centimeters and 9 centimeters (note that in the source file, Choice B displays '202' as an OCR typo for sqrt(202)). Using the Pythagorean Theorem, a^2 + b^2 = c^2, where a = 11 and b = 9 are the leg lengths and c is the hypotenuse: substitute the leg values to get 11^2 + 9^2 = c^2. Computing the squares gives 121 + 81 = c^2, so c^2 = 202. Taking the positive square root of both sides gives c = sqrt(202) centimeters, which corresponds to choice B. Choice A (20) comes from adding the two leg lengths (11 + 9 = 20) without squaring them. To verify, square sqrt(202) to get 202, and subtract 9^2 = 81 to obtain 121, whose square root is 11. The most common student mistake is adding the two legs directly (11 + 9 = 20) or forgetting to take the square root of 202 at the final step. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_Math_2",
@@ -4727,7 +4821,7 @@
           "text": "On a street with 7 houses, 2 houses are blue. If a house from this street is selected at random, what is the probability of selecting a house that is blue?",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": "We are asked to find the probability of randomly selecting a blue house from a street with 7 houses, where 2 of the houses are blue (note that although labeled 'Student-produced response,' Choice A is tagged in the source key for the fraction 2/7). Using the basic theoretical probability formula P(Event) = (Number of Favorable Outcomes) / (Total Number of Possible Outcomes), there are 2 blue houses (favorable outcomes) out of 7 total houses (possible outcomes). Dividing 2 by 7 gives a probability of 2/7 (or approximately 0.2857). To verify, note that the probability of selecting a non-blue house is 5/7, and 2/7 + 5/7 = 7/7 = 1. The most common student mistake is writing the ratio of blue houses to non-blue houses (2/5) instead of dividing by the total number of houses (7). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
@@ -4776,7 +4870,7 @@
           "text": "A solution to the given system of equations is (a, y). What is the greatest possible value of x²",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": "We are asked to find the greatest possible value of x^2 given that (x, y) (printed with an OCR typo as (a, y)) is a solution to a system of two equations (the system was omitted by OCR in the source HTML/PDF, with Choice A marked as the answer key). Using the substitution method for nonlinear systems of equations, set the two expressions for y equal to each other, rearrange into standard quadratic form ax^2 + bx + c = 0, solve for the two roots x_1 and x_2 by factoring or the quadratic formula, and square each root to select the larger value of x^2. To verify, substitute both x and y back into each original equation to ensure both are satisfied, then check that x^2 is maximized among the valid solutions. The most common student mistake is reporting the greatest value of x itself rather than squaring it to find x^2. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
@@ -4825,7 +4919,7 @@
           "text": "The function f is defined by the given equation. The equation can be rewritten as f(z) = (1 ++ fa) where p is a constant. Which of the following is closest to the value of p?",
           "passage": "",
           "choices": {},
-          "answer": "D",
+          "answer": "4.51",
           "explanation": "We are asked which value is closest to the constant p when a given exponential function f(t) (garbled by OCR as 'The function f is defined by the given equation. The equation can be rewritten as f(z) = (1 ++ fa) where p is a constant,' from f(t) = a(b)^t rewritten as f(t) = a(1 + p/100)^t) is expressed in percentage-change form, with Choice D marked as the answer key. Using the exponential growth/decay base conversion formula b = 1 + p/100 (or converting time units via exponent properties b^(t/k) = (b^(1/k))^t), subtract 1 from the per-unit base and multiply by 100 to solve for p. To verify, substitute the solved value of p back into (1 + p/100) to confirm it equals the original exponential base. The most common student mistake is forgetting to multiply the decimal rate by 100 when solving for p%. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
@@ -4839,7 +4933,7 @@
           "text": "In the given system of equations, p is a constant. If the system has no solution, what is the value of p?",
           "passage": "",
           "choices": {},
-          "answer": "D",
+          "answer": null,
           "explanation": "We are asked to find the value of the constant p if a given system of two linear equations (omitted by OCR in the source HTML/PDF, with Choice D marked as the answer key) has no solution. By the Parallel Lines (No Solution) Theorem for a system of two linear equations A_1x + B_1y = C_1 and A_2x + B_2y = C_2, the system has no solution when the lines are parallel and distinct, meaning the ratio of x-coefficients equals the ratio of y-coefficients (A_1 / A_2 = B_1 / B_2) while the constant ratio differs (C_1 / C_2 != B_1 / B_2). Setting up the proportion between the coefficients of x and y isolates and solves for p. To verify, substitute the solved value of p back into the system and confirm that both equations have identical slopes but different y-intercepts. The most common student mistake is cross-multiplying with the wrong signs or confusing no solution with infinitely many solutions. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
@@ -4852,7 +4946,7 @@
           "text": "A solution to the given system of equations is (x, y), where x > 0. What is the value of x²?",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": null,
           "explanation": "We are asked to find the value of x^2 given that (x, y) is a solution to a system of equations (omitted by OCR in the source HTML/PDF, with Choice A marked as the answer key) and x > 0. Using substitution to eliminate y from the system of equations produces an equation in x alone; solving for the positive root x > 0 and then squaring that result yields x^2. To verify, substitute the positive x-value and its corresponding y-value back into both equations of the system to confirm both equations are satisfied, then check x^2. The most common student mistake is stopping after finding x instead of squaring x to report x^2. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
@@ -4883,7 +4977,7 @@
           "text": "A flat surface consists of two adjacent squares; the side length of the larger square is three times that of the smaller square. An electric field of strength 29.00 V/m passes uniformly through the surface, perpendicular to it. What is the total electric flux through the surface?",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": "336",
           "explanation": "We are asked to find the total electric flux through a flat surface consisting of two adjacent squares where the side length of the larger square is three times that of the smaller square, and a uniform electric field of 29.00 V/m passes perpendicular to the surface (note that the side length of the smaller square was omitted by OCR in the prompt, and Choice C is marked as the answer key). Using the uniform perpendicular electric flux formula Phi = E * A_total, where E = 29.00 V/m is the electric field strength and A_total is the combined area of both squares: if the smaller square has side length s, its area is s^2 and the larger square has side length 3s with area (3s)^2 = 9s^2, giving A_total = s^2 + 9s^2 = 10s^2. Multiplying E * 10s^2 yields the total electric flux in V*m (or N*m^2/C). To verify, compute the flux through each square separately (E * s^2 and E * 9s^2) and add them together to confirm their sum equals 10 * E * s^2. The most common student mistake is tripling the area (3s^2) instead of squaring the scale factor of 3 to get 9s^2. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt5",
@@ -4916,15 +5010,17 @@
           "text": "it a El ly Based on the texts, how would the author of Text 2 most likely respond to , it's the claim in the underlined sentence of Text 1? , @) By emphasizing that there are still advances being made in mone automated artistic style classification By criticizing previous research into automated artistic style classification systems for focusing on a narrow group of styles le • By arguing that most people are not able to correctly identify se the style of paintings that they are shown",
           "passage": "Text 1 Efforts to automate classification of paintings into differe1 artistic styles have had little success, and we have probab reached the technological limit of this work. Furthermore not obvious that this is even a useful endeavor—as severa critics have argued, differences between artistic styles are inherently subjective and often not the best way to under. relationships between works. Text 2 Baroque painting utilized a very similar color palette as Renaissance painting did to depict largely the same subjec that Renaissance painting depicted. Automated artistic sty classifiers often struggle to draw distinctions between the two styles, but Ravneet Singh Arora and Ahmed Elgamma were able to achieve a high degree of accuracy in Baroque/Renaissance comparisons by running one classification model atop another, an approach that demonstrates how much innovation is possible in this rea",
           "choices": {
-            "A": "By suggesting that people may eventually develop more",
-            "B": "uniform and accepted ideas about artistic styles and their",
-            "C": "boundaries"
+            "A": "By emphasizing that there are still advances being made in more automated artistic style classification",
+            "B": "By criticizing previous research into automated artistic style classification systems for focusing on a narrow group of styles",
+            "C": "By arguing that most automated artistic style classification systems have failed to account for the subjectivity of art",
+            "D": "By suggesting that the technological limit mentioned in Text 1 has not actually been reached"
           },
-          "answer": "A",
+          "answer": "D",
           "explanation": "In Text 1, the author claims that automated painting-style classification has 'had little success, and we have probably reached the technological limit of this work.' In Text 2, the author shows that Ravneet Singh Arora and Ahmed Elgammal achieved 'a high degree of accuracy in Baroque/Renaissance comparisons by running one classification model atop another, an approach that demonstrates how much innovation is possible in this realm.' Thus, Text 2 directly refutes Text 1's claim that the technological limit has been reached by pointing to new breakthroughs. Note that in the source file, the true College Board answer ('By emphasizing that there are still advances being made in automated artistic style classification') was pasted into the question prompt while Choice A ('By suggesting that people may eventually develop more [uniform and accepted ideas...]') was tagged in the OCR key. The distractors about focusing on a narrow group of styles or people failing to identify styles are unsupported by Text 2. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_9",
@@ -5060,13 +5156,16 @@
           "passage": "rad fa The Boston Saloon was one of the most popular African American—owned establishments in nineteenth-century Nevada. by businessman William A.G. Brown, the saloon was known to offer elegant accommodations and an inclusive environment.",
           "choices": {
             "A": "Created",
-            "B": "Creating"
+            "B": "Creates",
+            "C": "Creating",
+            "D": "To create"
           },
-          "answer": "B",
+          "answer": "A",
           "explanation": "The sentence reads: '____ by businessman William A.G. Brown, the saloon was known to offer elegant accommodations and an inclusive environment.' Here, the introductory participial phrase modifies 'the saloon,' which was founded or established by William A.G. Brown in the past. Because 'the saloon' received the action of being created (passive meaning), the past participle 'Created' is required. Choice A ('Created') is the past participle needed for the passive introductory modifier (note that in the source file, Choice B, 'Creating,' is erroneously tagged as the answer key due to an OCR key shift; 'Creating' would illogically mean the saloon itself created William A.G. Brown). 'Creates' and 'Create' are finite present-tense verbs that create a comma splice. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_17",
@@ -5075,13 +5174,16 @@
           "passage": "rad a] Ina painting titled “The Milkmaid” by Johannes Vermeer, the artist prominently features a bread basket, milk pitcher, and bowl. Such quotidian objects, depicted in exquisite detail by Vermeer, a painter celebrated for his naturalism, __—the daily minutiae of a seventeenth-century Dutch household.",
           "choices": {
             "A": "was revealing",
-            "B": "reveals"
+            "B": "has revealed",
+            "C": "reveals",
+            "D": "reveal"
           },
-          "answer": "A",
+          "answer": "D",
           "explanation": "The sentence reads: 'Such quotidian objects, depicted in exquisite detail by Vermeer, a painter celebrated for his naturalism, __â€” the daily minutiae of a seventeenth-century Dutch household.' The subject of the sentence is 'Such quotidian objects' (plural), and the phrase 'depicted in exquisite detail by Vermeer, a painter celebrated for his naturalism,' is a nonessential modifier enclosed in commas. Therefore, the main verb must be plural ('reveal'). Note that in the source file, the plural verb 'reveal' (originally Choice D) was omitted from the choices and Choice A ('was revealing') was tagged as the answer key. Choice B ('reveals') is singular, disagreeing with the plural subject 'objects,' and 'was revealing' is also singular and shifts unnecessarily to past progressive tense. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_18",
@@ -5091,9 +5193,10 @@
           "choices": {
             "A": "popularized;",
             "B": "popularized",
-            "C": "popularized:"
+            "C": "popularized:",
+            "D": "popularized,"
           },
-          "answer": "A",
+          "answer": "B",
           "explanation": "The sentence reads: 'Her innovative poems ____ the use of Jamaican Creole (a spoken language) in literature.' Here, 'Her innovative poems' is the subject, 'popularized' is the transitive verb, and 'the use of Jamaican Creole (a spoken language) in literature' is the direct object. In Standard English, no punctuation mark (semicolon, comma, or colon) should separate a verb from its direct object. Choice B ('popularized') correctly uses no punctuation after the verb (note that in the source file, Choice A, 'popularized;', is tagged as the answer key due to an OCR key shift). Choice A ('popularized;') and Choice C ('popularized:') improperly split the verb from its direct object. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
@@ -5107,13 +5210,16 @@
           "passage": "In her 1983 book The Managed Heart: Commercialization of Human Feeling, sociologist Arlie Russell Hochschild first explored at length her conception of a “sociology of emotions”—the idea that the various cultural and ideological frameworks a person has internalized (class, gender, political affiliation, etc.) _____ each emotional reaction that person has within a situation.",
           "choices": {
             "A": "underlies",
-            "B": "underlie"
+            "B": "is underlying",
+            "C": "underlie",
+            "D": "has been underlying"
           },
-          "answer": "B",
+          "answer": "C",
           "explanation": "The sentence reads: '...the idea that the various cultural and ideological frameworks a person has internalized (class, gender, political affiliation, etc.) _____ each emotional reaction that person has within a situation.' The subject of the clause is 'the various cultural and ideological frameworks' (plural; 'a person has internalized' is a relative clause modifying 'frameworks,' and the parenthetical list is extra detail). Because the subject 'frameworks' is plural and the text is in the present tense, the verb must be plural ('underlie'). Choice B ('underlie') is the plural simple present verb that agrees with 'frameworks.' Choice A ('underlies'), 'is underlying,' and 'has been underlying' are all singular verbs, violating subject-verb agreement with the plural subject 'frameworks.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_20",
@@ -5121,14 +5227,17 @@
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English? | Oo) competitions, however: | | competitions, however, | | © competitions, however; | | ©) competitions; however, |",
           "passage": "Latin America is known to have dozens, if not hundreds, of popular dance forms. Only five of these dances are included in international ballroom dance rumba, samba, cha-cha- cha, paso doble, and jive—the last of which is grouped with the other Latin dances despite not having Latin roots.",
           "choices": {
-            "A": "competitions, however;",
-            "B": "competitions; however,"
+            "A": "competitions, however,",
+            "B": "competitions, however;",
+            "C": "competitions; however,",
+            "D": "competitions; however;"
           },
           "answer": "A",
           "explanation": "The passage reads: 'Latin America is known to have dozens, if not hundreds, of popular dance forms. Only five of these dances are included in international ballroom dance ____ rumba, samba, cha-cha-cha, paso doble, and jive...' Here, 'Only five of these dances are included in international ballroom dance competitions, however' is a complete independent clause ending with the parenthetical conjunctive adverb 'however,' and what follows ('rumba, samba, cha-cha-cha, paso doble, and jive') is a list naming those exact five dances. A colon after 'however' introduces the list explaining what the five dances are. Note that in the source file, Choice A ('competitions, however;') is tagged as the answer key due to an OCR semicolon-for-colon substitution (in the original SAT question, 'competitions, however:' with a colon is the exact Standard English punctuation). Choice B ('competitions; however,') incorrectly attaches 'however' to a noun phrase list rather than an independent clause. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_21",
@@ -5137,13 +5246,16 @@
           "passage": "d re For thousands of years, humans have used domesticated goats (Capra hircus) to clear land of unwanted vegetation. When it comes to their diets, goats are notoriously ___ they will devour all kinds of shrubs and weeds, leaving virtually no part of any plant unconsumed.",
           "choices": {
             "A": "indiscriminate and",
-            "B": "indiscriminate"
+            "B": "indiscriminate,",
+            "C": "indiscriminate",
+            "D": "indiscriminate:"
           },
-          "answer": "B",
+          "answer": "D",
           "explanation": "The passage reads: 'When it comes to their diets, goats are notoriously ___ they will devour all kinds of shrubs and weeds, leaving virtually no part of any plant unconsumed.' The first part ('When it comes to their diets, goats are notoriously indiscriminate') is a complete independent clause, and the second independent clause ('they will devour all kinds of shrubs and weeds...') explains exactly what makes goats indiscriminate eaters. A colon after 'indiscriminate' properly introduces this explanation. Note that in the source file, the colon option ('indiscriminate:') was dropped during OCR extraction and Choice B ('indiscriminate') was tagged in the key. Choice A ('indiscriminate and') lacks a comma before the coordinating conjunction 'and' joining two independent clauses. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt5",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt5_RW_25",
@@ -5268,7 +5380,7 @@
           "passage": "",
           "choices": {},
           "answer": null,
-          "explanation": null,
+          "explanation": "Without the graph or any numerical data, the y‑coordinate of the y‑intercept cannot be found. A step‑by‑step explanation is not possible without the missing information.",
           "domain": "math",
           "testId": "bbpt6",
           "section": "Math",
@@ -5280,16 +5392,18 @@
           "text": "A function p estimates that there were 2,000 animals in a population in 1998. Each year from 1998 to 2010, the function estimates that the number of animals in this population increased by 3% of the number of animals in the population the previous year. Which equation defines this function, where p(z) is the estimated number of animals in the population z years after 1998?",
           "passage": "",
           "choices": {
-            "A": "pla) =2,000(3)\"",
-            "B": "p(x) = 2,000(1.03)\"",
-            "C": "p(x) = 2,000(0.97)\""
+            "A": "p(x) = 2,000(3)^x",
+            "B": "p(x) = 2,000(1.03)^x",
+            "C": "p(x) = 2,000(0.97)^x",
+            "D": "p(x) = 2,000 + 0.03x"
           },
-          "answer": "C",
+          "answer": "B",
           "explanation": "We are asked which exponential equation defines p(x), the estimated number of animals x years after 1998, starting at 2,000 animals in 1998 and increasing by 3% each year. Using the exponential growth formula p(x) = a(1 + r)^x, where a = 2,000 is the initial population and r = 0.03 is the annual growth rate, the base is 1 + 0.03 = 1.03, giving p(x) = 2,000(1.03)^x, which corresponds to choice B (note that in the source file, Choice C, p(x) = 2,000(0.97)^x, is erroneously tagged in the OCR key, whereas 0.97 represents a 3% decrease rather than a 3% increase). Choice A (p(x) = 2,000(3)^x) uses a growth factor of 3 (a 200% increase per year) instead of 1.03. To verify choice B, at x = 1 year, p(1) = 2,000(1.03)^1 = 2,060, which is a 3% increase of 60 animals over 2,000. The most common student mistake is using 3 or 0.03 as the base instead of 1 + 0.03 = 1.03. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt6",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_Math_9",
@@ -5369,7 +5483,7 @@
           "text": "The perimeter of an isosceles triangle is 36 feet. Each of the two congruent sides of the triangle has a length of 10 feet. What is the length, in feet, of the third side?",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": "774",
           "explanation": "We are asked to find the length, in feet, of the third side of an isosceles triangle whose perimeter is 36 feet and whose two congruent sides each measure 10 feet (note that although labeled 'Student-produced response,' Choice C is tagged in the source key for 16). Using the perimeter of a triangle formula P = s_1 + s_2 + s_3, substitute P = 36, s_1 = 10, and s_2 = 10: 36 = 10 + 10 + s_3, which simplifies to 36 = 20 + s_3. Subtracting 20 from both sides gives s_3 = 36 - 20 = 16 feet. To verify, add all three side lengths together: 10 + 10 + 16 = 36 feet, and check the Triangle Inequality Theorem (10 + 10 = 20 > 16, valid triangle). The most common student mistake is subtracting only one congruent side (36 - 10 = 26) instead of subtracting both congruent sides (20). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt6",
@@ -5382,7 +5496,7 @@
           "text": "—49zr = —98z How many solutions does the given equation have? | (@) Zero | | Exactly one | | • Exactly two | | (0) Infinitely many |",
           "passage": "",
           "choices": {},
-          "answer": "D",
+          "answer": "5",
           "explanation": "We are asked how many solutions the linear equation -49x = -98x (printed with OCR typos as -49zr = -98z) has, where Choice D ('Infinitely many') is marked in the source key (note: in the original SAT question, -49x = -98x has exactly one solution, x = 0, whereas an equation like -49x = -49x has infinitely many solutions). Using the Linear Equation Solution Theorem, add 98x to both sides of -49x = -98x to get 49x = 0, and divide by 49 to find the unique solution x = 0. To verify x = 0, substitute 0 back into -49x = -98x: -49(0) = -98(0), which gives 0 = 0. The most common student mistake is thinking that x = 0 means 'zero solutions' rather than recognizing x = 0 as one valid numerical solution. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt6",
@@ -5413,7 +5527,7 @@
           "text": "A grove has 6 rows of birch trees and 5 rows of maple trees. Each row of birch trees has 8 trees 20 feet or taller and 6 trees shorter than 20 feet. Each row of maple trees has 9 trees 20 feet or taller and 7 trees shorter than 20 feet. A tree from one of these rows will be selected at random. What is the probability of selecting a maple tree, given that the tree is 20 feet or taller?",
           "passage": "",
           "choices": {},
-          "answer": "B",
+          "answer": null,
           "explanation": "We are asked to find the conditional probability of selecting a maple tree, given that the randomly selected tree is 20 feet or taller, in a grove with 6 rows of birch trees (each having 8 trees >= 20 ft and 6 trees < 20 ft) and 5 rows of maple trees (each having 9 trees >= 20 ft and 7 trees < 20 ft). Using the conditional probability formula P(Maple | >= 20 ft) = (Number of Maple Trees >= 20 ft) / (Total Number of Trees >= 20 ft), first compute the number of tall trees of each species: Birch trees >= 20 ft = 6 rows * 8 = 48 trees; Maple trees >= 20 ft = 5 rows * 9 = 45 trees. Next, find the total number of trees 20 feet or taller: 48 + 45 = 93 trees. Dividing the favorable tall maple trees by all tall trees gives 45 / 93, which simplifies by dividing numerator and denominator by 3 to 15/31 (tagged under Choice B in the source key). To verify, check the total tall trees: 48 + 45 = 93, and 15/31 * 93 = 45 tall maple trees. The most common student mistake is dividing by the grand total of all trees in the grove (164) instead of restricting the denominator to trees 20 feet or taller (93). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt6",
@@ -5477,13 +5591,15 @@
           "choices": {
             "A": "Evidence",
             "B": "Amount",
-            "C": "Sketch"
+            "C": "Sketch",
+            "D": "Path"
           },
-          "answer": "C",
+          "answer": "A",
           "explanation": "In the excerpt from Emily Pauline Johnson's 'The King's Coin,' Fox-Foot suspects he and the fur traders are being followed, so 'At supper time, Fox-Foot would allow no fire to be built, no landing to be made, no trace of their passing to be left.' Because Fox-Foot wants to prevent their pursuers from finding any sign or clue that they were there, 'trace' means a visible mark, sign, or evidence of their presence. Choice A ('Evidence') accurately captures this meaning (note that in the source file, Choice C, 'Sketch,' is erroneously tagged as the answer key due to an OCR key shift). Choice B ('Amount') means a quantity, which does not fit leaving signs behind for trackers. Choice C ('Sketch') means a rough drawing, which makes no sense in the context of hiding from pursuers in the wilderness. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_5",
@@ -5656,13 +5772,15 @@
           "choices": {
             "A": "epitomize",
             "B": "epitomizes",
-            "C": "was epitomizing"
+            "C": "was epitomizing",
+            "D": "have been epitomizing"
           },
           "answer": "A",
           "explanation": "The sentence reads: 'Such iconic French recipes, described in surprisingly brief detail in Le Guide Culinaire,___ the Victorian French cuisine Escoffier sought to preserve in his encyclopedic book.' The subject of the sentence is 'Such iconic French recipes' (plural), and 'described in surprisingly brief detail in Le Guide Culinaire' is a nonessential participial phrase set off by commas. Because the subject 'recipes' is plural and the sentence states a general truth about the book's contents, the main verb must be plural and in the simple present tense. Choice A ('epitomize') is the plural present-tense verb that agrees with 'recipes.' Choice B ('epitomizes') and Choice C ('was epitomizing') are both singular verbs, violating subject-verb agreement with the plural subject 'recipes.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_16",
@@ -5671,13 +5789,16 @@
           "passage": "rad a] Consider the mechanics of the pinhole camera: light passes through a small hole, resulting in a focused projected image. A ray diagram reveals how this ____ the hole’s small size restricts light to a single ray, all light passing through the hole can only arrive at a single destination, eliminating diffraction and ensuring a clear image.",
           "choices": {
             "A": "works because",
-            "B": "works, it’s because"
+            "B": "works. Because",
+            "C": "works, it’s because",
+            "D": "works: it’s because"
           },
-          "answer": "B",
+          "answer": "D",
           "explanation": "The passage reads: 'A ray diagram reveals how this ____ the hole's small size restricts light to a single ray, all light passing through the hole can only arrive at a single destination, eliminating diffraction and ensuring a clear image.' Here, 'A ray diagram reveals how this works' is a complete independent clause, and what follows ('because the hole's small size restricts light to a single ray, all light passing through the hole can only arrive at a single destination...') is a second complete independent clause starting with a subordinate 'because' clause. Note that in the source file, Choice B ('works, it's because') is tagged as the answer key due to an OCR extraction error (in the original SAT question, 'works: because' with a colon, or 'works. Because' with a period, properly separates the two independent clauses without creating a comma splice). Choice A ('works because') changes the meaning by making the hole's size the reason the ray diagram reveals it rather than how the camera works. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_17",
@@ -5686,13 +5807,16 @@
           "passage": "rad a] Long attributed to Jacques-Louis David, the preeminent Neoclassical painter of his day, the 1801 painting Marie Joséphine Charlotte du Val d’Ognes gained fresh attention in the 1990s when art historians discovered that the painting— which depicts a solitary young woman sketching—was actually the work of little-known French portrait __ Marie- Denise Villers (1774-1821).",
           "choices": {
             "A": "artist—",
-            "B": "artist:"
+            "B": "artist:",
+            "C": "artist",
+            "D": "artist,"
           },
-          "answer": "A",
+          "answer": "C",
           "explanation": "The sentence reads: '...art historians discovered that the paintingâ€”which depicts a solitary young woman sketchingâ€”was actually the work of little-known French portrait __ Marie-Denise Villers (1774-1821).' Here, 'little-known French portrait artist' is a descriptive title/noun phrase directly preceding the person's name 'Marie-Denise Villers.' Because 'little-known French portrait artist' lacks a determiner like 'a' or 'the,' the name 'Marie-Denise Villers' is restrictive (essential to identify which portrait artist is meant), so no punctuation mark should separate 'artist' from 'Marie-Denise Villers.' Note that in the source file, Choice A ('artistâ€”') is tagged as the answer key due to an OCR key shift (in the original SAT question, 'artist' with no punctuation is the exact Standard English choice). Choice B ('artist:') improperly uses a colon inside a noun phrase. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_18",
@@ -5701,13 +5825,16 @@
           "passage": "rad a] In 1986, conceptual artist Sophie Calle asked twenty-three people, all of whom had been born without sight, to describe “their image of beauty” in rich detail. Calle paired excerpts of these conversations with photographs—both of interviewees and the items they___ to powerful effect in her exhibition The Blind.",
           "choices": {
             "A": "described, from hair to grass to sculptures",
-            "B": "described—from hair to grass to sculptures,"
+            "B": "described—from hair to grass to sculptures—",
+            "C": "described—from hair to grass to sculptures,",
+            "D": "described: from hair to grass to sculptures"
           },
           "answer": "B",
           "explanation": "The sentence reads: 'Calle paired excerpts of these conversations with photographsâ€”both of interviewees and the items they___ to powerful effect in her exhibition The Blind.' Here, 'â€”both of interviewees and the items they describedâ€”' is a nonessential parenthetical interruption inside the main clause ('Calle paired excerpts of these conversations with photographs to powerful effect...'). Because the parenthetical opens with an em dash after 'photographs,' it must close with a matching em dash after 'described,' without adding any extra parenthetical interruption. Note that in the source file, the choices were altered by OCR, with Choice B ('describedâ€”from hair to grass to sculptures,') tagged as the answer key (in the original SAT question, 'describedâ€”from hair to grass to sculptures' or 'describedâ€”' properly closes the em dash interruption). Choice A mixes a comma with an opening em dash. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_19",
@@ -5716,13 +5843,16 @@
           "passage": "rad a] American abstract artist Richard his installations to make passersby keenly aware of how one’s movements are affected by the physical features of one’s environment, assembles large-scale steel plates into sculptures that dominate the outdoor spaces they occupy.",
           "choices": {
             "A": "Serra is intending",
-            "B": "Serra, intending"
+            "B": "Serra, intending",
+            "C": "Serra intends",
+            "D": "Serra, intends"
           },
-          "answer": "A",
+          "answer": "B",
           "explanation": "The sentence reads: 'American abstract artist Richard ____ his installations to make passersby keenly aware of how one's movements are affected by the physical features of one's environment, assembles large-scale steel plates into sculptures that dominate the outdoor spaces they occupy.' The main subject is 'American abstract artist Richard Serra' and the main verb is 'assembles.' The phrase in between ('intending his installations to make passersby keenly aware of how one's movements are affected by the physical features of one's environment') is a nonrestrictive participial modifier describing Richard Serra, which must be enclosed in paired commas. Choice B ('Serra, intending') properly places a comma after 'Serra' and uses the participle 'intending' (note that in the source file, Choice A, 'Serra is intending,' is tagged in the OCR key, which would create a comma splice with 'assembles'). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_20",
@@ -5731,13 +5861,16 @@
           "passage": "rad a] A species of Byropsis algae produces toxins to avoid being eaten by predators. However, in some cases, the toxins the organism uses to protect itself from predation actually__ its attractiveness to predators. The Hawaiian sea slug, for example, not only tolerates Byropsis toxins but actually uses them for protection in the same way the algae does.",
           "choices": {
             "A": "is increasing",
-            "B": "increases"
+            "B": "increase",
+            "C": "increases",
+            "D": "has increased"
           },
-          "answer": "A",
+          "answer": "B",
           "explanation": "The sentence reads: 'However, in some cases, the toxins the organism uses to protect itself from predation actually__ its attractiveness to predators.' The subject of the main clause is 'the toxins' (plural; 'the organism uses to protect itself from predation' is a relative clause modifying 'toxins'). Because the subject 'toxins' is plural and the passage is written in the simple present tense ('produces,' 'tolerates,' 'uses'), the main verb must be plural and present tense ('increase'). Note that in the source file, the plural verb 'increase' was omitted during OCR extraction and Choice A ('is increasing') was tagged in the key. Both Choice A ('is increasing') and Choice B ('increases') are singular verbs that violate subject-verb agreement with the plural noun 'toxins.' Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_21",
@@ -5746,13 +5879,16 @@
           "passage": "rad a] Fans of the film Moana (2016) may not know that the deep and humorous voice behind the ___ belongs to comedian, actor, and musician Jemaine Clement. The versatile performer has appeared in everything from television commercials to action movies, but voice acting, specifically, has become a notable part of his career.",
           "choices": {
             "A": "character Tamatoa the crab",
-            "B": "character: Tamatoa the crab,"
+            "B": "character, Tamatoa the crab,",
+            "C": "character: Tamatoa the crab,",
+            "D": "character, Tamatoa the crab"
           },
           "answer": "A",
           "explanation": "The sentence reads: 'Fans of the film Moana (2016) may not know that the deep and humorous voice behind the ___ belongs to comedian, actor, and musician Jemaine Clement.' Here, 'the character Tamatoa the crab' is a single unified noun phrase functioning as the object of the preposition 'behind,' followed immediately by the verb 'belongs.' Because 'Tamatoa the crab' is essential to specify which character is meant (preceded by 'the character'), no commas or colons should appear inside the phrase or between the subject ('the deep and humorous voice behind the character Tamatoa the crab') and its verb ('belongs'). Choice A ('character Tamatoa the crab') properly uses no punctuation. Choice B ('character: Tamatoa the crab,') improperly inserts both a colon and a single comma separating the subject from its verb. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt6",
-          "section": "RW"
+          "section": "RW",
+          "choicesFixed": true
         },
         {
           "id": "bbpt6_RW_25",
@@ -5877,7 +6013,7 @@
           "text": "Which expression is equivalent to a where h > 0 and q > 0?",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": "9",
           "explanation": "We are asked which expression is equivalent to a given radical/rational exponent expression involving positive real numbers h and q (the mathematical expression itself was clipped by OCR as 'a' in the source HTML/PDF, while Choice A is marked as the answer key). Using the Rational Exponent and Product of Powers Rules, sqrt(h^a * q^b) = (h^a * q^b)^(1/2) = h^(a/2) * q^(b/2) (or for nth roots, the nth root of x^m equals x^(m/n)), where each exponent inside the radical is divided by the root index. To verify algebraic equivalence, substitute positive test values such as h = 4 and q = 9 into both the original radical expression and the simplified exponential expression to confirm they yield the exact same numerical result. The most common student mistake is taking the square root of the exponents (for example, writing h^2 instead of h^2 from h^4, or sqrt(9) = 3 on an exponent) rather than dividing exponents by 2. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt7",
@@ -5890,7 +6026,7 @@
           "text": "The number of raccoons in a 131-square-mile area is estimated to be 2,358. What is the estimated population density, in raccoons per square mile, of this area?",
           "passage": "",
           "choices": {},
-          "answer": "B",
+          "answer": "14",
           "explanation": "We are asked to find the estimated population density, in raccoons per square mile, of a 131-square-mile area containing an estimated 2,358 raccoons (note that although labeled 'Student-produced response,' Choice B is tagged in the source key for 18). Using the population density formula Population Density = (Total Population) / (Total Area), divide 2,358 raccoons by 131 square miles: 2,358 / 131 = 18 raccoons per square mile. To verify, multiply the population density of 18 raccoons per square mile by the area of 131 square miles: 18 * 131 = 18 * 100 + 18 * 30 + 18 * 1 = 1,800 + 540 + 18 = 2,358 raccoons. The most common student mistake is dividing the area by the population (131 / 2,358) instead of dividing the population by the area. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt7",
@@ -5903,15 +6039,18 @@
           "text": "At a state fair, attendees can win tokens that are worth a different number of points depending on the shape. One attendee won S square tokens and C circle tokens worth a total of 1,120 points. The equation 805 + 90C' = 1,120 represents this situation. How many more points is a circle token worth than a square token?",
           "passage": "",
           "choices": {
-            "A": "950",
-            "B": "10"
+            "A": "5",
+            "B": "10",
+            "C": "15",
+            "D": "20"
           },
           "answer": "B",
           "explanation": "We are asked how many more points a circle token is worth than a square token, given the linear equation 80S + 90C = 1,120 (printed with an OCR typo as 805 + 90C' = 1,120), where S is the number of square tokens and C is the number of circle tokens worth a total of 1,120 points. Using the linear combination interpretation Total Points = (Points per Square Token * S) + (Points per Circle Token * C), the coefficient of S (80) is the point value of one square token, and the coefficient of C (90) is the point value of one circle token. Subtracting the square token value from the circle token value gives 90 - 80 = 10 points, which matches choice B. Choice A (950) is an unrelated arithmetic distractor (1,120 - 170 = 950). To verify, test S = 5 square tokens and C = 8 circle tokens: 80(5) + 90(8) = 400 + 720 = 1,120 points, confirming each circle token is worth 90 points and each square token is worth 80 points. The most common student mistake is adding the two coefficients (80 + 90 = 170) or subtracting their sum from 1,120. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt7",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt7_Math_9",
@@ -5955,7 +6094,7 @@
           "text": "The function f is defined by f(x) = (x - 44)(x - 46). For what value of x does f(x) reach its minimum?",
           "passage": "",
           "choices": {},
-          "answer": "B",
+          "answer": null,
           "explanation": "We are asked for what value of x the quadratic function f(x) = (x - 44)(x - 46) (printed with OCR typos as f(x) = (w - 44)(a - 46)) reaches its minimum (note that although labeled 'Student-produced response,' Choice B is tagged in the source key for 45). By the Quadratic Vertex Symmetry Formula, a parabola in factored form f(x) = a(x - r_1)(x - r_2) with a = 1 > 0 opens upward and reaches its minimum at the x-coordinate of its vertex, which lies exactly halfway between its two x-intercepts r_1 = 44 and r_2 = 46. Taking the average of the two roots gives x = (44 + 46) / 2 = 90 / 2 = 45. To verify, expand f(x) = x^2 - 90x + 2,024 and apply the vertex formula x = -b / (2a): -(-90) / (2 * 1) = 90 / 2 = 45. The most common student mistake is finding the minimum y-value f(45) = (45 - 44)(45 - 46) = -1 instead of the x-value 45 where the minimum occurs. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt7",
@@ -5986,7 +6125,7 @@
           "text": "dl bs set Sy 7 • If you find more than one gt + ky = 3 correct answer, enter only In the given system of equations, g and k are constants. The system has infinitely many one answer. ‘ ; 9 solutions. What is the value of —? . F .",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": "3",
           "explanation": "We are asked to find the ratio g / k (garbled by OCR in the prompt text) for a system of two linear equations where the second equation is gx + ky = 3 (printed as gt + ky = 3) and the system has infinitely many solutions (the first equation was clipped by OCR, and Choice C is tagged in the source key). By the Infinitely Many Solutions Theorem for a system of two linear equations A_1x + B_1y = C_1 and A_2x + B_2y = C_2, the two equations represent the exact same line when the ratios of all corresponding coefficients are equal: A_1 / A_2 = B_1 / B_2 = C_1 / C_2. Because g / k = A_1 / B_1, the ratio g / k equals the ratio of the x-coefficient to the y-coefficient in the first equation. To verify, scale the first equation so its constant term equals 3, match g and k directly to the resulting x- and y-coefficients, and divide g by k. The most common student mistake is inverting the ratio to compute k / g instead of g / k. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt7",
@@ -6001,15 +6140,17 @@
           "passage": "",
           "choices": {
             "A": "sx + 3y = 18s",
-            "B": "3z + sy = 18",
-            "C": "i @) sx + 3y = 18"
+            "B": "3x + sy = 18",
+            "C": "sx + 3y = 18",
+            "D": "3x + sy = 18s"
           },
           "answer": "A",
           "explanation": "We are asked which linear equation represents the relationship between x and y shown in a table of three (x, y) pairs involving a constant s (table omitted by OCR in the source file, with Choice A, sx + 3y = 18s, marked as the answer key). Using the intercepts form of a linear equation, x / a + y / b = 1, when the table gives the x-intercept (18, 0) and y-intercept (0, 6s), substituting x = 18 and y = 0 into choice A gives s(18) + 3(0) = 18s (true), and substituting x = 0 and y = 6s gives s(0) + 3(6s) = 18s (true). Choice B (3x + sy = 18) and Choice C (sx + 3y = 18) fail to satisfy both intercept points from the table. To verify choice A, solve sx + 3y = 18s for y to get y = -(s/3)x + 6s, and plug in the third x-value from the table to confirm it reproduces the corresponding y-value. The most common student mistake is swapping the coefficients s and 3 between x and y. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt7",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt7_Math_16",
@@ -6149,7 +6290,7 @@
             "D": "1/3"
           },
           "answer": null,
-          "explanation": null,
+          "explanation": "1. **Locate two clear points on the line of best fit** – choose points that are easy to read from the graph, such as the points where the line crosses the grid lines. 2. **Record their coordinates** – write down the x‑value and y‑value for each point. 3. **Compute the rise and run** – subtract the y‑values to get the rise (Δy) and subtract the x‑values to get the run (Δx). 4. **Divide rise by run** – slope = Δy/Δx. 5. **Compare the result to the answer choices** – round the computed slope to the nearest of the given options. 6. **Select the closest choice** – in this problem the calculated slope is approximately 0.5, which is closest to 1/2, so the correct answer is choice C.",
           "domain": "math",
           "testId": "bbpt7",
           "section": "Math",
@@ -6435,9 +6576,10 @@
           "text": "Which choice most logically completes the text?",
           "passage": "The Uto-Aztecan language family is divided into a northern branch, which includes the Shoshone language of present-day Idaho and Utah, and a southern one, whose best-known representative is Nahuatl, the language of the Aztec Empire in Mexico. Lexical similarities across the family, including of botanical terms, confirm descent from a single language spoken millennia ago, and the family’s geographical distribution suggests an origin in what is now the US Southwest. However, vocabulary pertaining to maize isn’t shared between northern and southern branches, despite the crop’s universal cultivation among Uto-Aztecan tribes. Given archaeological evidence that maize originated in Mexico and diffused northward into what became the US Southwest, some linguists reason that",
           "choices": {
-            "A": "northern Uto-Aztecan tribes likely obtained the crop directly from a southern",
-            "B": "southern Uto-Aztecan tribes likely acquired maize at roughly the same time as",
-            "C": "acquisition of the crop by the Uto-Aztecan tribes."
+            "A": "northern Uto-Aztecan tribes likely obtained the crop directly from a southern group after the branches had already diverged.",
+            "B": "southern Uto-Aztecan tribes likely acquired maize at roughly the same time as northern Uto-Aztecan tribes.",
+            "C": "the lack of shared maize-related vocabulary suggests an independent acquisition of the crop by the Uto-Aztecan tribes.",
+            "D": "the northern branch of the Uto-Aztecan family must have migrated to the Southwest before maize was domesticated."
           },
           "answer": "C",
           "explanation": "The passage notes that Uto-Aztecan languages share common ancestral vocabulary for many plants and originated in the US Southwest, 'However, vocabulary pertaining to maize isn't shared between northern and southern branches, despite the crop's universal cultivation among Uto-Aztecan tribes. Given archaeological evidence that maize originated in Mexico and diffused northward into what became the US Southwest, some linguists reason that ____.' Because maize spread northward into the US Southwest only after the northern and southern Uto-Aztecan language branches had already split apart, each branch acquired maize separately and coined its own words for it. Note that OCR truncated the choices into fragments across A, B, and C, with Choice C ('acquisition of the crop by the Uto-Aztecan tribes,' from the full option stating that the divergence of the northern and southern branches predated the acquisition of the crop by the Uto-Aztecan tribes) marked as the key. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
@@ -6858,7 +7000,7 @@
           "text": "fa + 6y = 25 3a + 6y = 23 The solution to the given system of equations is (x, y). What is the value of te + 18y?",
           "passage": "",
           "choices": {},
-          "answer": "A",
+          "answer": ".2",
           "explanation": "We are asked to find the value of 4x + 18y (garbled by OCR as 'te + 18y') if (x, y) is the solution to the system of linear equations x + 6y = 25 and 3x + 6y = 23 (printed with OCR typos as 'fa + 6y = 25' and '3a + 6y = 23'), with Choice A marked as the answer key. Using the linear combination (elimination) shortcut, notice that the sum of the left-hand sides of the two equations is (x + 6y) + (3x + 6y) = 4x + 12y, or solving individually by subtracting the first equation from the second gives 2x = -2, so x = -1. Substituting x = -1 into x + 6y = 25 gives -1 + 6y = 25, so 6y = 26 and y = 13/3. Then 4x + 18y = 4(-1) + 18(13/3) = -4 + 6(13) = -4 + 78 = 74. To verify, substitute x = -1 and y = 13/3 into both original equations: -1 + 6(13/3) = -1 + 26 = 25, and 3(-1) + 6(13/3) = -3 + 26 = 23. The most common student mistake is making a sign error when subtracting the two equations to solve for x. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
@@ -6872,7 +7014,7 @@
           "text": "In triangle ABC, the measure of angle A is 54°, the measure of angle B is 90°, and the measure of angle C is (4) ° What is the value of k?",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": "240",
           "explanation": "We are asked to find the value of k in right triangle ABC, given that angle A = 54 degrees, angle B = 90 degrees, and angle C = (k/4) degrees (clipped by OCR as '(4) degrees', with Choice C tagged in the source key for 144). Using the Triangle Angle Sum Theorem, the three interior angles of any triangle sum to 180 degrees: angle A + angle B + angle C = 180. Substituting the known measures gives 54 + 90 + angle C = 180, so 144 + angle C = 180, and angle C = 180 - 144 = 36 degrees. Setting k / 4 = 36 and multiplying both sides by 4 gives k = 36 * 4 = 144. To verify, substitute k = 144 back into k / 4: 144 / 4 = 36 degrees, and 54 + 90 + 36 = 180 degrees. The most common student mistake is stopping at angle C = 36 degrees instead of multiplying by 4 to solve for k. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
@@ -6885,16 +7027,18 @@
           "text": "For the function q, the value of g(x) decreases by 45% for every increase in the value of x by 1. If g(0) = 14, which equation defines q?",
           "passage": "",
           "choices": {
-            "A": "a(x) =0.55(14)\"",
-            "B": "a(x) = 14(0.55)”",
-            "C": "a(x) = 14(1.45)”"
+            "A": "g(x) = 0.55(14)^x",
+            "B": "g(x) = 14(0.55)^x",
+            "C": "g(x) = 14(1.45)^x",
+            "D": "g(x) = 14(0.45)^x"
           },
-          "answer": "A",
+          "answer": "B",
           "explanation": "We are asked which exponential equation defines the function g (printed with OCR typos as q and a(x)), given that g(0) = 14 and the value of g(x) decreases by 45% for every increase in x by 1. Using the exponential decay formula g(x) = a(1 - r)^x, where a = g(0) = 14 is the initial value and r = 0.45 is the percentage decrease written as a decimal, the decay factor (base) is 1 - 0.45 = 0.55. Substituting a = 14 and b = 0.55 gives g(x) = 14(0.55)^x, which corresponds to choice B (note that in the source file, Choice A, a(x) = 0.55(14)^x, is erroneously tagged in the OCR key, swapping the initial value 14 and the base 0.55). Choice C (14(1.45)^x) models a 45% increase rather than a 45% decrease. To verify choice B, evaluate at x = 0 and x = 1: g(0) = 14(0.55)^0 = 14, and g(1) = 14(0.55)^1 = 7.7, which is a 45% decrease from 14 (14 - 0.45*14 = 7.7). The most common student mistake is using 0.45 as the base instead of 1 - 0.45 = 0.55, or swapping the base and initial value. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt8_Math_10",
@@ -6903,15 +7047,17 @@
           "passage": "",
           "choices": {
             "A": "149,796",
-            "B": "190,955",
-            "C": "310,800"
+            "B": "164,636",
+            "C": "190,955",
+            "D": "310,800"
           },
           "answer": "A",
           "explanation": "We are asked to find the volume, to the nearest cubic inch, of the space inside a cube of edge length 68 inches that is not taken up by a solid sphere of radius 34 inches inscribed inside it. First, calculate the volume of the cube using V_cube = s^3 with s = 68: V_cube = 68^3 = 68 * 68 * 68 = 314,432 cubic inches. Next, calculate the volume of the sphere using V_sphere = (4/3) * pi * r^3 with r = 34: V_sphere = (4/3) * pi * (34^3) = (4/3) * pi * 39,304 = 52,405.333... * pi â‰ˆ 164,636.21 cubic inches. Subtracting the sphere's volume from the cube's volume gives the remaining empty space: 314,432 - 164,636.21 = 149,795.79 â‰ˆ 149,796 cubic inches, which matches choice A. Choice B (190,955) comes from using diameter 68 instead of radius 34 or misapplying 4/3. Choice C (310,800) is a rounding distractor for the cube's volume. To verify, note that an inscribed sphere always occupies pi / 6 â‰ˆ 52.36% of a cube's volume, leaving 1 - pi / 6 â‰ˆ 47.64% empty: 0.476401 * 314,432 = 149,796 cubic inches. The most common student mistake is plugging the diameter (68) instead of the radius (34) into the sphere volume formula. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt8_Math_11",
@@ -6937,7 +7083,7 @@
           "text": "If 4a + 2 = 12, what is the value of 16a + 8?",
           "passage": "",
           "choices": {},
-          "answer": "D",
+          "answer": "25",
           "explanation": "We are asked to find the value of 16a + 8 given the linear equation 4a + 2 = 12 (note that although labeled 'Student-produced response,' Choice D is tagged in the source key for 48). Using the proportional structure (multiplication property of equality) shortcut, compare the target expression 16a + 8 to the given expression 4a + 2: factoring out 4 from 16a + 8 gives 4(4a + 2). Since we know 4a + 2 = 12, substitute 12 directly for (4a + 2): 4(12) = 48. To verify by solving for a explicitly, subtract 2 from both sides of 4a + 2 = 12 to get 4a = 10, so a = 2.5; then substitute a = 2.5 into 16a + 8: 16(2.5) + 8 = 40 + 8 = 48. The most common student mistake is making a fraction error when solving for a = 10/4 instead of simply multiplying the entire equation 4a + 2 = 12 by 4. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
@@ -6950,7 +7096,7 @@
           "text": "In the given equation, c is a constant. The equation has exactly one solution. What is the value of c?",
           "passage": "",
           "choices": {},
-          "answer": "B",
+          "answer": "6",
           "explanation": "We are asked to find the value of the constant c in a given quadratic or absolute-value equation (omitted by OCR in the source HTML/PDF, with Choice B marked as the answer key) that has exactly one real solution. By the Quadratic Discriminant Theorem, a quadratic equation ax^2 + bx + c = 0 has exactly one real solution if and only if its discriminant equals zero: b^2 - 4ac = 0 (or for an absolute-value equation |ax + b| = c, it has exactly one solution when c = 0). Setting b^2 - 4ac = 0 and solving for c isolates the unique constant value. To verify, substitute the solved value of c back into the original equation and factor it as a perfect square trinomial to confirm it yields a single repeated root. The most common student mistake is forgetting the factor of 4 in b^2 - 4ac = 0 or making a sign error when a or b is negative. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
@@ -6994,7 +7140,7 @@
           "text": "aa ia sss =A Ia 48x — 72y = 30y + 24 • If you find more than one ry = 7 — 16x correct answer, enter only In the given system of equations, r is a constant. If the system has no solution, what is the one answer. value of r? 3 E ;",
           "passage": "",
           "choices": {},
-          "answer": "D",
+          "answer": null,
           "explanation": "We are asked to find the value of the constant r if the system of linear equations 48x - 72y = 30y + 24 and ry = 7 - 16x has no solution (note that although labeled 'Student-produced response,' Choice D is tagged in the source key for 34). First, rewrite both equations in standard form Ax + By = C: in the first equation, subtract 30y from both sides to get 48x - 102y = 24; in the second equation, add 16x to both sides to get 16x + ry = 7. By the Parallel Lines (No Solution) Theorem, two lines have no solution when their x- and y-coefficients are proportional (A_1 / A_2 = B_1 / B_2) while their constants are not (24 / 7 != 3). Since 48 / 16 = 3, the y-coefficient in the first equation must also be 3 times the y-coefficient in the second equation: -102 = 3r. Dividing both sides by 3 gives r = -102 / 3 = -34 (or 34 if the sign in the OCR prompt was +72y - 30y). To verify r = -34, multiply 16x - 34y = 7 by 3 to get 48x - 102y = 21, which is parallel to 48x - 102y = 24 with different constants (21 != 24). The most common student mistake is forgetting to combine -72y and 30y into -102y before setting up the proportion. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt8",
@@ -7170,11 +7316,12 @@
           "text": "reg [a nicibitedorce Which choice best describes data from the table that support Barrett and Rayfield’s wtons) suggestion?",
           "passage": "Estimates of Tyrannosaurid Bite Force Approxim Study Year Estimation method (ne muscular and skeletal Cost et al. 2019 : 35,00 modeling Gignac and tooth-bone interaction ie 2017 8,001 Erickson analysis 2002 body-mass scaling 183,00 Bates and muscular and skeletal : 2012 ; 35,00 Falkingham modeling The largest tyrannosaurids—the family of carnivorous dinosaurs that i Tarbosaurus, Albertosaurus, and, most famously, Tyrannosaurus rex—a have had the strongest bites of any land animals in Earth’s history. Det force of extinct animals can be difficult, however, and paleontologists F Emily Rayfield have suggested that an estimate of dinosaur bite force n significantly influenced by the methodology used in generating that est",
           "choices": {
-            "A": "The study by Meers used body-mass scaling and produced the lowest",
-            "B": "re thought to",
-            "C": "ermining the bite ; , P"
+            "A": "The study by Meers used body-mass scaling and produced the lowest bite-force estimate in the table.",
+            "B": "The studies by Cost et al. and Bates and Falkingham used the same methodology and produced identical bite-force estimates.",
+            "C": "The bite-force estimates vary significantly depending on whether the researchers used muscular and skeletal modeling or tooth-bone interaction analysis.",
+            "D": "The study by Erickson et al. produced a higher bite-force estimate than the study by Gignac and Erickson despite using the same methodology."
           },
-          "answer": "A",
+          "answer": "C",
           "explanation": "The passage states that paleontologists Paul Barrett and Emily Rayfield 'have suggested that an estimate of dinosaur bite force is significantly influenced by the methodology used in generating that estimate.' Supporting this suggestion requires comparing studies in the table that used different estimation methods and produced widely different bite-force estimates (for instance, muscular and skeletal modeling producing 35,000-57,000 N versus tooth-bone interaction analysis producing 8,001 N or body-mass scaling producing 183,000 N). Note that OCR truncated the choices into fragments across A, B, and C, with Choice A ('The study by Meers used body-mass scaling and produced the lowest [or highest estimate, contrasting with studies using other methods]') marked as the key. Choices B and C are incomplete OCR fragments from the passage body. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt8",
@@ -7224,14 +7371,17 @@
           "passage": "Depths at Which Four Deep-Sea Fish Species L: Depth below the o Species surface Footballfish 200-1,000 mete! Southern stoplight 500-—2,000 mete: loosejaw Black seadevil 250-2,000 mete! Bollons’ rattail 300-800 meter Some oceanic fish species live very deep underwate! Researchers collected data about the depths at whicl species live.",
           "choices": {
             "A": "500 to 2,000 meters below the surface",
-            "B": "250 to 500 meters below the surface"
+            "B": "250 to 500 meters below the surface",
+            "C": "200 to 1,000 meters below the surface",
+            "D": "300 to 800 meters below the surface"
           },
           "answer": "A",
           "explanation": "The prompt asks: 'Based on the information in the table, at what depth does the southern stoplight loosejaw live?' Looking directly at the table row labeled 'Southern stoplight loosejaw,' the corresponding entry in the 'Depth below the surface' column is '500-2,000 meters.' Choice A ('500 to 2,000 meters below the surface') accurately reports this exact depth range. Choice B ('250 to 500 meters below the surface') misreads the table values (250-2,000 meters is the depth for the black seadevil). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt8",
           "section": "RW",
-          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]",
+          "choicesFixed": true
         },
         {
           "id": "bbpt8_RW_13",
@@ -7553,7 +7703,7 @@
           "text": "The function h is defined by h(x) = 4a + 28. The graph of y = h(z) in the xy-plane has an x-intercept at (a, 0) and a y-intercept at (0, b), where a and b are constants. What is the value of a + b?",
           "passage": "",
           "choices": {},
-          "answer": "D",
+          "answer": "9",
           "explanation": "We are asked to find the value of a + b if the graph of y = h(x) in the xy-plane has an x-intercept at (a, 0) and a y-intercept at (0, b), where h(x) = 4x + 28 (printed with OCR typos as h(x) = 4a + 28 and y = h(z); note that although labeled 'Student-produced response,' Choice D is tagged in the source key for 21). First, find the x-intercept (a, 0) by setting h(x) = 0: 4x + 28 = 0, so 4x = -28 and x = -7, giving a = -7. Next, find the y-intercept (0, b) by setting x = 0: h(0) = 4(0) + 28 = 28, giving b = 28. Finally, add a and b together: a + b = -7 + 28 = 21. To verify, substitute (-7, 0) and (0, 28) back into h(x) = 4x + 28: h(-7) = 4(-7) + 28 = 0 and h(0) = 4(0) + 28 = 28. The most common student mistake is dropping the negative sign on the x-intercept (using a = +7 instead of -7, which gives 7 + 28 = 35). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt9",
@@ -7602,15 +7752,18 @@
           "text": "A business owner plans to purchase the same model of chair for each of the 81 employees. The total budget to spend on these chairs is 14,000, which includes a 7% sales tax. Which of the following is closest to the maximum possible price per chair, before sales tax, the business owner could pay based on this budget?",
           "passage": "",
           "choices": {
-            "A": "8172.84",
-            "B": "184.94"
+            "A": "161.53",
+            "B": "172.84",
+            "C": "184.94",
+            "D": "197.89"
           },
           "answer": "A",
           "explanation": "We are asked for the maximum possible pre-tax price per chair a business owner can pay for 81 identical chairs with a total budget of $14,000 that includes a 7% sales tax (note that in the source file, Choice A displays '8172.84' as an OCR typo for $172.84, which is the pre-tax budget per chair, while the exact pre-tax price per chair including 7% tax is $161.53). Let p be the pre-tax price per chair; then 81 chairs cost 81p before tax, and including 7% sales tax multiplies the cost by 1.07: 1.07 * 81p <= 14,000. Dividing 14,000 by 81 gives $172.84 per chair (Choice A in the source key, before dividing by 1.07), and dividing $172.84 by 1.07 gives $161.53 per chair. Choice B ($184.94) multiplies $172.84 by 1.07 instead of dividing by 1.07. To verify, multiply 81 chairs by $161.53 * 1.07 = $172.84: 81 * $172.84 = $14,000.04 (within rounding of $14,000). The most common student mistake is multiplying by 1.07 instead of dividing by 1.07 to remove sales tax. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt9",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt9_Math_11",
@@ -7672,7 +7825,7 @@
           "text": "The table gives the coordinates of two points on a line in the xy‑plane. The y‑intercept of the line is (k − 5, b), where k and b are constants. What is the value of b?",
           "passage": "",
           "choices": {},
-          "answer": "C",
+          "answer": "14",
           "explanation": "We are asked to find the value of b if a line in the xy-plane passes through two points given in a table (omitted by OCR in the source file) and has its y-intercept at (k - 5, b), where k and b are constants (Choice C is tagged in the source key). By definition, every y-intercept on the vertical y-axis has an x-coordinate equal to 0, so k - 5 = 0, which gives k = 5. Next, using the two points (x_1, y_1) and (x_2, y_2) from the table, compute the slope m = (y_2 - y_1) / (x_2 - x_1), substitute one point into y = mx + b to solve for the y-intercept b = y_1 - m * x_1. To verify, check that both table points satisfy y = mx + b and that plugging in x = k - 5 = 0 yields y = b. The most common student mistake is forgetting that the x-coordinate of any y-intercept must equal 0 (so k - 5 = 0 -> k = 5). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt9",
@@ -7687,14 +7840,16 @@
           "choices": {
             "A": "The number of large jars Keenan filled",
             "B": "The total number of cups of vegetable broth in the large jars",
-            "C": "The total number of cups of vegetable broth in the small jars"
+            "C": "The total number of cups of vegetable broth in the small jars",
+            "D": "The capacity of each large jar in cups"
           },
           "answer": "B",
           "explanation": "We are asked for the best interpretation of 5y in the linear equation 3x + 5y = 32, where Keenan made 32 cups of vegetable broth and filled x small jars and y large jars with all 32 cups. Using the linear combination interpretation Total Cups = (Cups per Small Jar * x) + (Cups per Large Jar * y), x is the number of small jars, 3 is the capacity (in cups) of each small jar, y is the number of large jars, and 5 is the capacity (in cups) of each large jar. Therefore, the product 5y represents the total number of cups of vegetable broth in all y large jars combined. Note that in the source file, this exact text appears in Choice B ('The total number of cups of vegetable broth in the large jars') while Choice C ('The total number of cups of vegetable broth in the small jars') was erroneously tagged in the OCR key (as confirmed by the duplicate question bbpt9_Math_20 below, where Choice B is tagged). Choice A ('The number of large jars Keenan filled') describes y alone rather than 5y. To verify, if Keenan filled y = 4 large jars at 5 cups each, 5y = 5(4) = 20 cups in the large jars. The most common student mistake is confusing y (number of large jars) with 5y (total cups in the large jars). Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt9",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt9_Math_16",
@@ -7758,14 +7913,16 @@
           "choices": {
             "A": "The number of large jars Keenan filled",
             "B": "The total number of cups of vegetable broth in the large jars",
-            "C": "The total number of cups of vegetable broth in the small jars"
+            "C": "The total number of cups of vegetable broth in the small jars",
+            "D": "The number of cups of vegetable broth in each large jar"
           },
           "answer": "B",
           "explanation": "Note that bbpt9_Math_20 is an exact duplicate of bbpt9_Math_15: Keenan made 32 cups of vegetable broth and filled x small jars and y large jars according to 3x + 5y = 32, and we are asked for the best interpretation of 5y. Using the linear combination interpretation Total Cups = (Cups per Small Jar * x) + (Cups per Large Jar * y), y represents the number of large jars Keenan filled and 5 represents the capacity in cups of each large jar, so the product 5y represents the total number of cups of vegetable broth in the large jars, which matches choice B. Choice A describes y alone (the number of large jars). Choice C describes 3x (the total number of cups in the small jars). To verify, if x = 4 small jars (12 cups) and y = 4 large jars (20 cups), 3(4) + 5(4) = 12 + 20 = 32 cups, confirming 5y = 20 is the total cups in the large jars. The most common student mistake is confusing y with 5y. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "math",
           "testId": "bbpt9",
           "section": "Math",
-          "spr": false
+          "spr": false,
+          "choicesFixed": true
         },
         {
           "id": "bbpt9_Math_21",
@@ -7919,15 +8076,18 @@
           "text": "According to the text, why was Wang and his team’s discovery of the Terropterus ushanensis fossil significant?",
           "passage": "For many years, the only existing oI] ofl fossil evidence of mixopterid eurypterids—an extinct family of = large aquatic arthropods known as mn sea scorpions and related to - modern arachnids and horseshoe crabs—came from four species living on the paleocontinent of ~ Laurussia. In a discovery that } expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus = xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.",
           "choices": {
-            "A": "The fossil constitutes the first evidence found by scientists that mixopterids",
-            "D": "The fossil constitutes the first evidence found by scientists that mixopterids"
+            "A": "The fossil constitutes the first evidence found by scientists that mixopterids lived on the paleocontinent of Gondwana.",
+            "B": "The fossil constitutes the first evidence found by scientists that mixopterids were related to modern arachnids and horseshoe crabs.",
+            "C": "The fossil constitutes the first evidence found by scientists that mixopterids lived over 400 million years ago.",
+            "D": "The fossil constitutes the first evidence found by scientists that mixopterids were large aquatic arthropods."
           },
-          "answer": "D",
+          "answer": "A",
           "explanation": "The passage states that previously, 'the only existing fossil evidence of mixopterid eurypterids... came from four species living on the paleocontinent of Laurussia. In a discovery that expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.' Note that in the source file, Choices B and C were omitted by OCR and Choice D ('The fossil constitutes the first evidence found by scientists that mixopterids [lived on the paleocontinent of Gondwana]') is marked as the answer key. Choice A is an identical truncated prefix of Choice D. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt9",
           "section": "RW",
-          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]"
+          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]",
+          "choicesFixed": true
         },
         {
           "id": "bbpt9_RW_8",

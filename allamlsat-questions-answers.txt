@@ -1,0 +1,59 @@
+Here is a categorized audit of all question IDs in the 442-question bank where the source HTML/PDF had an answer-key mismatch, missing/corrupted graph or table, missing passage/equation, or heavy OCR text/choice truncation.
+
+1. Answer-Key Mismatches & OCR Key Shifts (Math)
+
+• bbpt1_Math_6 (Q5): Key marks C ("increase by 7 units"), whereas maintaining a 35:10 ratio when width increases by 7 requires length to increase by 24.5 units (Choice A had "decrease by 24.5 units" due to an OCR typo).
+• bbpt1_Math_9 (Q8): Key marks C ("Increasing linear"), whereas a descending airplane models a decreasing linear function (omitted from choices by OCR).
+• bbpt10_Math_8 (Q44): Key marks C ("I and II"), whereas only Statement I (equal medians) is true; Data Set B has a wider spread and larger standard deviation.
+• bbpt11_Math_9 (Q88): Key marks B (188), which exceeds \(180^{\circ }\) for transversal angles with \(x = 22^\circ\).
+• bbpt2_Math_14 (Q129): Source prompt has OCR slope 2 instead of 9/5 and keys B (519.89, plugged into \(F(2.10)\)) instead of the temperature increase (\(3.78^{\circ }\text{F}\)).
+• bbpt4_Math_21 (Q217): Key marks B (30), whereas the given dimensions (\(h=90\), surface area \((7/4)K\)) solve to \(s = 60\).
+• bbpt5_Math_5 (Q246): Key marks B ((2, 5/2)), whereas substituting \(x = 2\) into \(5x = 2y\) gives (2, 5) (Choice A).
+• bbpt6_Math_8 (Q278): Key marks C (2,000(0.97)^x, a 3% decrease), whereas a 3% increase is 2,000(1.03)^x (Choice B).
+• bbpt6_Math_11 (Q281): Key marks B (48, which is \(6x\)), whereas the prompt asks for \(6x^2 = 384\).
+• bbpt6_Math_14 (Q284): Key marks D ("Infinitely many"), whereas \(-49x = -98x\) has one solution (\(x = 0\)).
+• bbpt6_Math_15 (Q285): Key marks B (100, which is Theater A), whereas Theater C has 110 customers.
+• bbpt7_Math_13 (Q319): Key marks D (12(x + 4) >= ...), whereas "fourth odd integer" and "at most" require 12(x + 6) <= x + (x + 2) - 26 (Choice A).
+• bbpt7_Math_16 (Q322): Key marks C (6, which is \(13x\)), whereas \(39x = 18\).
+• bbpt8_Math_8 (Q363): Key marks A (0.55(14)^x), swapping base and initial value from 14(0.55)^x (Choice B).
+• bbpt9_Math_10 (Q404): Key marks A (8172.84, OCR typo for $172.84, which is \(14,000 / 81\) before dividing out the 7% sales tax).
+• bbpt9_Math_15 (Q409): Key marks C ("small jars"), whereas \(5y\) represents the large jars (Choice B, as correctly keyed in duplicate bbpt9_Math_20).
+
+2. Answer-Key Mismatches & Punctuation Shifts (Reading & Writing)
+
+• bbpt1_RW_18 (Q29): Key marks C (were), whereas singular subject the triangle requires was (omitted by OCR).
+• bbpt10_RW_18 (Q72): Key marks A (antiquity, however,), whereas separating two independent clauses requires antiquity, however; (Choice C).
+• bbpt10_RW_25 (Q79): Key marks A (a distractor about rovers), whereas the true College Board answer about microprobes was pasted into the prompt text.
+• bbpt11_RW_10 (Q106): Key marks B (male count in Sponge 1), whereas A (at least one male and one female in each sponge) supports cohabitation.
+• bbpt11_RW_16 (Q112): Key marks A (the listener...), which creates a dangling modifier; each piece... (Choice B) is the grammatical subject.
+• bbpt11_RW_19 (Q114): Key marks B (professor Yugang Sun,), inserting an erroneous comma before and his colleagues (Choice A is unpunctuated).
+• bbpt11_RW_20 (Q115): Key marks C (prioritized), creating a comma splice; participle prioritizing (Choice D) is required.
+• bbpt2_RW_5 (Q136): Key marks A (a distractor about graphene), while the true College Board answer was pasted into the prompt.
+• bbpt2_RW_14 (Q145): Key marks B, whereas the original College Board answer is C ("preventing... verifying the commercial value").
+• bbpt2_RW_15 (Q146): Key marks B (fragment), whereas C ("human activity likely played no role...") is the conclusion.
+• bbpt2_RW_16 (Q147): Key marks D (playas' sediment), whereas singular Racetrack Playa requires playa's sediment mark the rocks' (Choice C).
+• bbpt2_RW_19 (Q150): Key marks C (quilts; the), creating a fragment; quilts, the (Choice B) attaches the absolute phrase.
+• bbpt2_RW_21 (Q152): Key marks C (single-handedly, however,), creating a comma splice; single-handedly, however; (Choice A) is required.
+• bbpt2_RW_23 (Q154) / bbpt6_RW_16 (Q301) / bbpt6_RW_17 (Q302) / bbpt6_RW_19 (Q304) / bbpt6_RW_20 (Q305) / bbpt7_RW_20 (Q348) / bbpt8_RW_18 (Q389) / bbpt9_RW_16 (Q431): Punctuation/verb-agreement key shifts caused by OCR stripping semicolons, colons, or plural verbs during HTML extraction.
+• bbpt3_RW_10 (Q182): Key marks C ("perseveres"), whereas the flower metaphor means "requires proper nourishment in order to thrive" (Choice B).
+• bbpt4_RW_8 (Q222): Key marks C ("call out a challenge"), whereas the sentence explains methodology (Choice B).
+• bbpt4_RW_11 (Q225): Key marks A, whereas B ("fossils... found in regions known to be near the poles") supports endothermy in cold waters.
+• bbpt5_RW_8 (Q257) / bbpt5_RW_14 (Q263) / bbpt5_RW_16 (Q265) / bbpt5_RW_17 (Q266) / bbpt5_RW_18 (Q267) / bbpt5_RW_21 (Q270): OCR key shifts (Created vs. Creating, reveal vs. was revealing, missing colon options).
+• bbpt6_RW_1 (Q290): Key marks C (Sketch), whereas trace means Evidence (Choice A).
+• bbpt8_RW_6 (Q377) / bbpt8_RW_7 (Q378) / bbpt8_RW_24 (Q395) / bbpt9_RW_6 (Q421) / bbpt9_RW_24 (Q439) / bbpt9_RW_27 (Q442): OCR key shifts onto distractor options.
+
+3. Missing or Corrupted Graphs, Tables, & Diagrams
+
+• Dot Plots & Histograms: bbpt11_Math_3 (Q84, dot plot corrupted to text ee e ee), bbpt11_Math_13 (Q91, histogram values reconstructed from SVG bars).
+• Two-Way & Data Tables: bbpt11_Math_10 (Q89), bbpt2_Math_9 (Q127), bbpt3_Math_8 (Q163), bbpt4_Math_5 (Q202), bbpt4_Math_11 (Q208), bbpt6_Math_19 (Q289), bbpt7_Math_4 (Q311), bbpt7_Math_15 (Q321), bbpt9_Math_3 (Q399), bbpt9_Math_14 (Q408), bbpt10_RW_10 (Q64), bbpt10_RW_12 (Q66), bbpt11_RW_12 (Q108), bbpt4_RW_12 (Q226), bbpt5_RW_10 (Q259), bbpt6_RW_13 (Q298), bbpt8_RW_11 (Q382), bbpt9_RW_11 (Q426).
+• Line & Bar Graphs: bbpt1_RW_10 (Q21), bbpt3_RW_15 (Q186), bbpt4_RW_10 (Q224), bbpt5_RW_11 (Q260), bbpt5_RW_12 (Q261), bbpt7_RW_10 (Q338), bbpt7_RW_11 (Q339), bbpt11_RW_10 (Q106).
+• Geometry Figures: bbpt1_Math_22 (Q11), bbpt11_Math_9 (Q88), bbpt11_Math_15 (Q93), bbpt11_Math_18 (Q95), bbpt3_Math_11 (Q165), bbpt6_Math_17 (Q287).
+
+4. Missing Passages, Equations, or Severely Truncated Text
+
+• Omitted Equations / Systems: bbpt2_Math_3 (Q124), bbpt4_Math_6 (Q203), bbpt4_Math_16 (Q213), bbpt5_Math_3 (Q244), bbpt5_Math_9 (Q248), bbpt5_Math_14 (Q251), bbpt5_Math_15 (Q252), bbpt5_Math_18 (Q253), bbpt6_Math_6 (Q277), bbpt7_Math_6 (Q313), bbpt7_Math_14 (Q320), bbpt8_Math_11 (Q365), bbpt8_Math_14 (Q367), bbpt8_Math_15 (Q368), bbpt9_Math_4 (Q400).
+• Omitted Reading & Writing Passages: bbpt1_RW_25 (Q36), bbpt6_RW_5 (Q291), bbpt7_RW_4 (Q332), bbpt7_RW_16 (Q344), bbpt8_RW_5 (Q376), bbpt9_RW_5 (Q420), bbpt9_RW_9 (Q424), bbpt9_RW_13 (Q428), bbpt9_RW_21 (Q436).
+• Duplicate Questions in Bank: bbpt11_Math_4 & bbpt11_Math_8; bbpt11_Math_15 & bbpt11_Math_18; bbpt9_Math_15 & bbpt9_Math_20.
+Would you like me to:
+• Export this audit report as a downloadable .md or .csv file so you can filter and patch those questions in your database
+• Generate clean replacement entries for any specific subset of corrupted questions

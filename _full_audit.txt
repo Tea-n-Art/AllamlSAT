@@ -1,0 +1,117 @@
+=== GARBAGE CHOICES (0) ===
+
+=== NULL ANSWER with 4+ choices (0) ===
+
+=== ANSWER NOT IN CHOICES (30) ===
+bbpt10_Math_18 answer=A choices=
+bbpt11_Math_3 answer=C choices=
+bbpt11_Math_4 answer=D choices=
+bbpt11_Math_8 answer=A choices=
+bbpt3_Math_11 answer=70 choices=
+bbpt4_Math_4 answer=46 choices=
+bbpt4_Math_6 answer=B choices=
+bbpt4_Math_11 answer=A choices=
+bbpt4_Math_15 answer=C choices=
+bbpt4_Math_16 answer=A choices=
+bbpt5_Math_4 answer=A choices=
+bbpt5_Math_9 answer=A choices=
+bbpt5_Math_14 answer=D choices=
+bbpt5_Math_15 answer=D choices=
+bbpt5_Math_18 answer=A choices=
+bbpt5_Math_21 answer=C choices=
+bbpt6_Math_13 answer=C choices=
+bbpt6_Math_14 answer=D choices=
+bbpt6_Math_16 answer=B choices=
+bbpt7_Math_6 answer=A choices=
+bbpt7_Math_7 answer=B choices=
+bbpt7_Math_11 answer=B choices=
+bbpt7_Math_14 answer=C choices=
+bbpt8_Math_6 answer=A choices=
+bbpt8_Math_7 answer=C choices=
+bbpt8_Math_13 answer=D choices=
+bbpt8_Math_14 answer=B choices=
+bbpt8_Math_18 answer=D choices=
+bbpt9_Math_6 answer=D choices=
+bbpt9_Math_14 answer=C choices=
+
+=== FEWER THAN 4 CHOICES non-SPR (76) ===
+bbpt1_Math_3 (3): {"A":"24 cm²","B":"19cm²","C":"576 cm²"}
+bbpt1_Math_4 (2): {"A":"29","B":"33"}
+bbpt1_Math_5 (2): {"A":"The average number of trees per hectare in the park","B":"The total number of trees in the park"}
+bbpt1_Math_6 (3): {"A":"It must decrease by 24.5 units.","B":"It must decrease by 7 units.","C":"It must increase by 7 units."}
+bbpt1_Math_7 (3): {"A":"350","B":"16,750","C":"31,750"}
+bbpt1_Math_8 (3): {"A":"f(w) = 48(3)?","B":"f(a) = 48(3ˣ)*","C":"sla) = 48(9)*"}
+bbpt1_Math_9 (3): {"A":"Decreasing exponential","B":"Increasing exponential","C":"Increasing linear"}
+bbpt1_Math_21 (3): {"A":"f(n) =14n +175","B":"f(n) = 35n — 350","C":"f(r) =14n+21"}
+bbpt1_Math_22 (3): {"A":"MN =7and ST = 21","B":"The measures of angles M and S are 70° and 60°, respectively.","C":"The measures of angles M and T are 70° and 50°, respectively."}
+bbpt1_RW_15 (2): {"A":"a male tanager’s appearance may function as a","B":"dishonest signal of the individual’s overall fitness."}
+bbpt1_RW_16 (2): {"A":"researchers can assume that the attraction to face-like stimuli that is seen in","B":"stimuli than adult Testudo tortoises do."}
+bbpt1_RW_18 (3): {"A":"are","B":"have been","C":"were"}
+bbpt1_RW_21 (3): {"A":"are","B":"were","C":"have been"}
+bbpt1_RW_23 (3): {"A":"Specifically,","B":"Nevertheless,","C":"Hence,"}
+bbpt1_RW_24 (3): {"A":"However,","B":"In comparison,","C":"For example,"}
+bbpt10_RW_27 (3): {"A":"Based on statistical analysis, Glickman, Brown, and Song claim that John","B":"It is likely that John Lennon, not Paul McCartney, wrote the verse for “In My","C":"within the field of music."}
+bbpt11_Math_9 (2): {"A":"44","B":"188"}
+bbpt11_RW_13 (3): {"A":"the strength of the relationship between personality traits and musical","B":"assumed.","C":"people with a relatively high degree of familiarity with Western music"}
+bbpt2_Math_4 (3): {"A":"7,500","B":"22,500","C":"45,000"}
+bbpt2_Math_5 (3): {"A":"14","B":"10086","C":"68,921"}
+bbpt2_Math_9 (3): {"A":"The mean of data set A is greater than the mean of data set B.","B":"The mean of data set A is equal to the mean of data set B.","C":"There is not enough information to compare the means of the data sets."}
+bbpt2_Math_14 (2): {"A":"487.89","B":"519.89"}
+bbpt2_Math_22 (3): {"A":"Ionly","B":"landu","C":"Neither I nor II"}
+bbpt2_RW_5 (3): {"A":"Graphene is the most important of the components required to capture an","B":"image of a Wigner crystal.","C":"honeycomb structure."}
+bbpt2_RW_17 (3): {"A":"Lagos, A Kind of Marriage,","B":"Lagos, A Kind of Marriage:","C":"Lagos; A Kind of Marriage"}
+bbpt3_RW_5 (3): {"A":"Acquired","B":"Imitated","C":"Speculated"}
+bbpt3_RW_8 (3): {"A":"They watched how each cat moved its ears and head.","B":"They studied how each cat physically interacted with its owner.","C":"They tracked how each cat moved around the room."}
+bbpt3_RW_10 (3): {"A":"It becomes increasingly vigorous with the passage of time.","B":"It requires proper nourishment in order to thrive.","C":"It perseveres despite challenging circumstances."}
+bbpt3_RW_16 (3): {"A":"temperature-sensitive accelerated flowering is unique to A. thaliana.","B":"ELF3 enables A. thaliana to respond to increased temperatures.","C":"temperatures of at least 22° Celsius are required for A. thaliana to flower."}
+bbpt3_RW_18 (3): {"A":"Springs to","B":"Springs—to","C":"Springs, to"}
+bbpt3_RW_19 (3): {"A":"nickname, however","B":"nickname, however,","C":"nickname; however,"}
+bbpt3_RW_20 (3): {"A":"varied:","B":"varied, while","C":"varied while"}
+bbpt3_RW_21 (3): {"A":"to forge","B":"forged","C":"and forging"}
+bbpt3_RW_22 (3): {"A":"continents geological","B":"continents; geological","C":"continents. Geological"}
+bbpt3_RW_23 (3): {"A":"had survived","B":"would survive","C":"survives"}
+bbpt3_RW_24 (3): {"A":"Of the 357 stars within ten parsecs of the Sun, 327 are classified as K or M stars,","B":"with surface temperatures under 8,900°F.","C":"While most of the stars within 10 parsecs of the Sun are classified as K, M, A, or"}
+bbpt3_RW_27 (3): {"A":"Of the magnificent frigatebird’s two ways of acquiring food, only one is known","B":"as kleptoparasitism.","C":"In addition to snatching prey from the water with its hook-tipped bill, a"}
+bbpt4_Math_5 (3): {"A":"f(x) = 3x² + 3x + 14","B":"f(x) = 5x² + x + 14","C":"f(x) = 9x² - x + 14"}
+bbpt4_RW_8 (3): {"A":"To summarize the results of the team’s analysis","B":"To explain part of the methodology used in the team’s study","C":"To call out a challenge the team faced in conducting its analysis"}
+bbpt4_RW_14 (3): {"A":"Enwezor’s work as curator of the 2001 exhibition The Short Century:","B":"Enwezor organized the exhibition In/sight: African Photographers, 1940 to the","C":"photography."}
+bbpt4_RW_15 (3): {"A":"walls, with","B":"walls so with","C":"walls. With"}
+bbpt4_RW_17 (3): {"A":"prey, rather,","B":"prey, rather;","C":"prey; rather,"}
+bbpt4_RW_18 (3): {"A":"studies","B":"will study","C":"was studying"}
+bbpt4_RW_19 (3): {"A":"Bay and having","B":"Bay, having","C":"Bay having"}
+bbpt4_RW_20 (3): {"A":"has enhanced","B":"have enhanced","C":"enhance"}
+bbpt4_RW_21 (3): {"A":"tombs. Built","B":"tombs and built","C":"tombs built"}
+bbpt4_RW_22 (3): {"A":"critic, Stina Chyn, claims","B":"critic Stina Chyn claims","C":"critic Stina Chyn, claims,"}
+bbpt4_RW_27 (2): {"A":"One example of a comet is 81P/Wild, whose orbit around the Sun once lay","B":"positioned between those of Jupiter and Mars."}
+bbpt5_Math_1 (2): {"A":"20","B":"202"}
+bbpt5_RW_8 (3): {"A":"By suggesting that people may eventually develop more","B":"uniform and accepted ideas about artistic styles and their","C":"boundaries"}
+bbpt5_RW_16 (2): {"A":"Created","B":"Creating"}
+bbpt5_RW_17 (2): {"A":"was revealing","B":"reveals"}
+bbpt5_RW_18 (3): {"A":"popularized;","B":"popularized","C":"popularized:"}
+bbpt5_RW_19 (2): {"A":"underlies","B":"underlie"}
+bbpt5_RW_20 (2): {"A":"competitions, however;","B":"competitions; however,"}
+bbpt5_RW_21 (2): {"A":"indiscriminate and","B":"indiscriminate"}
+bbpt6_Math_8 (3): {"A":"pla) =2,000(3)\"","B":"p(x) = 2,000(1.03)\"","C":"p(x) = 2,000(0.97)\""}
+bbpt6_RW_1 (3): {"A":"Evidence","B":"Amount","C":"Sketch"}
+bbpt6_RW_15 (3): {"A":"epitomize","B":"epitomizes","C":"was epitomizing"}
+bbpt6_RW_16 (2): {"A":"works because","B":"works, it’s because"}
+bbpt6_RW_17 (2): {"A":"artist—","B":"artist:"}
+bbpt6_RW_18 (2): {"A":"described, from hair to grass to sculptures","B":"described—from hair to grass to sculptures,"}
+bbpt6_RW_19 (2): {"A":"Serra is intending","B":"Serra, intending"}
+bbpt6_RW_20 (2): {"A":"is increasing","B":"increases"}
+bbpt6_RW_21 (2): {"A":"character Tamatoa the crab","B":"character: Tamatoa the crab,"}
+bbpt7_Math_8 (2): {"A":"950","B":"10"}
+bbpt7_Math_15 (3): {"A":"sx + 3y = 18s","B":"3z + sy = 18","C":"i @) sx + 3y = 18"}
+bbpt7_RW_12 (3): {"A":"northern Uto-Aztecan tribes likely obtained the crop directly from a southern","B":"southern Uto-Aztecan tribes likely acquired maize at roughly the same time as","C":"acquisition of the crop by the Uto-Aztecan tribes."}
+bbpt8_Math_8 (3): {"A":"a(x) =0.55(14)\"","B":"a(x) = 14(0.55)”","C":"a(x) = 14(1.45)”"}
+bbpt8_Math_10 (3): {"A":"149,796","B":"190,955","C":"310,800"}
+bbpt8_RW_9 (3): {"A":"The study by Meers used body-mass scaling and produced the lowest","B":"re thought to","C":"ermining the bite ; , P"}
+bbpt8_RW_12 (2): {"A":"500 to 2,000 meters below the surface","B":"250 to 500 meters below the surface"}
+bbpt9_Math_10 (2): {"A":"8172.84","B":"184.94"}
+bbpt9_Math_15 (3): {"A":"The number of large jars Keenan filled","B":"The total number of cups of vegetable broth in the large jars","C":"The total number of cups of vegetable broth in the small jars"}
+bbpt9_Math_20 (3): {"A":"The number of large jars Keenan filled","B":"The total number of cups of vegetable broth in the large jars","C":"The total number of cups of vegetable broth in the small jars"}
+bbpt9_RW_7 (2): {"A":"The fossil constitutes the first evidence found by scientists that mixopterids","D":"The fossil constitutes the first evidence found by scientists that mixopterids"}
+
+=== GARBAGE IN TEXT (0) ===
+
+=== GARBAGE IN PASSAGE (0) ===
