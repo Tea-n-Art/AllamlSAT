@@ -395,7 +395,7 @@
           "id": "bbpt1_RW_8",
           "num": 8,
           "text": "Which choice best describes the function of the underlined sentence in the text as a whole?",
-          "passage": "] Several studies have found negligible electoral consequences for governments that impose fiscal austerity measures, yet some European governments recently suffered electorally due to their austerity programs. Evelyne Huebscher and colleagues attribute this incongruity to governments’ tendency—not followed in the recent European cases—to implement austerity programs strategically to avoid electoral costs (e.g., setting spending cuts to take effect only after the next election), which has obscured the inherent political risks of austerity measures in the election data scholars have examined.",
+          "passage": "Several studies have found negligible electoral consequences for governments that impose fiscal austerity measures, yet some European governments recently suffered electorally due to their austerity programs. Evelyne Huebscher and colleagues attribute this incongruity to governments’ tendency—not followed in the recent European cases—to implement austerity programs strategically to avoid electoral costs (e.g., setting spending cuts to take effect only after the next election), which has obscured the inherent political risks of austerity measures in the election data scholars have examined.",
           "choices": {
             "A": "It explains a discrepancy between what has been observed in study settings and what has been observed in real-world data.",
             "B": "It highlights a methodological flaw attributable to the studies not using real-world data.",
@@ -501,7 +501,7 @@
           "id": "bbpt1_RW_11",
           "num": 11,
           "text": "Which finding, if true, would most directly support the student’s claim?",
-          "passage": "] Born in 1891 to a Quechua-speaking family in the Andes Mountains of Peru, Martin Chambi is today considered to be one of the most renowned figures of Latin American photography. In a paper for an art history class, a student claims that Chambi’s photographs have considerable ethnographic value—in his work, Chambi was able to capture diverse elements of Peruvian society, representing his subjects with both dignity and authenticity.",
+          "passage": "Born in 1891 to a Quechua-speaking family in the Andes Mountains of Peru, Martin Chambi is today considered to be one of the most renowned figures of Latin American photography. In a paper for an art history class, a student claims that Chambi’s photographs have considerable ethnographic value—in his work, Chambi was able to capture diverse elements of Peruvian society, representing his subjects with both dignity and authenticity.",
           "choices": {
             "A": "Chambi took many commissioned portraits of wealthy Peruvians, but he also photographed the daily life and customs of Indigenous communities of the Andes.",
             "B": "During his lifetime, Chambi was known and celebrated both within and outside of Peru.",
@@ -519,7 +519,7 @@
           "id": "bbpt1_RW_12",
           "num": 12,
           "text": "Which quotation from the interviews best illustrates the journalist’s claim?",
-          "passage": "] Art collectives, like the United States- and Vietnam-based collective The Propeller Group or Cuba’s Los Carpinteros, are groups of artists who agree to work together: perhaps for stylistic reasons, or to advance certain shared political ideals, or to help mitigate the costs of supplies and studio space. Regardless of the reasons, art collectives usually involve some collaboration among the artists. Based on a recent series of interviews with various art collectives, an arts journalist claims that this can be difficult for artists who are often used to having sole control over their work.",
+          "passage": "Art collectives, like the United States- and Vietnam-based collective The Propeller Group or Cuba’s Los Carpinteros, are groups of artists who agree to work together: perhaps for stylistic reasons, or to advance certain shared political ideals, or to help mitigate the costs of supplies and studio space. Regardless of the reasons, art collectives usually involve some collaboration among the artists. Based on a recent series of interviews with various art collectives, an arts journalist claims that this can be difficult for artists who are often used to having sole control over their work.",
           "choices": {
             "A": "“The first collective I joined included many amazingly talented artists, and we learned so much from one another.”",
             "B": "“Sometimes an artist from outside the collective will choose to collaborate with us on a specific project.”",
@@ -537,7 +537,7 @@
           "id": "bbpt1_RW_13",
           "num": 13,
           "text": "Which finding, if true, would most directly support the researchers’ hypothesis?",
-          "passage": "] Researchers hypothesized that a decline in the population of dusky sharks near the mid-Atlantic coast of North America led to a decline in the population of eastern oysters in the region. Dusky sharks do not typically consume eastern oysters but do consume cownose rays, which are the main predators of the oysters.",
+          "passage": "Researchers hypothesized that a decline in the population of dusky sharks near the mid-Atlantic coast of North America led to a decline in the population of eastern oysters in the region. Dusky sharks do not typically consume eastern oysters but do consume cownose rays, which are the main predators of the oysters.",
           "choices": {
             "A": "Declines in the regional abundance of dusky sharks’ prey other than cownose rays had no measurable impact on eastern oyster populations.",
             "B": "Eastern oyster populations were significantly higher in areas with both dusky sharks and cownose rays than in areas with only dusky sharks.",
@@ -555,7 +555,7 @@
           "id": "bbpt1_RW_14",
           "num": 14,
           "text": "Which finding, if true, would most directly support Paredes’s argument?",
-          "passage": "re In the twentieth century, ethnographers made a concerted effort to collect Mexican American folklore, but they did not always agree about that folklore’s origins. Scholars such as Aurelio Espinosa claimed that Mexican American folklore derived largely from the folklore of Spain, which ruled Mexico and what is now the southwestern United States from the sixteenth to early nineteenth centuries. Scholars such as Américo Paredes, by contrast, argued that while some Spanish influence is undeniable, Mexican American folklore is mainly the product of the ongoing interactions of various cultures in Mexico and the United States.",
+          "passage": "In the twentieth century, ethnographers made a concerted effort to collect Mexican American folklore, but they did not always agree about that folklore’s origins. Scholars such as Aurelio Espinosa claimed that Mexican American folklore derived largely from the folklore of Spain, which ruled Mexico and what is now the southwestern United States from the sixteenth to early nineteenth centuries. Scholars such as Américo Paredes, by contrast, argued that while some Spanish influence is undeniable, Mexican American folklore is mainly the product of the ongoing interactions of various cultures in Mexico and the United States.",
           "choices": {
             "A": "The folklore that the ethnographers collected showed a strong influence from Spanish traditions.",
             "B": "The folklore that the ethnographers collected showed significant regional variation from region to region.",
@@ -591,7 +591,7 @@
           "id": "bbpt1_RW_16",
           "num": 16,
           "text": "hich choice most logically completes the text? (@) face-like stimuli are likely perceived as harmless by newborns of social species that practice parental care but as threatening by newborns of solitary species without parental care. researchers should not assume that an innate attraction to face-like stimuli is necessarily an adaptation related to social interaction or parental care.",
-          "passage": "ol Among social animals that care for W their young, such as chickens, _ macaque monkeys, and humans, newborns appear to show an innate attraction to faces and face-like stimuli. Elisabetta Versace and her colleagues used an image of three black dots ( arranged in the shape of eyes anda nose or mouth to test whether this trait also occurs in Testudo tortoises, which ~ live alone and do not engage in (— parental care. They found that tortoise hatchlings showed a significant L preference for the image, suggesting = that.",
+          "passage": "Among social animals that care for W their young, such as chickens, _ macaque monkeys, and humans, newborns appear to show an innate attraction to faces and face-like stimuli. Elisabetta Versace and her colleagues used an image of three black dots ( arranged in the shape of eyes anda nose or mouth to test whether this trait also occurs in Testudo tortoises, which ~ live alone and do not engage in (— parental care. They found that tortoise hatchlings showed a significant L preference for the image, suggesting = that.",
           "choices": {
             "A": "researchers can assume that the attraction to face-like stimuli that is seen in social species is an adaptation specifically for social interaction.",
             "B": "newborns of solitary species are more likely to be attracted to face-like stimuli than adult Testudo tortoises do.",
@@ -2859,7 +2859,7 @@
           "id": "bbpt2_RW_7",
           "num": 7,
           "text": "ccording to the text, why was Wang and his team’s discovery of the Terropterus ushanensis fossil significant?",
-          "passage": "oil For many years, the only existing Za fossil evidence of mixopterid A eurypterids—an extinct family of x large aquatic arthropods known as - sea scorpions and related to modern arachnids and horseshoe crabs— came from four species living on the + paleocontinent of Laurussia. In a (— discovery that expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of anew mixopterid species, ‘e Terropterus xiushanensis, that lived - over 400 million years ago on the paleocontinent of Gondwana.",
+          "passage": "For many years, the only existing Za fossil evidence of mixopterid A eurypterids—an extinct family of x large aquatic arthropods known as - sea scorpions and related to modern arachnids and horseshoe crabs— came from four species living on the + paleocontinent of Laurussia. In a (— discovery that expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of anew mixopterid species, ‘e Terropterus xiushanensis, that lived - over 400 million years ago on the paleocontinent of Gondwana.",
           "choices": {
             "A": "The fossil constitutes the first evidence that mixopterids lived on the paleocontinent of Gondwana.",
             "B": "The fossil provides evidence that mixopterids lived more than 400 million years ago.",
@@ -2877,7 +2877,7 @@
           "id": "bbpt2_RW_8",
           "num": 8,
           "text": "Which choice best states the main idea of the text?",
-          "passage": "] In eighteenth-century Britain, the aesthetic concept of the picturesque set a new standard for the appreciation of nature: in contrast with formal gardens, which were explicitly artificial, picturesque scenery— whose hallmarks were rugged terrains and medieval ruins—was prized for its appearance of untamed wilderness. Yet the experience of the picturesque was highly mediated: landscapes were admirable insofar as they adhered to depictions of nature in art and poetry, and tourists seeking the picturesque used optical devices, such as tinted mirrors, to transform views into painterly images.",
+          "passage": "In eighteenth-century Britain, the aesthetic concept of the picturesque set a new standard for the appreciation of nature: in contrast with formal gardens, which were explicitly artificial, picturesque scenery— whose hallmarks were rugged terrains and medieval ruins—was prized for its appearance of untamed wilderness. Yet the experience of the picturesque was highly mediated: landscapes were admirable insofar as they adhered to depictions of nature in art and poetry, and tourists seeking the picturesque used optical devices, such as tinted mirrors, to transform views into painterly images.",
           "choices": {
             "A": "Although the picturesque gained currency as an aesthetic ideal in eighteenth-century Britain, it was actually heavily mediated by artistic conventions and optical tools.",
             "B": "The defining features of the picturesque landscape, including rugged terrains and untamed wilderness, were primarily appreciated for their independence from human influence.",
@@ -2895,7 +2895,7 @@
           "id": "bbpt2_RW_9",
           "num": 9,
           "text": "Which quotation from “The Young Girl” most effectively illustrates the claim?",
-          "passage": "fa “The Young Girl” is a 1920 short story by Katherine Mansfield. In the story, the narrator takes an unnamed seventeen-year- old girl and her younger brother out for a meal. In describing the teenager, Mansfield frequently contrasts the character’s pleasant appearance with her unpleasant attitude, as when Mansfield writes of the teenager,",
+          "passage": "“The Young Girl” is a 1920 short story by Katherine Mansfield. In the story, the narrator takes an unnamed seventeen-year- old girl and her younger brother out for a meal. In describing the teenager, Mansfield frequently contrasts the character’s pleasant appearance with her unpleasant attitude, as when Mansfield writes of the teenager,",
           "choices": {
             "A": "“I heard her murmur, ‘I can’t bear flowers on a table.’ They had evidently been sent for the tea.”",
             "B": "“She was like a lovely little girl who had been dressed up in someone else’s clothes and sent away.”",
@@ -2913,7 +2913,7 @@
           "id": "bbpt2_RW_10",
           "num": 10,
           "text": "Which choice best states the main purpose of the text?",
-          "passage": "d bs The following text is from Maggie Pogue Johnson’s 1910 poem “Poet of Our Race.” In this poem, the speaker is addressing Paul Laurence Dunbar, a Black author. Thou, with stroke of mighty pen, Hast told of joy and mirth, And read the hearts and souls of men As cradled from their birth. The language of the flowers, Thou hast read them all, And e’en the little brook Responded to thy call.",
+          "passage": "The following text is from Maggie Pogue Johnson’s 1910 poem “Poet of Our Race.” In this poem, the speaker is addressing Paul Laurence Dunbar, a Black author. Thou, with stroke of mighty pen, Hast told of joy and mirth, And read the hearts and souls of men As cradled from their birth. The language of the flowers, Thou hast read them all, And e’en the little brook Responded to thy call.",
           "choices": {
             "A": "To praise a certain writer for being especially perceptive regarding people and nature",
             "B": "To argue that a certain writer’s work is primarily focused on the natural world",
@@ -2949,7 +2949,7 @@
           "id": "bbpt2_RW_12",
           "num": 12,
           "text": "Which finding, if true, would most directly support the researchers’ hypothesis?",
-          "passage": "] In the mountains of Brazil, Barbacenia tomentosa and Barbacenia macrantha— two plants in the Velloziaceae family— establish themselves on soilless, nutrient- poor patches of quartzite rock. Plant ecologists Anna Abrahdo and Patricia de Britto Costa used microscopic analysis to determine that the roots of B. tomentosa and B. macrantha, which grow directly into the quartzite, have clusters of fine hairs near the root tip; further analysis indicated that these hairs secrete both malic and citric acids. The researchers hypothesize that the plants depend on dissolving underlying rock with these acids, as the process not only creates channels for continued growth but also releases phosphates that provide the vital nutrient phosphorus.",
+          "passage": "In the mountains of Brazil, Barbacenia tomentosa and Barbacenia macrantha— two plants in the Velloziaceae family— establish themselves on soilless, nutrient- poor patches of quartzite rock. Plant ecologists Anna Abrahdo and Patricia de Britto Costa used microscopic analysis to determine that the roots of B. tomentosa and B. macrantha, which grow directly into the quartzite, have clusters of fine hairs near the root tip; further analysis indicated that these hairs secrete both malic and citric acids. The researchers hypothesize that the plants depend on dissolving underlying rock with these acids, as the process not only creates channels for continued growth but also releases phosphates that provide the vital nutrient phosphorus.",
           "choices": {
             "A": "Other species in the Velloziaceae family are found in terrains with more soil.",
             "B": "Each species produces the acids in different proportions.",
@@ -2967,7 +2967,7 @@
           "id": "bbpt2_RW_13",
           "num": 13,
           "text": "Which choice most logically completes the text?",
-          "passage": "fa Ancestral Puebloans, the civilization from which present-day Pueblo tribes descended, emerged as early as 1500 B.C.E. in an area of what is now the southwestern United States and dispersed suddenly in the late 1200s C.E., abandoning established villages with systems for farming crops and turkeys. Recent analysis comparing turkey remains at Mesa Verde, one such village in southern Colorado, to samples from modern turkey populations in the Rio Grande Valley of north central New Mexico determined that the latter birds descended in part from turkeys cultivated at Mesa Verde, with shared genetic markers appearing only after 1280. Thus, researchers concluded that",
+          "passage": "Ancestral Puebloans, the civilization from which present-day Pueblo tribes descended, emerged as early as 1500 B.C.E. in an area of what is now the southwestern United States and dispersed suddenly in the late 1200s C.E., abandoning established villages with systems for farming crops and turkeys. Recent analysis comparing turkey remains at Mesa Verde, one such village in southern Colorado, to samples from modern turkey populations in the Rio Grande Valley of north central New Mexico determined that the latter birds descended in part from turkeys cultivated at Mesa Verde, with shared genetic markers appearing only after 1280. Thus, researchers concluded that",
           "choices": {
             "A": "conditions of the terrains in the Rio Grande Valley and Mesa Verde had greater similarities in the past than they do today.",
             "B": "Indigenous peoples migrated from Mesa Verde to the Rio Grande Valley and carried farming practices with them.",
@@ -3003,7 +3003,7 @@
           "id": "bbpt2_RW_15",
           "num": 15,
           "text": "Which choice most logically completes the text?",
-          "passage": "mal The domestic sweet potato (Ipomoea batatas) descends from a wild plant native to South America. It also populates the Polynesian Islands, where evidence confirms that Native Hawaiians and other Indigenous peoples were cultivating the plant centuries before seafaring first occurred over the thousands of miles of ocean separating them from South America. To explain how the sweet potato was first introduced in Polynesia, botanist Pablo Mufioz-Rodriguez and colleagues analyzed the DNA of numerous varieties of the plant, concluding that Polynesian varieties diverged from South American ones over 100,000 years ago. Given that Polynesia was peopled only in the last three thousand years, the team concluded that",
+          "passage": "domestic sweet potato (Ipomoea batatas) descends from a wild plant native to South America. It also populates the Polynesian Islands, where evidence confirms that Native Hawaiians and other Indigenous peoples were cultivating the plant centuries before seafaring first occurred over the thousands of miles of ocean separating them from South America. To explain how the sweet potato was first introduced in Polynesia, botanist Pablo Mufioz-Rodriguez and colleagues analyzed the DNA of numerous varieties of the plant, concluding that Polynesian varieties diverged from South American ones over 100,000 years ago. Given that Polynesia was peopled only in the last three thousand years, the team concluded that",
           "choices": {
             "A": "the cultivation of the sweet potato in Polynesia likely predates its divergence from South American varieties.",
             "B": "human activity likely played no role in the introduction of the sweet potato in Polynesia.",
@@ -3092,7 +3092,7 @@
           "id": "bbpt2_RW_20",
           "num": 20,
           "text": "hich choice completes the text so that it conforms to the conventions of Standard nglish?",
-          "passage": "ol Compared to that of alumina glass, W silica glass atoms are so far E apart that they are unable to re-form bonds after being separated.",
+          "passage": "Compared to that of alumina glass, W silica glass atoms are so far E apart that they are unable to re-form bonds after being separated.",
           "choices": {
             "A": "silica glass's atomic arrangement is more dispersed, resulting in a significant disadvantage:",
             "B": "the atomic arrangement of silica glass is more dispersed, resulting in a significant disadvantage:",
@@ -3196,7 +3196,7 @@
           "id": "bbpt2_RW_26",
           "num": 26,
           "text": "The student wants to introduce Cathryn Halverson’s book to an audience already familiar with the Atlantic Monthly. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "] While researching a topic, a student has taken the following notes: • The Atlantic Monthly magazine was first published in 1857. • The magazine focused on politics, art, and literature. e In 2019, historian Cathryn Halverson published the book Faraway Women and the “Atlantic Monthly.” • Its subject is female authors whose autobiographies appeared in the magazine in the early 1900s. • One of the authors discussed is Juanita Harrison.",
+          "passage": "While researching a topic, a student has taken the following notes: • The Atlantic Monthly magazine was first published in 1857. • The magazine focused on politics, art, and literature. e In 2019, historian Cathryn Halverson published the book Faraway Women and the “Atlantic Monthly.” • Its subject is female authors whose autobiographies appeared in the magazine in the early 1900s. • One of the authors discussed is Juanita Harrison.",
           "choices": {
             "A": "Cathryn Halverson’s Faraway Women and the “Atlantic Monthly” discusses female authors whose autobiographies appeared in the magazine in the early 1900s.",
             "B": "The Atlantic Monthly, which features contributors to the magazine and literature, was first published in 1857.",
@@ -5388,7 +5388,7 @@
           "id": "bbpt5_RW_13",
           "num": 13,
           "text": "Which quotation from “Poetry” most effectively illustrates the claim?",
-          "passage": "] “Poetry” is a 1919 poem by Marianne Moore. The poem highlights an ambivalence toward poetry as the speaker acknowledges its merits while also expressing a sense of displeasure, writing",
+          "passage": "“Poetry” is a 1919 poem by Marianne Moore. The poem highlights an ambivalence toward poetry as the speaker acknowledges its merits while also expressing a sense of displeasure, writing",
           "choices": {
             "A": "“nor is it valid / to discriminate against ‘business documents and / school-books’; all these phenomena are important.”",
             "B": "“poets, the result is not / poetry”",
@@ -5423,7 +5423,7 @@
           "id": "bbpt5_RW_15",
           "num": 15,
           "text": "Which choice most logically completes the text?",
-          "passage": "fa Some ethicists hold that the moral goodness of an individual’s actions depends solely on whether the actions themselves are good, irrespective of the context in which they are carried out. Philosopher L. Sebastian Purcell has shown that surviving works of Aztec (Nahua) philosophy express a very different view. Purcell reveals that these works posit an ethical system in which an individual’s actions are judged in light of how well they accord with the individual’s role in society and how well they contribute to the community. To the extent that these works are representative of Aztec thought, Purcell’s analysis suggests that",
+          "passage": "Some ethicists hold that the moral goodness of an individual’s actions depends solely on whether the actions themselves are good, irrespective of the context in which they are carried out. Philosopher L. Sebastian Purcell has shown that surviving works of Aztec (Nahua) philosophy express a very different view. Purcell reveals that these works posit an ethical system in which an individual’s actions are judged in light of how well they accord with the individual’s role in society and how well they contribute to the community. To the extent that these works are representative of Aztec thought, Purcell’s analysis suggests that",
           "choices": {
             "A": "the Aztecs would have disputed the idea that the morality of an individual’s actions can be assessed independent of the individual’s social circumstances.",
             "B": "the Aztecs would have argued that moral goodness is determined by the individual’s adherence to universal principles regardless of social context.",
@@ -5531,7 +5531,7 @@
           "id": "bbpt5_RW_21",
           "num": 21,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "d re For thousands of years, humans have used domesticated goats (Capra hircus) to clear land of unwanted vegetation. When it comes to their diets, goats are notoriously ___ they will devour all kinds of shrubs and weeds, leaving virtually no part of any plant unconsumed.",
+          "passage": "For thousands of years, humans have used domesticated goats (Capra hircus) to clear land of unwanted vegetation. When it comes to their diets, goats are notoriously ___ they will devour all kinds of shrubs and weeds, leaving virtually no part of any plant unconsumed.",
           "choices": {
             "A": "indiscriminate and",
             "B": "indiscriminate,",
@@ -5964,7 +5964,7 @@
           "id": "bbpt6_RW_9",
           "num": 9,
           "text": "Based on the text, Huang, Seager, and colleagues would most likely agree with which statement about atmospheric NH3?",
-          "passage": "] Some astronomers searching for extraterrestrial life have proposed that atmospheric NH3 (ammonia) can serve as a biosignature gas—an indication that a planet harbors life. Jingcheng Huang, Sara Seager, and colleagues evaluated this possibility, finding that on rocky planets, atmospheric NHs3 likely couldn’t reach detectably high levels in the absence of biological activity. But the team also found that on so-called mini- Neptunes—gas planets smaller than Neptune but with atmospheres similar to Neptune’s—atmospheric pressure and temperature can be high enough to produce atmospheric NH3.",
+          "passage": "Some astronomers searching for extraterrestrial life have proposed that atmospheric NH3 (ammonia) can serve as a biosignature gas—an indication that a planet harbors life. Jingcheng Huang, Sara Seager, and colleagues evaluated this possibility, finding that on rocky planets, atmospheric NHs3 likely couldn’t reach detectably high levels in the absence of biological activity. But the team also found that on so-called mini- Neptunes—gas planets smaller than Neptune but with atmospheres similar to Neptune’s—atmospheric pressure and temperature can be high enough to produce atmospheric NH3.",
           "choices": {
             "A": "Its presence is more likely to indicate that a planet is a mini-Neptune than that it is a rocky planet that could support life.",
             "B": "It is a reliable biosignature for life regardless of the type of planet on which it is detected.",
@@ -5982,7 +5982,7 @@
           "id": "bbpt6_RW_10",
           "num": 10,
           "text": "Which quotation from \"Lines Written in Early Spring\" most effectively illustrates the claim?",
-          "passage": "] “Lines Written in Early Spring” is a 1798 poem by William Wordsworth. In the poem, the speaker describes having contradictory feelings while experiencing the sights and sounds of a spring day:",
+          "passage": "“Lines Written in Early Spring” is a 1798 poem by William Wordsworth. In the poem, the speaker describes having contradictory feelings while experiencing the sights and sounds of a spring day:",
           "choices": {
             "A": "“Through primrose-tufts, in that sweet bower, / The periwinkle trail’d its wreaths”",
             "B": "“I must think, do all I can, / That there was pleasure there.”",
@@ -6054,7 +6054,7 @@
           "id": "bbpt6_RW_15",
           "num": 15,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "mal red In Auguste Escoffier’s 1903 cookbook titled Le Guide Culinaire, the chef included over 5,000 dishes, including Oeufs Aurore (baked eggs), Gambas (jumbo shrimp) in garlic sauce, and Tarte aux Pignons (pine nut tart). Such iconic French recipes, described in surprisingly brief detail in Le Guide Culinaire,___ the Victorian French cuisine Escoffier sought to preserve in his encyclopedic book.",
+          "passage": "In Auguste Escoffier’s 1903 cookbook titled Le Guide Culinaire, the chef included over 5,000 dishes, including Oeufs Aurore (baked eggs), Gambas (jumbo shrimp) in garlic sauce, and Tarte aux Pignons (pine nut tart). Such iconic French recipes, described in surprisingly brief detail in Le Guide Culinaire,___ the Victorian French cuisine Escoffier sought to preserve in his encyclopedic book.",
           "choices": {
             "A": "epitomize",
             "B": "epitomizes",
@@ -6789,7 +6789,7 @@
           "id": "bbpt7_RW_8",
           "num": 8,
           "text": "Which finding, if true, would most directly support the researchers’ conclusion?",
-          "passage": "dl 3] Early Earth is thought to have been characterized by a stagnant lid tectonic regime, in which the upper lithosphere (the outer rocky layer) was essentially immobile and there was no interaction between the lithosphere and the underlying mantle. Researchers investigated the timing of the transition from a stagnant lid regime to a tectonic plate regime, in which the lithosphere is fractured into dynamic plates that in turn allow lithospheric and mantle material to mix. Examining chemical data from lithospheric and mantle-derived rocks ranging from 285 million to 3.8 billion years old, the researchers dated the transition to 3.2 billion years ago.",
+          "passage": "Early Earth is thought to have been characterized by a stagnant lid tectonic regime, in which the upper lithosphere (the outer rocky layer) was essentially immobile and there was no interaction between the lithosphere and the underlying mantle. Researchers investigated the timing of the transition from a stagnant lid regime to a tectonic plate regime, in which the lithosphere is fractured into dynamic plates that in turn allow lithospheric and mantle material to mix. Examining chemical data from lithospheric and mantle-derived rocks ranging from 285 million to 3.8 billion years old, the researchers dated the transition to 3.2 billion years ago.",
           "choices": {
             "A": "Among rocks known to be older than 3.2 billion years, significantly more are found to lack evidence of lithospheric and mantle material mixing than among rocks younger than 3.2 billion years.",
             "B": "Rocks younger than 3.2 billion years show evidence of lithospheric and mantle material mixing, whereas rocks older than 3.2 billion years do not.",
@@ -7810,7 +7810,7 @@
           "id": "bbpt8_RW_13",
           "num": 13,
           "text": "Which choice most logically completes the text?",
-          "passage": "real is Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that",
+          "passage": "Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that",
           "choices": {
             "A": "the explanation that some economists have offered for US firms’ increasing adoption of automation",
             "B": "the productivity gains that US firms have realized from their recent investments in automation",
@@ -8553,7 +8553,7 @@
           "id": "bbpt9_RW_10",
           "num": 10,
           "text": "Which finding from the researchers’ study, if true, would most strongly support their claim?",
-          "passage": "mal is] Psychologists Dacher Keltner and Jonathan Haidt have argued that experiencing awe—a sensation of reverence and wonder typically brought on by perceiving something grand or powerful—can enable us to feel more connected to others and thereby inspire us to act more altruistically. Keltner, along with Paul K. Piff, Pia Dietze, and colleagues, claims to have found evidence for this effect in a recent study where participants were asked to either gaze up at exceptionally tall trees in a nearby grove (reported to be a universally awe- inspiring experience) or stare at the exterior of a nearby, nondescript building. After one minute, an experimenter deliberately spilled a box of pens nearby.",
+          "passage": "Psychologists Dacher Keltner and Jonathan Haidt have argued that experiencing awe—a sensation of reverence and wonder typically brought on by perceiving something grand or powerful—can enable us to feel more connected to others and thereby inspire us to act more altruistically. Keltner, along with Paul K. Piff, Pia Dietze, and colleagues, claims to have found evidence for this effect in a recent study where participants were asked to either gaze up at exceptionally tall trees in a nearby grove (reported to be a universally awe- inspiring experience) or stare at the exterior of a nearby, nondescript building. After one minute, an experimenter deliberately spilled a box of pens nearby.",
           "choices": {
             "A": "Participants who had been looking at the trees helped the experimenter pick up more pens than did participants who had been looking at the building.",
             "B": "Participants who had been looking at the building helped the experimenter pick up more pens than did participants who had been looking at the trees.",
@@ -8826,7 +8826,7 @@
           "id": "bbpt9_RW_25",
           "num": 25,
           "text": "The student wants to present the Quanhucun study and its conclusions. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "dl 3] While researching a topic, a student has taken the following notes: e In 2013, archaeologists studied cat bone fragments they had found in the ruins of Quanhucun, a Chinese farming village. e The fragments were estimated to be 5,300 years old. e• Achemical analysis of the fragments revealed that the cats had consumed large amounts of grain. e The grain consumption is evidence that the Quanhucun cats may have been domesticated.",
+          "passage": "While researching a topic, a student has taken the following notes: e In 2013, archaeologists studied cat bone fragments they had found in the ruins of Quanhucun, a Chinese farming village. e The fragments were estimated to be 5,300 years old. e• Achemical analysis of the fragments revealed that the cats had consumed large amounts of grain. e The grain consumption is evidence that the Quanhucun cats may have been domesticated.",
           "choices": {
             "A": "As part of a 2013 study of cat domestication, a chemical analysis was conducted on cat bone fragments found in Quanhucun, China, suggesting that cats there may have been domesticated 5,300 years ago.",
             "B": "In 2013, archaeologists studied cat bone fragments from Quanhucun, China, and concluded that the cats had consumed grain, which is evidence of domestication 5,300 years ago.",
@@ -8862,7 +8862,7 @@
           "id": "bbpt9_RW_27",
           "num": 27,
           "text": "The student wants to emphasize the aim of the research study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "mal While researching a topic, a student has taken the following notes: e The factors that affect clutch size (the number of eggs laid at one time) have been well studied in birds but not in lizards. e A team led by Shai Meiri of Tel Aviv University investigated which factors influence lizard clutch size. • Meiri’s team obtained clutch-size and habitat data for over 3,900 lizard species and analyzed the data with statistical models. e Larger clutch size was associated with environments in higher latitudes that have more seasonal change. e Lizards in higher-latitude environments may lay larger clutches to take advantage of shorter windows of favorable conditions.",
+          "passage": "While researching a topic, a student has taken the following notes: e The factors that affect clutch size (the number of eggs laid at one time) have been well studied in birds but not in lizards. e A team led by Shai Meiri of Tel Aviv University investigated which factors influence lizard clutch size. • Meiri’s team obtained clutch-size and habitat data for over 3,900 lizard species and analyzed the data with statistical models. e Larger clutch size was associated with environments in higher latitudes that have more seasonal change. e Lizards in higher-latitude environments may lay larger clutches to take advantage of shorter windows of favorable conditions.",
           "choices": {
             "A": "Researchers wanted to know which factors influence lizard egg clutch size",
             "B": "higher latitudes that have more seasonal change.",

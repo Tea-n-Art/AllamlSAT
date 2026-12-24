@@ -576,6 +576,7 @@ function renderGraph(q) {
   if (!container) return;
   if (!q.graph) { container.style.display = 'none'; return; }
   container.style.display = 'block';
+  container.style.marginBottom = '12px';
   container.innerHTML = '';
 
   var g = q.graph;
@@ -722,10 +723,13 @@ function renderQuestion() {
   var questionText = q.passage ? q.text : (q.text.length > 300 ? '' : q.text);
   if (!questionText && q.passage) questionText = q.text;
   if (passageContent) {
-    html += '<div class="passage-pane"><div style="font-size:11px;color:var(--muted);margin-bottom:8px;font-weight:600">PASSAGE</div>' + passageContent.replace(/\n/g,'<br>') + '</div>';
+    // Graph goes in passage pane for RW questions so students can see it alongside the passage
+    var passageGraphHtml = q.graph ? '<div id="graphContainer"></div>' : '';
+    html += '<div class="passage-pane"><div style="font-size:11px;color:var(--muted);margin-bottom:8px;font-weight:600">PASSAGE</div>' + passageGraphHtml + passageContent.replace(/\n/g,'<br>') + '</div>';
   }
   html += '<div class="question-pane">' +
-    '<div id="graphContainer" style="display:none"></div>' +
+    // For Math questions (no passage), graph stays in question pane
+    (!q.passage ? '<div id="graphContainer" style="display:none"></div>' : '') +
     '<div class="question-num">Question ' + (currentQ + 1) + ' of ' + total + '</div>' +
     '<div class="question-text">' + (questionText || q.text).replace(/\n/g,'<br>') + '</div>' +
     '<div class="choices">' + choicesHtml + '</div>';
