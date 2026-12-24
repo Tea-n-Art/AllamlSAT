@@ -47,6 +47,7 @@ C:\AllamlSAT\
 ├── _deep_audit.js             # Exhaustive per-field audit: garbage prefixes, OCR bleed, placeholders
 ├── _answer_audit.js           # Structural answer audit: answer-in-choices, SPR, duplicates
 ├── _answer_sense_check.js     # Semantic answer audit: explanation-letter mismatches
+├── _comprehensive_audit.js    # Full quality audit: passages, questions, explanations, choices
 ├── _regen_explanations.js     # Regenerates stale explanations via Gemini → Groq fallback chain
 ├── _coverage_check.js         # Per-test answer/explanation coverage breakdown
 ├── _solve_spr.js              # Attempts to solve SPR questions with missing answers via Gemini
@@ -181,6 +182,7 @@ node _full_audit.js           # 0 issues expected
 node _deep_audit.js           # 0 issues expected
 node _answer_audit.js         # 0 issues expected
 node _answer_sense_check.js   # 0 issues expected
+node _comprehensive_audit.js  # check for truncation, placeholders, corruption
 # If _answer_sense_check.js flags stale explanations: node _regen_explanations.js
 ```
 
