@@ -48,6 +48,10 @@ C:\AllamlSAT\
 ├── _answer_audit.js           # Structural answer audit: answer-in-choices, SPR, duplicates
 ├── _answer_sense_check.js     # Semantic answer audit: explanation-letter mismatches
 ├── _regen_explanations.js     # Regenerates stale explanations via Gemini → Groq fallback chain
+├── _coverage_check.js         # Per-test answer/explanation coverage breakdown
+├── _solve_spr.js              # Attempts to solve SPR questions with missing answers via Gemini
+├── _gen_gemini_doc.js         # Generates _spr_gemini_request.md for manual Gemini PDF lookup
+├── _regen_spr_explanations.js # Regenerates explanations for newly answered SPR questions
 ├── _status.js                 # Quick status: garbage, SPR bad answers, partial choices
 ├── _breakdown.js              # Per-test answer coverage breakdown
 ├── test_gemini2.js            # Tests which Gemini models are currently available
@@ -155,6 +159,19 @@ node test_gemini2.js          # check which Gemini model is available
 node fix_split_choices.js     # reconstruct OCR-split choices via Gemini
 node mark_all_fixed.js        # mark all complete choices as done
 node infer_answers.js         # infer missing MCQ answers via Gemini
+```
+
+### Step 5b — Recover missing SPR answers (if any)
+
+```powershell
+node _coverage_check.js       # identify SPR questions without answers
+node _solve_spr.js            # attempt Gemini API solve with rich context
+# If questions remain unsolved:
+node _gen_gemini_doc.js       # generates _spr_gemini_request.md
+# Upload _spr_gemini_request.md to https://gemini.google.com
+# Edit ANSWERS dict in _apply_gemini_answers.js, then:
+node _apply_gemini_answers.js
+node _regen_spr_explanations.js
 ```
 
 ### Step 6 — Run full audit suite

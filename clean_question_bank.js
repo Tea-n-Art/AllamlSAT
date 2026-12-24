@@ -147,7 +147,7 @@ const GRAPHS = {
   'bbpt7_Math_26': { type:'chartjs', chartType:'scatter',
     datasets:[
       {label:'Data',data:[{x:1,y:2},{x:2,y:3},{x:3,y:5},{x:4,y:6},{x:5,y:8},{x:6,y:9},{x:7,y:11},{x:8,y:12},{x:9,y:14},{x:10,y:15}],backgroundColor:'#4f8ef7',pointRadius:5},
-      {label:'Line of best fit',data:[{x:0,y:1},{x:10,y:16}],type:'line',borderColor:'#ef4444',borderWidth:2,pointRadius:0,fill:false}
+      {label:'Line of best fit',data:[{x:0,y:1},{x:10,y:21}],type:'line',borderColor:'#ef4444',borderWidth:2,pointRadius:0,fill:false}
     ], xLabel:'x', yLabel:'y' },
   'bbpt4_Math_4': { type:'chartjs', chartType:'bar',
     labels:['1','2','3','4','5','6','7','8','9','10'],
