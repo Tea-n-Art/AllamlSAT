@@ -276,7 +276,7 @@
           "id": "bbpt1_RW_1",
           "num": 1,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "In habitats with limited nutrients, certain fungus species grow on the roots of trees, engaging in mutually , beneficial relationships known as ectomycorrhizae: in this symbiotic exchange, the tree provides the fungus with carbon, a nutrient necessary for both species, and the fungus__ by enhancing the tree’s ability to absorb nitrogen, another key nutrient, from the soil.",
+          "passage": "In habitats with limited nutrients, certain fungus species grow on the roots of trees, engaging in mutually beneficial relationships known as ectomycorrhizae: in this symbiotic exchange, the tree provides the fungus with carbon, a nutrient necessary for both species, and the fungus ____ by enhancing the tree’s ability to absorb nitrogen, another key nutrient, from the soil.",
           "choices": {
             "A": "overreacts",
             "B": "reciprocates",
@@ -310,7 +310,7 @@
           "id": "bbpt1_RW_3",
           "num": 3,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "In Nature Poem (2017), Kumeyaay poet Tommy Pico portrays his__ the natural world by honoring the , centrality of nature within his tribe’s traditional beliefs while simultaneously expressing his distaste for being in wilderness settings himself.",
+          "passage": "In Nature Poem (2017), Kumeyaay poet Tommy Pico portrays his ____ the natural world by honoring the centrality of nature within his tribe’s traditional beliefs while simultaneously expressing his distaste for being in wilderness settings himself.",
           "choices": {
             "A": "responsiveness to",
             "B": "ambivalence toward",
@@ -327,7 +327,7 @@
           "id": "bbpt1_RW_4",
           "num": 4,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Some scientists have suggested that mammals in the Mesozoic era were not avery ____ group, but paleontologist , Zhe-Xi Luo’s research suggests that early mammals living in the shadow of dinosaurs weren’t all ground-dwelling insectivores. Fossils of various plant- eating mammals have been found in China, including species like Vilevolodon diplomylos, which Luo says could glide like a flying squirrel.",
+          "passage": "Some scientists have suggested that mammals in the Mesozoic era were not a very ____ group, but paleontologist Zhe-Xi Luo’s research suggests that early mammals living in the shadow of dinosaurs weren’t all ground-dwelling insectivores. Fossils of various plant- eating mammals have been found in China, including species like Vilevolodon diplomylos, which Luo says could glide like a flying squirrel.",
           "choices": {
             "A": "predatory",
             "B": "obscure",
@@ -344,7 +344,7 @@
           "id": "bbpt1_RW_5",
           "num": 5,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Critics have asserted that fine art and fashion rarely___ in a world where artists create timeless works for , exhibition and designers periodically produce new styles for the public to buy. Luisefio/Shoshone-Bannock beadwork artist and designer Jamie Okuma challenges this view: her work can be seen in the Metropolitan Museum of Art and purchased through her online boutique.",
+          "passage": "Critics have asserted that fine art and fashion rarely ____ in a world where artists create timeless works for , exhibition and designers periodically produce new styles for the public to buy. Luisefio/Shoshone-Bannock beadwork artist and designer Jamie Okuma challenges this view: her work can be seen in the Metropolitan Museum of Art and purchased through her online boutique.",
           "choices": {
             "A": "prevail",
             "B": "succumb",
@@ -573,7 +573,7 @@
           "id": "bbpt1_RW_15",
           "num": 15,
           "text": "Individual male tanagers can engage in honest signaling without relying on carotenoid consumption. Researchers have found that feather microstructures may be less effective than deeply saturated feathers for signaling overall fitness. Scientists have yet to determine why tanagers have a preference for mates with colorful appearances. Which choice most logically completes the text?",
-          "passage": "Birds of many species ingest foods containing caroteno pigmented molecules that are converted into feather cc Coloration tends to be especially saturated in male birc and because carotenoids also confer health benefits, th saturated colors generally serve to communicate what an honest signal of a bird’s overall fitness to potential n However, ornithologist Allison J. Shultz and others have males in several species of the tanager genus Ramphoc microstructures in their feathers to manipulate light, ci appearance of deeper saturation without the birds nec having to maintain a carotenoid-rich diet. These findin: that.",
+          "passage": "Birds of many species ingest foods containing carotenoids, pigmented molecules that are converted into feather coloration. Coloration tends to be especially saturated in male birds, and because carotenoids also confer health benefits, these saturated colors generally serve to communicate an honest signal of a bird's overall fitness to potential mates. However, ornithologist Allison J. Shultz and others have found that males in several species of the tanager genus Ramphocelus use microstructures in their feathers to manipulate light, creating the appearance of deeper saturation without the birds necessarily having to maintain a carotenoid-rich diet. These findings suggest that ____.",
           "choices": {
             "A": "a male tanager’s appearance may function as a",
             "B": "dishonest signal of the individual’s overall fitness.",
@@ -608,8 +608,8 @@
         {
           "id": "bbpt1_RW_17",
           "num": 17,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "When external forces are applied to common glass made from silicates, . energy builds up around minuscule , defects in the material, resulting in ] fractures. Recently, engineer Erkka Frankberg of Tampere University in Finland used the chemical___ to make a glassy solid that can withstand higher strain than silicate glass can before fracturing.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "When external forces are applied to common glass made from silicates, energy builds up around minuscule defects in the material, resulting in fractures. Recently, engineer Erkka Frankberg of Tampere University in Finland used the chemical ____ to make a glassy solid that can withstand higher strain than silicate glass can before fracturing.",
           "choices": {
             "A": "compound, aluminum oxide",
             "B": "compound aluminum oxide,",
@@ -625,8 +625,8 @@
         {
           "id": "bbpt1_RW_18",
           "num": 18,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "In many of her landscape paintings from the 1970s and 1980s, Lebanese American artist Etel Adnan worked to , capture the essence of California’s fog- ] shrouded Mount Tamalpais region through abstraction, using splotches of color to represent the area’s features. Interestingly, the triangle representing the mountain itself___ among the few defined figures in her paintings.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "In many of her landscape paintings from the 1970s and 1980s, Lebanese American artist Etel Adnan worked to capture the essence of California’s fog-shrouded Mount Tamalpais region through abstraction, using splotches of color to represent the area’s features. Interestingly, the triangle representing the mountain itself ____ among the few defined figures in her paintings.",
           "choices": {
             "A": "are",
             "B": "have been",
@@ -643,8 +643,8 @@
         {
           "id": "bbpt1_RW_19",
           "num": 19,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "Stomata, tiny pore structures in a leaf that absorb gases needed for plant growth, open when guard cells , surrounding each pore swell with ] water. In a pivotal 2007 article, plant cell____ showed that lipid molecules called phosphatidylinositol phosphates are responsible for signaling guard cells to open stomata.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "Stomata, tiny pore structures in a leaf that absorb gases needed for plant growth, open when guard cells surrounding each pore swell with water. In a pivotal 2007 article, plant cell ____ showed that lipid molecules called phosphatidylinositol phosphates are responsible for signaling guard cells to open stomata.",
           "choices": {
             "A": "biologist, Yuree Lee",
             "B": "biologist Yuree Lee,",
@@ -677,8 +677,8 @@
         {
           "id": "bbpt1_RW_21",
           "num": 21,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "Researchers studying the “terra-cotta army,” the thousands of life-size statues of warriors found interred , near the tomb of Emperor Qin Shi ] Huang of China, were shocked to realize that the shape of each statue’s ears, like the shape of each person’s ears,____—sunique.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "Researchers studying the “terra-cotta army,” the thousands of life-size statues of warriors found interred near the tomb of Emperor Qin Shi Huang of China, were shocked to realize that the shape of each statue’s ears, like the shape of each person’s ears,____ unique.",
           "choices": {
             "A": "is",
             "B": "are",
@@ -695,8 +695,8 @@
         {
           "id": "bbpt1_RW_22",
           "num": 22,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "In 1943, in the midst of World War II, mathematics professor Grace Hopper was recruited by the US military to , help the war effort by solving complex ] equations. Hopper’s subsequent career would involve more than just___as a pioneering computer programmer, Hopper would help usher in the digital age.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "In 1943, in the midst of World War II, mathematics professor Grace Hopper was recruited by the US military to help the war effort by solving complex equations. Hopper’s subsequent career would involve more than just ____as a pioneering computer programmer, Hopper would help usher in the digital age.",
           "choices": {
             "A": "equations, though:",
             "B": "equations, though,",
@@ -713,7 +713,7 @@
           "id": "bbpt1_RW_23",
           "num": 23,
           "text": "Which choice completes the text with the most logical transition?",
-          "passage": "Earth’s auroras—colorful displays of light seen above the northern and southern poles—result, broadly , speaking, from the Sun’s activity. the Sun releases charged particles that are captured by Earth’s magnetic field and channeled toward the poles. These particles then collide with atoms in the atmosphere, causing the atoms to emit auroral light.",
+          "passage": "Earth’s auroras—colorful displays of light seen above the northern and southern poles—result, broadly speaking, from the Sun’s activity. The Sun releases charged particles that are captured by Earth’s magnetic field and channeled toward the poles. These particles then collide with atoms in the atmosphere, causing the atoms to emit auroral light.",
           "choices": {
             "A": "Specifically,",
             "B": "Nevertheless,",
@@ -731,7 +731,7 @@
           "id": "bbpt1_RW_24",
           "num": 24,
           "text": "Which choice completes the text with the most logical transition?",
-          "passage": "Some members of the US Supreme Court have resisted calls to televise the court’s oral arguments, concerned that , the participants would be tempted to perform for the cameras (and thus lower the quality of the discourse). ____ the justices worry that most viewers would not even watch the full deliberations, only short clips that could be misinterpreted and mischaracterized.",
+          "passage": "Some members of the US Supreme Court have resisted calls to televise the court’s oral arguments, concerned that the participants would be tempted to perform for the cameras (and thus lower the quality of the discourse). ____ the justices worry that most viewers would not even watch the full deliberations, only short clips that could be misinterpreted and mischaracterized.",
           "choices": {
             "A": "However,",
             "B": "In comparison,",
@@ -767,7 +767,7 @@
           "id": "bbpt1_RW_26",
           "num": 26,
           "text": "The student wants to emphasize the duration and purpose of Cohen’s and Rodrigues’s work. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has qq taken the following notes: • The Gullah are a group of African Americans who have lived in parts of the southeastern United States since the 18th century. • Gullah culture is influenced by West African and Central African traditions. • Louise Miller Cohen is a Gullah historian, storyteller, and preservationist. • She founded the Gullah Museum of Hilton Head Island, South Carolina, in 2003. • Vermelle Rodrigues is a Gullah historian, artist, and preservationist. • She founded the Gullah Museum of Georgetown, South Carolina, in 2003.",
+          "passage": "While researching a topic, a student has taken the following notes: • The Gullah are a group of African Americans who have lived in parts of the southeastern United States since the 18th century. • Gullah culture is influenced by West African and Central African traditions. • Louise Miller Cohen is a Gullah historian, storyteller, and preservationist. • She founded the Gullah Museum of Hilton Head Island, South Carolina, in 2003. • Vermelle Rodrigues is a Gullah historian, artist, and preservationist. • She founded the Gullah Museum of Georgetown, South Carolina, in 2003.",
           "choices": {
             "A": "At the Gullah Museums in Hilton Head Island and Georgetown, South Carolina,",
             "B": "for centuries.",
@@ -1346,7 +1346,7 @@
           "id": "bbpt10_RW_10",
           "num": 10,
           "text": "Which choice best describes data from the table that support the researchers' claim?",
-          "passage": "Average Number and Duration of Torpor Bouts and Ar Episodes for Alaska Marmots and Arctic Ground Squirrel: Arctic duration per episode 21.2 hours 14.2 hour When hibernating, Alaska marmots and Arctic ground squirrels called torpor, which minimizes the energy their bodies need to f a hibernating animal will temporarily come out of torpor (callec episode) and its metabolic rate will rise, burning more of the pré the animal needs to survive the winter. Alaska marmots hiberna and therefore burn less energy keeping warm during these epis they would if they were alone. A researcher hypothesized that b ground squirrels hibernate alone, they would likely exhibit long torpor and shorter arousal episodes than Alaska marmots.",
+          "passage": "[See table: Average Number and Duration of Torpor Bouts and Arousal Episodes for Alaska Marmots and Arctic Ground Squirrels]\n\nWhen hibernating, Alaska marmots and Arctic ground squirrels enter a state called torpor, which minimizes the energy their bodies need to function. Periodically, a hibernating animal will temporarily come out of torpor (called an arousal episode) and its metabolic rate will rise, burning more of the precious energy reserves the animal needs to survive the winter. Alaska marmots hibernate in groups and therefore burn less energy keeping warm during these arousal episodes than they would if they were alone. A researcher hypothesized that because Arctic ground squirrels hibernate alone, they would likely exhibit longer torpor bouts and shorter arousal episodes than Alaska marmots.",
           "choices": {
             "A": "The Alaska marmots’ arousal episodes lasted longer than the Arctic ground squirrels’ arousal episodes.",
             "B": "The Arctic ground squirrels’ torpor bouts were shorter than the Alaska marmots’ torpor bouts.",
@@ -1655,7 +1655,7 @@
           "id": "bbpt10_RW_27",
           "num": 27,
           "text": "The student wants to make a generalization about the kind of study conducted by Glickman, Brown, and Song. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken = the following notes: • British musicians John Lennon and Paul McCartney shared writing credit for numerous Beatles songs. • Many Lennon-McCartney songs were actually written by either Lennon or McCartney, not by both. • The exact authorship of specific parts of many Beatles songs, such as the verse for “In My Life,” is disputed. • Mark Glickman, Jason Brown, and Ryan Song used statistical methods to analyze the musical content of Beatles songs. • They concluded that there is 18.9% probability that McCartney wrote the verse for “In My Life,” stating that the verse is “consistent with Lennon’s songwriting style.”",
+          "passage": "While researching a topic, a student has taken the following notes: • British musicians John Lennon and Paul McCartney shared writing credit for numerous Beatles songs. • Many Lennon-McCartney songs were actually written by either Lennon or McCartney, not by both. • The exact authorship of specific parts of many Beatles songs, such as the verse for “In My Life,” is disputed. • Mark Glickman, Jason Brown, and Ryan Song used statistical methods to analyze the musical content of Beatles songs. • They concluded that there is 18.9% probability that McCartney wrote the verse for “In My Life,” stating that the verse is “consistent with Lennon’s songwriting style.”",
           "choices": {
             "A": "Based on statistical analysis, Glickman, Brown, and Song claim that John Lennon wrote the verse for “In My Life.”",
             "B": "Glickman, Brown, and Song conducted a statistical analysis of musical content to determine the authorship of Beatles songs.",
@@ -2050,7 +2050,7 @@
           "id": "bbpt11_RW_2",
           "num": 2,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Although the government of the Soviet Union attempted to___— Georgi Vladimov’s novel Faithful Ruslan, copies of the book circulated in secret among readers in several parts of the country.",
+          "passage": "Although the government of the Soviet Union attempted to ____ Georgi Vladimov’s novel Faithful Ruslan, copies of the book circulated in secret among readers in several parts of the country.",
           "choices": {
             "A": "replicate",
             "B": "import",
@@ -2084,7 +2084,7 @@
           "id": "bbpt11_RW_4",
           "num": 4,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Steiger Butte Drum, a family ensemble from the Klamath Tribes of the Pacific Northwest, collaborated with composer 0) Michael Gordon to create Natural History, a work featuring traditional drumming and vocals alongside an orchestra and chorus. Steiger Butte Drum’s participationis__ to the piece: members not only contributed to its composition but also must be included in all performances.",
+          "passage": "Steiger Butte Drum, a family ensemble from the Klamath Tribes of the Pacific Northwest, collaborated with composer 0) Michael Gordon to create Natural History, a work featuring traditional drumming and vocals alongside an orchestra and chorus. Steiger Butte Drum’s participation is ____ to the piece: members not only contributed to its composition but also must be included in all performances.",
           "choices": {
             "A": "tangential",
             "B": "subsequent",
@@ -2268,7 +2268,7 @@
           "id": "bbpt11_RW_13",
           "num": 13,
           "text": "Which choice most logically completes the text?",
-          "passage": "Studies conducted in individual Western societies have demonstrated associations between personality traits and five musical factors (mellowness, unpretentiousness, sophistication, intensity, and contemporariness) underlying individual preferences for styles of Western music. To investigate these associations across cultures, David M. Greenberg et al. collected music- preference assessments for Western genres and self-reported personality traits from participants in fifty-three countries across six continents. The study confirmed that the five- factor framework accurately captured participants’ tastes in Western music, and, moreover, the study found similar correlations between patterns of these factors and of personality traits, suggesting that_—",
+          "passage": "Studies conducted in individual Western societies have demonstrated associations between personality traits and five musical factors (mellowness, unpretentiousness, sophistication, intensity, and contemporariness) underlying individual preferences for styles of Western music. To investigate these associations across cultures, David M. Greenberg et al. collected music- preference assessments for Western genres and self-reported personality traits from participants in fifty-three countries across six continents. The study confirmed that the five- factor framework accurately captured participants’ tastes in Western music, and, moreover, the study found similar correlations between patterns of these factors and of personality traits, suggesting that ____",
           "choices": {
             "A": "the strength of the relationship between personality traits and musical preferences is consistent across diverse cultures.",
             "B": "the five musical factors are not applicable to non-Western musical traditions.",
@@ -2322,7 +2322,7 @@
           "id": "bbpt11_RW_16",
           "num": 16,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "The musical scores of Japanese composer Hiroyuki Sawano are famous for their mysterious titles. Laden with emojis and seemingly meaningless words, and 0) driven largely by Sawano’s “personal feeling and mood,”",
+          "passage": "The musical scores of Japanese composer Hiroyuki Sawano are famous for their mysterious titles. Laden with emojis and seemingly meaningless words, and driven largely by Sawano’s “personal feeling and mood,”",
           "choices": {
             "A": "the listener can approach each piece free from expectations because of the titles.",
             "B": "each piece can be approached by the listener free from expectations because of the titles.",
@@ -2339,7 +2339,7 @@
           "id": "bbpt11_RW_18",
           "num": 18,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Tracy Fullerton’s Walden, a game, an unlikely fusion of the writings of nineteenth-century transcendentalist 0) Henry David Thoreau with today’s open-world video games, players to explore a digital version of Walden Pond, the idyllic natural setting featured in Thoreau’s book Walden.",
+          "passage": "Tracy Fullerton’s Walden, a game, an unlikely fusion of the writings of nineteenth-century transcendentalist Henry David Thoreau with today’s open-world video games, players to explore a digital version of Walden Pond, the idyllic natural setting featured in Thoreau’s book Walden.",
           "choices": {
             "A": "invites",
             "B": "invite",
@@ -2356,7 +2356,7 @@
           "id": "bbpt11_RW_19",
           "num": 19,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "For scientists to produce new iron nanoparticles of a specific size or strength, they must first be able to 0) monitor reactions between oxygen and existing iron nanoparticles at a near-atomic level of detail. Fortunately, chemistry ___ and his colleagues at Temple University recently developed a new approach that does just that.",
+          "passage": "For scientists to produce new iron nanoparticles of a specific size or strength, they must first be able to 0) monitor reactions between oxygen and existing iron nanoparticles at a near-atomic level of detail. Fortunately, chemistry ____ and his colleagues at Temple University recently developed a new approach that does just that.",
           "choices": {
             "A": "professor Yugang Sun",
             "B": "professor Yugang Sun,",
@@ -2373,7 +2373,7 @@
           "id": "bbpt11_RW_20",
           "num": 20,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Instead of sleeping on soft pillows, ancient Egyptians slept on hard, elevated headrests, their design 0) airflow, protection from insects, and hairstyle maintenance over comfort.",
+          "passage": "Instead of sleeping on soft pillows, ancient Egyptians slept on hard, elevated headrests, their design ____, protection from insects, and hairstyle maintenance over comfort.",
           "choices": {
             "A": "had prioritized",
             "B": "was prioritizing",
@@ -2389,8 +2389,8 @@
         {
           "id": "bbpt11_RW_21",
           "num": 21,
-          "text": "Vhich choice completes the text with the most logical transition?",
-          "passage": "Topographic maps show the k elevation of landforms above sea = level. Bathymetric maps, show the elevation of landforms - below the sea, providing valuable information to marine geophysicists Ks like Claudia Flores, who studies seismic data from the northeastern Caribbean.",
+          "text": "Which choice completes the text with the most logical transition?",
+          "passage": "Topographic maps show the elevation of landforms above sea level. Bathymetric maps show the elevation of landforms below the sea, providing valuable information to marine geophysicists like Claudia Flores, who studies seismic data from the northeastern Caribbean.",
           "choices": {
             "A": "in conclusion,",
             "B": "similarly,",
@@ -2406,8 +2406,8 @@
         {
           "id": "bbpt11_RW_22",
           "num": 22,
-          "text": "Vhich choice completes the text with the most logical transition?",
-          "passage": "In astrophysics, a ring of debris [ orbiting a larger object within the = object’s Roche limit is expected to persist as a ring, whereas a ring of - debris orbiting outside this limit would likely accrete into a satellite - (e.g., a moon). Bruno Morgado and colleagues, ___— detected a dense f ring of material orbiting the trans- “ Neptunian object Quaoar ata distance of 2,500 miles, well outside the calculated Roche limit of 1,100 - miles, that has remained intact.",
+          "text": "Which choice completes the text with the most logical transition?",
+          "passage": "In astrophysics, a ring of debris orbiting a larger object within the object's Roche limit is expected to persist as a ring, whereas a ring of debris orbiting outside this limit would likely accrete into a satellite (e.g., a moon). Bruno Morgado and colleagues, ____, detected a dense ring of material orbiting the trans-Neptunian object Quaoar at a distance of 2,500 miles, well outside the calculated Roche limit of 1,100 miles, that has remained intact.",
           "choices": {
             "A": "though,",
             "B": "therefore,",
@@ -2423,8 +2423,8 @@
         {
           "id": "bbpt11_RW_23",
           "num": 23,
-          "text": "Vhich choice completes the text with the most logical transition?",
-          "passage": "Many historical accounts of the k 1930s focus on the widespread = movement of people from dust bowl-ravaged Great Plains states to - faraway California. However, a 2016 study of 1940 census data ks complicates this popular narrative; ____ researchers determined, f migrants in states hardest hit by “ prolonged droughts and dust storms —Colorado, Kansas, Oklahoma, and Texas—merely relocated within the _ region.",
+          "text": "Which choice completes the text with the most logical transition?",
+          "passage": "Many historical accounts of the 1930s focus on the widespread movement of people from dust bowl-ravaged Great Plains states to faraway California. However, a 2016 study of 1940 census data complicates this popular narrative; ____ researchers determined, migrants in states hardest hit by prolonged droughts and dust storms—Colorado, Kansas, Oklahoma, and Texas—merely relocated within the region.",
           "choices": {
             "A": "for this reason,",
             "B": "instead,",
@@ -2441,7 +2441,7 @@
           "id": "bbpt11_RW_24",
           "num": 24,
           "text": "The student wants to specify the order in which different government entities were given the authority to regulate airline safety in the US. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: • 1926: The US Congress gave the US Commerce Department authority to regulate safety standards in the fledgling commercial airline industry. e 1938: Congress transferred this authority to a new independent government agency called the Civil Aeronautics Authority (CAA). • 1958: Congress transferred authority from the CAA to the newly established Federal Aviation Administration (FAA). • The FAA's first administrator, Elwood R. Quesada, updated safety standards and technologies for the era of commercial jets. • The FAA remains the regulatory authority for airline safety.",
+          "passage": "While researching a topic, a student has taken the following notes: • 1926: The US Congress gave the US Commerce Department authority to regulate safety standards in the fledgling commercial airline industry.\n• 1938: Congress transferred this authority to a new independent government agency called the Civil Aeronautics Authority (CAA). • 1958: Congress transferred authority from the CAA to the newly established Federal Aviation Administration (FAA). • The FAA's first administrator, Elwood R. Quesada, updated safety standards and technologies for the era of commercial jets. • The FAA remains the regulatory authority for airline safety.",
           "choices": {
             "A": "The CAA had the authority to regulate safety for US airlines from 1938.",
             "B": "The authority to regulate US airline safety transferred from the US Commerce Department to the CAA in 1938 and then to the FAA in 1958.",
@@ -2459,7 +2459,7 @@
           "id": "bbpt11_RW_25",
           "num": 25,
           "text": "The student wants to emphasize a difference between the meters of the two poems. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: . • The meter of a poem is the rhythmic structure or pattern of t accents in its lines. • Alliterative meter is structured by a pattern of repeated sounds. • Quantitative meter is structured by a pattern of long and short syllables. • The Old English poem Widsith uses an alliterative meter. • The Sanskrit poem Meghadita uses a quantitative meter.",
+          "passage": "While researching a topic, a student has taken the following notes: • The meter of a poem is the rhythmic structure or pattern of accents in its lines. • Alliterative meter is structured by a pattern of repeated sounds. • Quantitative meter is structured by a pattern of long and short syllables. • The Old English poem Widsith uses an alliterative meter. • The Sanskrit poem Meghadita uses a quantitative meter.",
           "choices": {
             "A": "The poem Widsith is written in Old English, but Meghadūta is written in Sanskrit.",
             "B": "Alliterative meter is structured by a pattern of repeated sounds, whereas quantitative meter is structured by a pattern of long and short syllables.",
@@ -2476,7 +2476,7 @@
           "id": "bbpt11_RW_26",
           "num": 26,
           "text": "The student wants to place the 1821 Declaration of Independence in the context of Valle’s changing political beliefs. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: • Leaders of the Province of Guatemala proclaimed independence for Central America from the Spanish Empire on ) September 15, 1821. • The accompanying Declaration of Independence was written by Honduran scholar and politician José Cecilio del Valle. • The 1812 Spanish Constitution had provided some degree of independence for Central America, but it was repealed by the Spanish king in 1814. • Valle, a loyal advisor to the Spanish Empire’s administrators in Central America, had long opposed independence. • He changed his mind after Colonel Rafael del Riego’s 1820 revolt, which demanded the return of rights lost in 1814.",
+          "passage": "While researching a topic, a student has taken the following notes: • Leaders of the Province of Guatemala proclaimed independence for Central America from the Spanish Empire on September 15, 1821. • The accompanying Declaration of Independence was written by Honduran scholar and politician José Cecilio del Valle. • The 1812 Spanish Constitution had provided some degree of independence for Central America, but it was repealed by the Spanish king in 1814. • Valle, a loyal advisor to the Spanish Empire’s administrators in Central America, had long opposed independence. • He changed his mind after Colonel Rafael del Riego’s 1820 revolt, which demanded the return of rights lost in 1814.",
           "choices": {
             "A": "Colonel Riego’s revolt was the inspiration that led Valle, a long-standing opponent of independence, to change his mind and write the 1821 Declaration of Independence.",
             "B": "After long opposing independence, Valle changed his mind following Colonel Riego’s 1820 revolt and wrote the 1821 Declaration of Independence.",
@@ -2494,7 +2494,7 @@
           "id": "bbpt11_RW_27",
           "num": 27,
           "text": "The student wants to compare Fodor's hypothesis with Carruthers's. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: • Modularity of mind is the notion that the mind is at least partly \" composed of innate neural structures (modules) that perform fast, necessary tasks. e 1983: cognitive scientist Jerry A. Fodor hypothesized that low-level cognitive systems (e.g., perception, language) are modular. • In Fodorian modularity, high-level systems (e.g., reasoning) are not modular. • 2003: cognitive scientist Peter Carruthers proposed the massive modularity hypothesis (MMH). • MMH expands modularity to include all cognitive systems.",
+          "passage": "While researching a topic, a student has taken the following notes: • Modularity of mind is the notion that the mind is at least partly composed of innate neural structures (modules) that perform fast, necessary tasks.\n• 1983: cognitive scientist Jerry A. Fodor hypothesized that low-level cognitive systems (e.g., perception, language) are modular. • In Fodorian modularity, high-level systems (e.g., reasoning) are not modular. • 2003: cognitive scientist Peter Carruthers proposed the massive modularity hypothesis (MMH). • MMH expands modularity to include all cognitive systems.",
           "choices": {
             "A": "In considering some but not all cognitive systems modular, Fodorian modularity contrasts with Carruthers's massive modularity hypothesis,",
             "B": "which holds that the mind includes all cognitive systems",
@@ -2807,7 +2807,7 @@
           "id": "bbpt2_RW_4",
           "num": 4,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "According to Potawatomi ecologist Robin Wall Kimmerer, the Indigenous method of harvesting Hierochloe , odorata, or sweetgrass, by snapping the plant off at the root actually wild populations: it may seem counterintuitive, she says, but this method of removal allows new sweetgrass plants to repopulate the space, with an overall increase in number and vigor.",
+          "passage": "According to Potawatomi ecologist Robin Wall Kimmerer, the Indigenous method of harvesting Hierochloe odorata, or sweetgrass, by snapping the plant off at the root actually wild populations: it may seem counterintuitive, she says, but this method of removal allows new sweetgrass plants to repopulate the space, with an overall increase in number and vigor.",
           "choices": {
             "A": "selects",
             "B": "originates",
@@ -2824,7 +2824,7 @@
           "id": "bbpt2_RW_5",
           "num": 5,
           "text": "Which choice best states the main idea of the text?",
-          "passage": "In 1934 physicist Eugene Wigner = oO] posited the existence of a crystal d consisting entirely of electrons ina a honeycomb-like structure. The so- * called Wigner crystal remained ( largely conjecture, however, until Feng Wang and colleagues announced in 2021 that they had captured an image of one. The researchers trapped electrons between two semiconductors and then cooled the apparatus, causing the electrons to settle into a crystalline structure. By inserting an ultrathin sheet of graphene above the crystal, the researchers obtained an impression—the first visual confirmation of the Wigner crystal.",
+          "passage": "In 1934 physicist Eugene Wigner posited the existence of a crystal consisting entirely of electrons in a honeycomb-like structure. The so-called Wigner crystal remained largely conjecture, however, until Feng Wang and colleagues announced in 2021 that they had captured an image of one. The researchers trapped electrons between two semiconductors and then cooled the apparatus, causing the electrons to settle into a crystalline structure. By inserting an ultrathin sheet of graphene above the crystal, the researchers obtained an impression—the first visual confirmation of the Wigner crystal.",
           "choices": {
             "A": "Researchers have obtained the most definitive evidence to date of the existence of the Wigner crystal.",
             "B": "Researchers have identified an innovative new method for working with unusual crystalline structures.",
@@ -2842,7 +2842,7 @@
           "id": "bbpt2_RW_6",
           "num": 6,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Anthropologist Kristian J. Carlson and colleagues examined the fossilized clavicle and shoulder bones of a 3.6- , million-year-old early hominin known as “Little Foot.” They found that these bones were___ the clavicle and shoulder bones of modern apes that are frequent climbers, such as gorillas and chimpanzees, suggesting that Little Foot had adapted to life in the trees.",
+          "passage": "Anthropologist Kristian J. Carlson and colleagues examined the fossilized clavicle and shoulder bones of a 3.6- , million-year-old early hominin known as “Little Foot.” They found that these bones were ____ the clavicle and shoulder bones of modern apes that are frequent climbers, such as gorillas and chimpanzees, suggesting that Little Foot had adapted to life in the trees.",
           "choices": {
             "A": "surpassed by",
             "B": "comparable to",
@@ -2859,7 +2859,7 @@
           "id": "bbpt2_RW_7",
           "num": 7,
           "text": "According to the text, why was Wang and his team's discovery of the Terropterus unusual?",
-          "passage": "For many years, the only existing fossil evidence of mixopterid eurypterids—an extinct family of x large aquatic arthropods known as - sea scorpions and related to modern arachnids and horseshoe crabs— came from four species living on the + paleocontinent of Laurussia. In a (— discovery that expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of anew mixopterid species, ‘e Terropterus xiushanensis, that lived - over 400 million years ago on the paleocontinent of Gondwana.",
+          "passage": "For many years, the only existing fossil evidence of mixopterid eurypterids—an extinct family of large aquatic arthropods known as sea scorpions and related to modern arachnids and horseshoe crabs—came from four species living on the paleocontinent of Laurussia. In a discovery that expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.",
           "choices": {
             "A": "The fossil constitutes the first evidence that mixopterids lived on the paleocontinent of Gondwana.",
             "B": "The fossil provides evidence that mixopterids lived more than 400 million years ago.",
@@ -2931,7 +2931,7 @@
           "id": "bbpt2_RW_11",
           "num": 11,
           "text": "Which finding, if true, would most directly undermine Foster’s hypothesis?",
-          "passage": "When digging for clams, their primary a) = food, sea otters damage the roots of eelgrass plants growing on the seafloor. Near Vancouver Island in Canada, the otter population is large and well established, yet the eelgrass meadows are healthier than those found elsewhere off Canada’s coast. To explain this, conservation scientist Erin Foster and colleagues compared the Vancouver Island meadows to meadows where otters are absent or were reintroduced only recently. Finding that the Vancouver Island meadows have a more diverse gene pool than the others do, Foster hypothesized that damage to eelgrass roots increases the plant’s rate of sexual reproduction; this, in turn, boosts genetic diversity, which benefits the meadow’s health overall.",
+          "passage": "When digging for clams, their primary food, sea otters damage the roots of eelgrass plants growing on the seafloor. Near Vancouver Island in Canada, the otter population is large and well established, yet the eelgrass meadows are healthier than those found elsewhere off Canada’s coast. To explain this, conservation scientist Erin Foster and colleagues compared the Vancouver Island meadows to meadows where otters are absent or were reintroduced only recently. Finding that the Vancouver Island meadows have a more diverse gene pool than the others do, Foster hypothesized that damage to eelgrass roots increases the plant’s rate of sexual reproduction; this, in turn, boosts genetic diversity, which benefits the meadow’s health overall.",
           "choices": {
             "A": "At some sites in the study, eelgrass meadows are found near otter populations that are small and have only recently been reintroduced.",
             "B": "At some sites in the study, there are large, well-established sea otter populations but healthy eelgrass meadows.",
@@ -3020,8 +3020,8 @@
         {
           "id": "bbpt2_RW_16",
           "num": 16,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "In Death Valley National Park’s Racetrack Playa, a flat, dry lakebed, are 162 rocks—some weighing less than a , pound but others almost 700 pounds— ] that move periodically from place to place, seemingly of their own volition. Racetrack-like trails inthe mysterious migration.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "In Death Valley National Park’s Racetrack Playa, a flat, dry lakebed, are 162 rocks—some weighing less than a pound but others almost 700 pounds—that move periodically from place to place, seemingly of their own volition. Racetrack-like trails in the mysterious migration.",
           "choices": {
             "A": "playas sediment mark the rock’s",
             "B": "playa’s sediment mark the rocks",
@@ -3073,8 +3073,8 @@
         {
           "id": "bbpt2_RW_19",
           "num": 19,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "From afar, African American fiber artist Bisa Butler’s portraits look like paintings, their depictions of human , faces, bodies, and clothing so intricate ] that it seems only a fine brush could have rendered them. When viewed up close, however, the portraits reveal themselves tobe___ stitching barely visible among the thousands of pieces of printed, microcut fabric.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "From afar, African American fiber artist Bisa Butler’s portraits look like paintings, their depictions of human faces, bodies, and clothing so intricate that it seems only a fine brush could have rendered them. When viewed up close, however, the portraits reveal themselves to be ____ stitching barely visible among the thousands of pieces of printed, microcut fabric.",
           "choices": {
             "A": "quilts, and the",
             "B": "quilts, the",
@@ -3143,8 +3143,8 @@
         {
           "id": "bbpt2_RW_23",
           "num": 23,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "In the 1950s, a man named Joseph McVicker was struggling to keep his business afloat when his sister-in-law , Kay Zufall advised him to repurpose ] the company’s product, a nontoxic, clay-like substance for removing soot from wallpaper, as a modeling putty for kids. In addition, Zufall_ selling the product under a child- friendly name: Play-Doh.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "In the 1950s, a man named Joseph McVicker was struggling to keep his business afloat when his sister-in-law Kay Zufall advised him to repurpose the company’s product, a nontoxic, clay-like substance for removing soot from wallpaper, as a modeling putty for kids. In addition, Zufall ____ selling the product under a child- friendly name: Play-Doh.",
           "choices": {
             "A": "suggested",
             "B": "suggests",
@@ -3161,7 +3161,7 @@
           "id": "bbpt2_RW_24",
           "num": 24,
           "text": "Which choice completes the text with the most logical transition?",
-          "passage": "Etched into Peru’s Nazca Desert are line drawings so large that they can only be fully seen from high above. , Archaeologists have known of the lines since the 1920s, when a researcher spotted some from a nearby foothill, and they have been studying the markings ever since. archaeologists’ efforts are aided by drones that capture high-resolution aerial photographs of the lines.",
+          "passage": "Etched into Peru’s Nazca Desert are line drawings so large that they can only be fully seen from high above. Archaeologists have known of the lines since the 1920s, when a researcher spotted some from a nearby foothill, and they have been studying the markings ever since. archaeologists’ efforts are aided by drones that capture high-resolution aerial photographs of the lines.",
           "choices": {
             "A": "Currently,",
             "B": "Instead,",
@@ -3566,7 +3566,7 @@
           "id": "bbpt3_RW_1",
           "num": 1,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Artist Marilyn Dingle’s intricate, coiled baskets are__—s sweetgrass and palmetto palm. Following a Gullah , technique that originated in West Africa, Dingle skillfully winds a thin palm frond around a bunch of sweetgrass with the help of a “sewing bone” to create the basket’s signature look that no factory can reproduce.",
+          "passage": "Artist Marilyn Dingle’s intricate, coiled baskets are ____ sweetgrass and palmetto palm. Following a Gullah technique that originated in West Africa, Dingle skillfully winds a thin palm frond around a bunch of sweetgrass with the help of a “sewing bone” to create the basket’s signature look that no factory can reproduce.",
           "choices": {
             "A": "indicated by",
             "B": "handmade from",
@@ -3600,7 +3600,7 @@
           "id": "bbpt3_RW_3",
           "num": 3,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Diego Velazquez was the leading artist in the court of King Philip IV of Spain during the seventeenth century, but his , influence was hardly __ Spain: realist and impressionist painters around the world employed his techniques and echoed elements of his style.",
+          "passage": "Diego Velazquez was the leading artist in the court of King Philip IV of Spain during the seventeenth century, but his influence was hardly ____ Spain: realist and impressionist painters around the world employed his techniques and echoed elements of his style.",
           "choices": {
             "A": "derived from",
             "B": "recognized in",
@@ -3634,7 +3634,7 @@
           "id": "bbpt3_RW_5",
           "num": 5,
           "text": "As used in the text, what does the word “assumed” most nearly mean?",
-          "passage": "The following text is adapted from Nathaniel Hawthorne’s 1844 short story “Drowne’s Wooden Image.” 7 Drowne, a young man, is carving a wooden figure to decorate the front of a ship. Day by day, the work assumed greater precision, and settled its irregular and misty outline into distincter grace and beauty. The general design was now obvious to the common eye.",
+          "passage": "The following text is adapted from Nathaniel Hawthorne’s 1844 short story “Drowne’s Wooden Image.” Drowne, a young man, is carving a wooden figure to decorate the front of a ship. Day by day, the work assumed greater precision, and settled its irregular and misty outline into distincter grace and beauty. The general design was now obvious to the common eye.",
           "choices": {
             "A": "Acquired",
             "B": "Imitated",
@@ -3652,7 +3652,7 @@
           "id": "bbpt3_RW_6",
           "num": 6,
           "text": "Which choice best describes the overall structure of the text?",
-          "passage": "The following text is from Walt Whitman’s 1860 poem ‘ 24.” 1 HEAR it is charged against me that I seek to destroy institutions; But really I am neither for nor against institutions (What indeed have I in common with them?—Or whi destruction of them?), Only I will establish in the Mannahatta [Manhattan] every city of These States, inland and seaboard, And in the fields and woods, and above every keel [s] large, that dents the water, Without edifices, or rules, or trustees, or any argume The institution of the dear love of comrades.",
+          "passage": "The following text is from Walt Whitman’s 1860 poem ‘ 24.” 1 HEAR it is charged against me that I seek to destroy institutions; But really I am neither for nor against institutions (What indeed have I in common with them?—Or whi destruction of them?), Only I will establish in the Mannahatta [Manhattan] every city of These States, inland and seaboard, And in the fields and woods, and above every keel large, that dents the water, Without edifices, or rules, or trustees, or any argume The institution of the dear love of comrades.",
           "choices": {
             "A": "The speaker addresses a criticism leveled against him, then announces an ambition of his.",
             "B": "The speaker questions an increasingly prevalent attitude, then summarizes his worldview.",
@@ -3688,7 +3688,7 @@
           "id": "bbpt3_RW_8",
           "num": 8,
           "text": "According to the text, how did the researchers determine the level of surprise displayed by he cats in the study?",
-          "passage": "Cats can judge unseen people’s positions in space by the sound of rf = their voices and thus react with surprise when the same person calls : to them from two different locations : in a short span of time. Saho Takagi { and colleagues reached this conclusion by measuring cats’ levels of surprise based on their ear and head movements while the cats heard recordings of their owners’ voices from two speakers spaced far apart. Cats exhibited a low level of surprise when owners’ voices were played twice from the same speaker, but they showed a high level of surprise when the voice was played once each from the two different speakers.",
+          "passage": "Cats can judge unseen people’s positions in space by the sound of their voices and thus react with surprise when the same person calls : to them from two different locations : in a short span of time. Saho Takagi and colleagues reached this conclusion by measuring cats’ levels of surprise based on their ear and head movements while the cats heard recordings of their owners’ voices from two speakers spaced far apart. Cats exhibited a low level of surprise when owners’ voices were played twice from the same speaker, but they showed a high level of surprise when the voice was played once each from the two different speakers.",
           "choices": {
             "A": "They watched how each cat moved its ears and head.",
             "B": "They studied how each cat physically interacted with its owner.",
@@ -3706,7 +3706,7 @@
           "id": "bbpt3_RW_9",
           "num": 9,
           "text": "Based on the texts, how would Behrenfeld and colleagues (Text 2) most likely respond to the “conventional wisdom” discussed in Text 1?",
-          "passage": "Text1 Ecologists have long wondered how thousands of microscopic phytoplankton species can live together near ocean surfaces c for the same resources. According to conventional wisdom, on should emerge after outcompeting the rest. So why do so man remain? Ecologists’ many efforts to explain this phenomenon uncovered a satisfactory explanation. Text 2 Ecologist Michael Behrenfeld and colleagues have connected phytoplankton’s diversity to their microscopic size. Because th organisms are so tiny, they are spaced relatively far apart fror other in ocean water and, moreover, experience that water as dense substance. This in turn makes it hard for them to move interact with one another. Therefore, says Behrenfeld’s team, • competition among phytoplankton probably happens much le previously thought.",
+          "passage": "Text 1\nEcologists have long wondered how thousands of microscopic phytoplankton species can live together near ocean surfaces competing for the same resources. According to conventional wisdom, one species should emerge after outcompeting the rest. So why do so many species remain? Ecologists' many efforts to explain this phenomenon have not uncovered a satisfactory explanation.\n\nText 2\nEcologist Michael Behrenfeld and colleagues have connected phytoplankton's diversity to their microscopic size. Because these organisms are so tiny, they are spaced relatively far apart from each other in ocean water and, moreover, experience that water as a relatively dense substance. This in turn makes it hard for them to move around and interact with one another. Therefore, says Behrenfeld's team, direct competition among phytoplankton probably happens much less than previously thought.",
           "choices": {
             "A": "By suggesting that their own findings help clarify how",
             "B": "ese phytoplankton species are able to compete with larger",
@@ -3724,7 +3724,7 @@
           "id": "bbpt3_RW_10",
           "num": 10,
           "text": "Based on the text, in what way is the human mind like a flower?",
-          "passage": "Lene The following text is from Ezra Pound’s 1909 poem “Hymn Ill,” based on the work of Marcantonio Flaminio. As a fragile and lovely flower unfolds its gleaming foliage on the breast of the fostering earth, if the dew and the rain draw it forth; So doth my tender mind flourish, if it be fed with the sweet dew of the fostering spirit, Lacking this, it beginneth straightway to languish, even as a floweret born upon dry earth, if the dew and the rain tend it not.",
+          "passage": "The following text is from Ezra Pound’s 1909 poem “Hymn Ill,” based on the work of Marcantonio Flaminio. As a fragile and lovely flower unfolds its gleaming foliage on the breast of the fostering earth, if the dew and the rain draw it forth; So doth my tender mind flourish, if it be fed with the sweet dew of the fostering spirit, Lacking this, it beginneth straightway to languish, even as a floweret born upon dry earth, if the dew and the rain tend it not.",
           "choices": {
             "A": "It becomes increasingly vigorous with the passage of time.",
             "B": "It draws strength from changes in the weather.",
@@ -3901,7 +3901,7 @@
           "id": "bbpt3_RW_18",
           "num": 18,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "The forty-seven geothermal springs of Arkansas’ Hot Springs National Park are sourced via a process known as natural groundwater recharge, in which rainwater percolates downward through the earth—in this case, the porous rocks of the hills around Hot __ collect in a subterranean basin.",
+          "passage": "The forty-seven geothermal springs of Arkansas’ Hot Springs National Park are sourced via a process known as natural groundwater recharge, in which rainwater percolates downward through the earth—in this case, the porous rocks of the hills around Hot Springs—to collect in a subterranean basin.",
           "choices": {
             "A": "Springs to",
             "B": "Springs: to",
@@ -3919,7 +3919,7 @@
           "id": "bbpt3_RW_19",
           "num": 19,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Journalists have dubbed Gil Scott-Heron the “godfather of rap,” a title that has appeared in hundreds of articles about him since the 1990s. Scott-Heron himself resisted the godfather _____ feeling that it didn’t encapsulate his devotion to the broader African American blues music tradition as well as “bluesologist,” the moniker he preferred.",
+          "passage": "Journalists have dubbed Gil Scott-Heron the “godfather of rap,” a title that has appeared in hundreds of articles about him since the 1990s. Scott-Heron himself resisted the godfather ____ feeling that it didn’t encapsulate his devotion to the broader African American blues music tradition as well as “bluesologist,” the moniker he preferred.",
           "choices": {
             "A": "nickname, however",
             "B": "nickname, however,",
@@ -3937,7 +3937,7 @@
           "id": "bbpt3_RW_20",
           "num": 20,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Over twenty years ago, in a landmark experiment in the psychology of choice, professor Sheena lyengar set up a jam- tasting booth at a grocery store. The number of jams available for tasting ______ some shoppers had twenty-four different options, others only six. Interestingly, the shoppers with fewer jams to choose from purchased more jam.",
+          "passage": "Over twenty years ago, in a landmark experiment in the psychology of choice, professor Sheena lyengar set up a jam- tasting booth at a grocery store. The number of jams available for tasting ____ some shoppers had twenty-four different options, others only six. Interestingly, the shoppers with fewer jams to choose from purchased more jam.",
           "choices": {
             "A": "varied:",
             "B": "varied,",
@@ -4485,7 +4485,7 @@
           "id": "bbpt4_RW_5",
           "num": 5,
           "text": "Which choice best describes the function of the underlined sentence in the text as a whole?",
-          "passage": "Lene The following text is adapted from Indian Boyhood, a 19( by Ohiyesa (Charles A. Eastman), a Santee Dakota write1 Ohiyesa recalls how the women in his tribe harvested m during his childhood. Now the women began to test the trees—moving leisu them, axe in hand, and striking a single quick blow, to sap would appear. The trees, like people, have their in characters; some were ready to yield up their life-bloc others were more reluctant. Now one of the birchen b set under each tree, and a hardwood chip driven deer cut which the axe had made. From the corners of this first drop by drop, then more freely—the sap trickled little dishes.",
+          "passage": "The following text is adapted from Indian Boyhood, a 1902 memoir by Ohiyesa (Charles A. Eastman), a Santee Dakota writer. Ohiyesa recalls how the women in his tribe harvested maple sap during his childhood.\n\nNow the women began to test the trees—moving leisurely among them, axe in hand, and striking a single quick blow, to see if the sap would appear. The trees, like people, have their individual characters; some were ready to yield up their life-blood, while others were more reluctant. Now one of the birchen buckets was set under each tree, and a hardwood chip driven deep into the cut which the axe had made. From the corners of this cut, first drop by drop, then more freely—the sap trickled into the little dishes.",
           "choices": {
             "A": "It characterizes the women’s approach to gathering sap as both methodical and intuitive.",
             "B": "It personifies the trees to illustrate how they varied in how readily they released their sap.",
@@ -4557,7 +4557,7 @@
           "id": "bbpt4_RW_9",
           "num": 9,
           "text": "Based on the texts, what would the author of Text 2 most likely say about Text 1’s characterization of the discovery involving EGR?",
-          "passage": "Lene Text 1 Most animals can regenerate some parts of their bodies, as skin. But when a three-banded panther worm is cut it three pieces, each piece grows into a new worm. Resear are investigating this feat partly to learn more about hu comparatively limited abilities to regenerate, and they’r making exciting progress. An especially promising disco is that both humans and panther worms have a gene fo1 growth response (EGR) linked to regeneration. Text 2 When Mansi Srivastava and her team reported that pan worms, like humans, possess a gene for EGR, it caused excitement. However, as the team pointed out, the gene. functions very differently in humans than it does in pan worms. Srivastava has likened EGR to a switch that acti other genes involved in regeneration in panther worms, how this switch operates in humans remains unclear.",
+          "passage": "Text 1 Most animals can regenerate some parts of their bodies, such as skin. But when a three-banded panther worm is cut into three pieces, each piece grows into a new worm. Researchers are investigating this feat partly to learn more about hu comparatively limited abilities to regenerate, and they’r making exciting progress. An especially promising discovery is that both humans and panther worms have a gene for early growth response (EGR) linked to regeneration. Text 2 When Mansi Srivastava and her team reported that panther worms, like humans, possess a gene for EGR, it caused excitement. However, as the team pointed out, the gene functions very differently in humans than it does in panther worms. Srivastava has likened EGR to a switch that acti other genes involved in regeneration in panther worms, how this switch operates in humans remains unclear.",
           "choices": {
             "A": "It is unexpected given that Srivastava and her team’s research focused on a different mechanism of regeneration.",
             "B": "It is overly simplistic because it overlooks the complexity of genetic pathways involved in regeneration.",
@@ -4621,7 +4621,7 @@
           "id": "bbpt4_RW_11",
           "num": 11,
           "text": "Which finding, if true, would most directly support Suarez, Pérez‑Huerta, and Harrell’s claim about mosasaur body temperatures?",
-          "passage": "Mosasaurs were large marine reptiles that lived in the Late Cretaceous period, approximately 100 million to 66 million years ago. Celina Suarez, Alberto Pérez- Huerta, and T. Lynn Harrell Jr. examined oxygen-18 isotopes in mosasaur tooth enamel in order to calculate likely mosasaur body temperatures and determined that mosasaurs were endothermic—that is, they used internal metabolic processes to maintain a stable body temperature ina variety of ambient temperatures. Suarez, Pérez-Huerta, and Harrell claim that endothermy would have enabled mosasaurs to include relatively cold polar waters in their range.",
+          "passage": "Mosasaurs were large marine reptiles that lived in the Late Cretaceous period, approximately 100 million to 66 million years ago. Celina Suarez, Alberto Pérez- Huerta, and T. Lynn Harrell Jr. examined oxygen-18 isotopes in mosasaur tooth enamel in order to calculate likely mosasaur body temperatures and determined that mosasaurs were endothermic—that is, they used internal metabolic processes to maintain a stable body temperature in a variety of ambient temperatures. Suarez, Pérez-Huerta, and Harrell claim that endothermy would have enabled mosasaurs to include relatively cold polar waters in their range.",
           "choices": {
             "A": "Mosasaurs' likely body temperatures are easier to determine from tooth enamel than from bone.",
             "B": "Several mosasaur fossils have been found in regions known to be near the poles during the Late Cretaceous, while few fossils of non-endothermic marine reptiles have been found in those locations.",
@@ -4675,7 +4675,7 @@
           "id": "bbpt4_RW_14",
           "num": 14,
           "text": "Which finding, if true, would most directly support the journalist’s claim?",
-          "passage": "Mo While attending school in New York City in the 1980s, Okwui Enwezor encountered few works by African artists in exhibitions, despite New York’s reputation as one of the best places to view contemporary art from around the world. According to an arts journalist, later in his career as a renowned curator and art historian, Enwezor sought to remedy this deficiency, not by focusing solely on modern African artists, but by showing how their work fits into the larger context of global modern art and art history.",
+          "passage": "While attending school in New York City in the 1980s, Okwui Enwezor encountered few works by African artists in exhibitions, despite New York’s reputation as one of the best places to view contemporary art from around the world. According to an arts journalist, later in his career as a renowned curator and art historian, Enwezor sought to remedy this deficiency, not by focusing solely on modern African artists, but by showing how their work fits into the larger context of global modern art and art history.",
           "choices": {
             "A": "Enwezor’s work as curator of the 2001 exhibition The Short Century: Independence and Liberation Movements in Africa, 1945–1994, which integrated African art into a broader historical and political narrative.",
             "B": "Enwezor organized the exhibition In/sight: African Photographers, 1940 to the Present, which focused exclusively on the contributions of African photographers to the medium of photography.",
@@ -4693,7 +4693,7 @@
           "id": "bbpt4_RW_15",
           "num": 15,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "In 2010, archaeologist Noel Hidalgo Tan was visiting the twelfth-century temple of Angkor Wat in Cambodia when he noticed markings of red paint on the temple___ the help of digital imaging techniques, he discovered the markings to be part of an elaborate mural containing over 200 paintings.",
+          "passage": "In 2010, archaeologist Noel Hidalgo Tan was visiting the twelfth-century temple of Angkor Wat in Cambodia when he noticed markings of red paint on the temple ____ the help of digital imaging techniques, he discovered the markings to be part of an elaborate mural containing over 200 paintings.",
           "choices": {
             "A": "walls, with",
             "B": "walls; with",
@@ -4711,7 +4711,7 @@
           "id": "bbpt4_RW_16",
           "num": 16,
           "text": "Which choice most logically completes the text?",
-          "passage": "Compiled in the late 1500s largely through the efforts of Indigenous scribes, Cantares Mexicanos is the j most important collection of poetry in Classical Nahuatl, the principal language of the Aztec Empire. The poems portray Aztec society before the occupation of the empire by the army of Spain, and marginal notes in Cantares Mexicanos indicate that much of the collection’s content predates the initial invasion. Nonetheless, some of the poems contain inarguable references to beliefs and customs common in Spain during this era. Thus, some scholars have concluded that ____.",
+          "passage": "Compiled in the late 1500s largely through the efforts of Indigenous scribes, Cantares Mexicanos is the most important collection of poetry in Classical Nahuatl, the principal language of the Aztec Empire. The poems portray Aztec society before the occupation of the empire by the army of Spain, and marginal notes in Cantares Mexicanos indicate that much of the collection’s content predates the initial invasion. Nonetheless, some of the poems contain inarguable references to beliefs and customs common in Spain during this era. Thus, some scholars have concluded that ____.",
           "choices": {
             "A": "while its content largely predates the invasion, Cantares Mexicanos also contains additions made after the invasion.",
             "B": "the poets of the Aztec Empire had limited knowledge of the Spanish language.",
@@ -4729,7 +4729,7 @@
           "id": "bbpt4_RW_17",
           "num": 17,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "To humans, it does not appear that the golden orb-weaver spider uses camouflage to capture its__ the brightly colored arachnid seems to wait conspicuously in the center of its large circular web for insects to approach. Researcher Po Peng of the University of Melbourne has explained that the spider’s distinctive coloration may in fact be part of its appeal.",
+          "passage": "To humans, it does not appear that the golden orb-weaver spider uses camouflage to capture its ____ the brightly colored arachnid seems to wait conspicuously in the center of its large circular web for insects to approach. Researcher Po Peng of the University of Melbourne has explained that the spider’s distinctive coloration may in fact be part of its appeal.",
           "choices": {
             "A": "prey, rather,",
             "B": "prey, rather;",
@@ -4747,7 +4747,7 @@
           "id": "bbpt4_RW_18",
           "num": 18,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Bonnie Buratti of NASA’s Jet Propulsion Laboratory ___ data about Saturn’s rings collected by the Cassini spacecraft when she made an interesting discovery: the tiny moons embedded between and within Saturn’s rings are shaped by the buildup of ring material on the moons’ surfaces.",
+          "passage": "Bonnie Buratti of NASA’s Jet Propulsion Laboratory ____ data about Saturn’s rings collected by the Cassini spacecraft when she made an interesting discovery: the tiny moons embedded between and within Saturn’s rings are shaped by the buildup of ring material on the moons’ surfaces.",
           "choices": {
             "A": "studies",
             "B": "has been studying",
@@ -4801,7 +4801,7 @@
           "id": "bbpt4_RW_21",
           "num": 21,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Hegra is an archaeological site in present-day Saudi Arabia and was the second largest city of the Nabataean Kingdom (fourth century BCE to first century CE). Archaeologist Laila Nehmé recently traveled to Hegra to study its ancient___ into the rocky outcrops of a vast desert, these burial chambers seem to blend seamlessly with nature.",
+          "passage": "Hegra is an archaeological site in present-day Saudi Arabia and was the second largest city of the Nabataean Kingdom (fourth century BCE to first century CE). Archaeologist Laila Nehmé recently traveled to Hegra to study its ancient ____ into the rocky outcrops of a vast desert, these burial chambers seem to blend seamlessly with nature.",
           "choices": {
             "A": "tombs. Built",
             "B": "tombs, built",
@@ -4819,7 +4819,7 @@
           "id": "bbpt4_RW_22",
           "num": 22,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "In 1937, Chinese American screen actor Anna May Wong, who had portrayed numerous villains and secondary characters but never a heroine, finally got a starring role in Paramount Pictures’ Daughter of Shanghai, a film that___— “expanded the range of possibilities for Asian images on screen.”",
+          "passage": "In 1937, Chinese American screen actor Anna May Wong, who had portrayed numerous villains and secondary characters but never a heroine, finally got a starring role in Paramount Pictures’ Daughter of Shanghai, a film that ____ “expanded the range of possibilities for Asian images on screen.”",
           "choices": {
             "A": "critic, Stina Chyn, claims",
             "B": "critic Stina Chyn claims",
@@ -4837,7 +4837,7 @@
           "id": "bbpt4_RW_23",
           "num": 23,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "The Arctic-Alpine Botanic Garden in Norway and the Jardim Botanico of Rio de Janeiro in Brazil are two of many botanical gardens around the world dedicated to growing diverse plant _____ fostering scientific research; and educating the public about plant conservation.",
+          "passage": "The Arctic-Alpine Botanic Garden in Norway and the Jardim Botanico of Rio de Janeiro in Brazil are two of many botanical gardens around the world dedicated to growing diverse plant ____ fostering scientific research; and educating the public about plant conservation.",
           "choices": {
             "A": "species, both native and nonnative,",
             "B": "species, both native and nonnative;",
@@ -5441,7 +5441,7 @@
           "id": "bbpt5_RW_16",
           "num": 16,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "The Boston Saloon was one of the most popular African American—owned establishments in nineteenth-century Nevada. by businessman William A.G. Brown, the saloon was known to offer elegant accommodations and an inclusive environment.",
+          "passage": "The Boston Saloon was one of the most popular African American—owned establishments in nineteenth-century Nevada, created by businessman William A.G. Brown, the saloon was known to offer elegant accommodations and an inclusive environment.",
           "choices": {
             "A": "Created",
             "B": "Creates",
@@ -5459,7 +5459,7 @@
           "id": "bbpt5_RW_17",
           "num": 17,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "In a painting titled “The Milkmaid” by Johannes Vermeer, the artist prominently features a bread basket, milk pitcher, and bowl. Such quotidian objects, depicted in exquisite detail by Vermeer, a painter celebrated for his naturalism, __—the daily minutiae of a seventeenth-century Dutch household.",
+          "passage": "In a painting titled “The Milkmaid” by Johannes Vermeer, the artist prominently features a bread basket, milk pitcher, and bowl. Such quotidian objects, depicted in exquisite detail by Vermeer, a painter celebrated for his naturalism, ____ the daily minutiae of a seventeenth-century Dutch household.",
           "choices": {
             "A": "was revealing",
             "B": "has revealed",
@@ -5567,7 +5567,7 @@
           "id": "bbpt5_RW_26",
           "num": 26,
           "text": "The student wants to emphasize a similarity between the two sculptures. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has = al taken the following notes: • Elizabeth Catlett’s sculpture Recognition (1970) shows two African American figures with rounded, indistinct features. • The figures reach out to each other in a pose that symbolizes a close, supportive relationship. • Her sculpture Students Aspire (1978) shows two African American figures with sharply defined features. • The figures hold an equal sign above their heads with one hand and embrace each other with the other hand. • This pose symbolizes their support for each other in the pursuit of equality.",
+          "passage": "While researching a topic, a student has taken the following notes: • Elizabeth Catlett’s sculpture Recognition (1970) shows two African American figures with rounded, indistinct features. • The figures reach out to each other in a pose that symbolizes a close, supportive relationship. • Her sculpture Students Aspire (1978) shows two African American figures with sharply defined features. • The figures hold an equal sign above their heads with one hand and embrace each other with the other hand. • This pose symbolizes their support for each other in the pursuit of equality.",
           "choices": {
             "A": "Catlett completed Recognition in 1970 and Students Aspire in 1978.",
             "B": "Both sculptures show two African American figures in poses that symbolize mutual support.",
@@ -5945,7 +5945,7 @@
           "id": "bbpt6_RW_8",
           "num": 8,
           "text": "Which choice best states the main idea of the text?",
-          "passage": "Lone = Elizabeth Asiedu has identified a negative correlation between the share of developing countries’ economies derived from natural-resource extraction and those countries’ receipts of foreign investment. This may appear counterintuitive—resource extraction requires initial investments (in extractive technology, for instance) at scales best met by multinational corporations—but Asiedu notes that natural-resource industries’ boom-bust cycle can destabilize local currencies and increase developing countries’ vulnerability to external shocks, creating levels of uncertainty to which foreign investors are typically averse.",
+          "passage": "Elizabeth Asiedu has identified a negative correlation between the share of developing countries’ economies derived from natural-resource extraction and those countries’ receipts of foreign investment. This may appear counterintuitive—resource extraction requires initial investments (in extractive technology, for instance) at scales best met by multinational corporations—but Asiedu notes that natural-resource industries’ boom-bust cycle can destabilize local currencies and increase developing countries’ vulnerability to external shocks, creating levels of uncertainty to which foreign investors are typically averse.",
           "choices": {
             "A": "Although one might expect that foreign investment would increase as natural-resource extraction grows, such extraction can lead to unattractive conditions for investors.",
             "B": "The boom-bust cycle of natural-resource industries is the primary reason that foreign investment in developing countries has begun to decline.",
@@ -6017,7 +6017,7 @@
           "id": "bbpt6_RW_13",
           "num": 13,
           "text": "Which choice best describes data from the table that support Persad and her colleagues’ conclusion?",
-          "passage": "Concentration Increases as Climate Models Predict % change in % change in Baseline water surface water % concentration of entering used for groun annual precipitation aquifers irrigation for} Precipitation is currently somewhat concentrated Precipitation is currently evenly 11.0 distributed Some climate models for the western United States predict that while t precipitation may remain unchanged from the present level, precipita become concentrated into fewer but more intense rain and snow even of Texas climate scientist Geeta Persad and her colleagues simulated h amount of water entering aquifers and the amount being used for irri; purposes would change if this were to occur. Persad and her colleague: that concentration of precipitation into fewer events would result in a number of dry days, triggering more irrigation, but that this change in output is highly sensitive to the baseline concentration of precipitation currently exists in an area.",
+          "passage": "[See table: Concentration Increases as Climate Models Predict — shows % change in water entering aquifers and % change in surface water used for irrigation, for two baseline precipitation scenarios]\n\nPrecipitation is currently somewhat concentrated in some areas and evenly distributed in others. Some climate models for the western United States predict that while total precipitation may remain unchanged, precipitation may become concentrated into fewer but more intense rain and snow events. University of Texas climate scientist Geeta Persad and her colleagues simulated how the amount of water entering aquifers and the amount being used for irrigation purposes would change if this were to occur. Persad and her colleagues found that concentration of precipitation into fewer events would result in a greater number of dry days, triggering more irrigation, but that this change in output is highly sensitive to the baseline concentration of precipitation that currently exists in an area.",
           "choices": {
             "A": "When baseline precipitation is evenly distributed, the amount of water used for irrigation will increase by 0.4% for surface water and 0.9% for groundwater, whereas the amount of water entering aquifers will increase by 11.0%.",
             "B": "When baseline precipitation is currently somewhat concentrated, the projected changes in water use and aquifer recharge are significantly lower across all measured categories than when baseline precipitation is evenly distributed.",
@@ -6036,7 +6036,7 @@
           "id": "bbpt6_RW_14",
           "num": 14,
           "text": "Which choice most logically completes the text?",
-          "passage": "Ina 2013 study, Agness Gidna, José Yravedra, and Manuel Dominguez-Rodrigo compared the feeding behaviors of wild lions in Tanzania’s Tarangire National Park with those of captive lions in Spain’s Cabarceno Reserve. The researchers noted that previous studies focused on other carnivores have shown that providing animals with food at regular intervals, as is common in captive settings, may inadvertently facilitate the development of novel stereotypic (i.e., purposelessly repetitive) behaviors by reducing the need for a high degree of cognitive engagement with the environment; the researchers were therefore not altogether surprised to find that ____.",
+          "passage": "In a 2013 study, Agness Gidna, José Yravedra, and Manuel Dominguez-Rodrigo compared the feeding behaviors of wild lions in Tanzania’s Tarangire National Park with those of captive lions in Spain’s Cabarceno Reserve. The researchers noted that previous studies focused on other carnivores have shown that providing animals with food at regular intervals, as is common in captive settings, may inadvertently facilitate the development of novel stereotypic (i.e., purposelessly repetitive) behaviors by reducing the need for a high degree of cognitive engagement with the environment; the researchers were therefore not altogether surprised to find that ____.",
           "choices": {
             "A": "bones from carcasses provided to captive lions showed signs of extensive levels of aggression.",
             "B": "hunted by wild lions did not.",
@@ -6054,7 +6054,7 @@
           "id": "bbpt6_RW_15",
           "num": 15,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "In Auguste Escoffier’s 1903 cookbook titled Le Guide Culinaire, the chef included over 5,000 dishes, including Oeufs Aurore (baked eggs), Gambas (jumbo shrimp) in garlic sauce, and Tarte aux Pignons (pine nut tart). Such iconic French recipes, described in surprisingly brief detail in Le Guide Culinaire,___ the Victorian French cuisine Escoffier sought to preserve in his encyclopedic book.",
+          "passage": "In Auguste Escoffier’s 1903 cookbook titled Le Guide Culinaire, the chef included over 5,000 dishes, including Oeufs Aurore (baked eggs), Gambas (jumbo shrimp) in garlic sauce, and Tarte aux Pignons (pine nut tart). Such iconic French recipes, described in surprisingly brief detail in Le Guide Culinaire, ____ the Victorian French cuisine Escoffier sought to preserve in his encyclopedic book.",
           "choices": {
             "A": "epitomize",
             "B": "epitomizes",
@@ -6090,7 +6090,7 @@
           "id": "bbpt6_RW_17",
           "num": 17,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Long attributed to Jacques-Louis David, the preeminent Neoclassical painter of his day, the 1801 painting Marie Joséphine Charlotte du Val d’Ognes gained fresh attention in the 1990s when art historians discovered that the painting— which depicts a solitary young woman sketching—was actually the work of little-known French portrait __ Marie- Denise Villers (1774-1821).",
+          "passage": "Long attributed to Jacques-Louis David, the preeminent Neoclassical painter of his day, the 1801 painting Marie Joséphine Charlotte du Val d’Ognes gained fresh attention in the 1990s when art historians discovered that the painting— which depicts a solitary young woman sketching—was actually the work of little-known French portrait painter ____ Marie- Denise Villers (1774-1821).",
           "choices": {
             "A": "artist—",
             "B": "artist:",
@@ -6108,7 +6108,7 @@
           "id": "bbpt6_RW_18",
           "num": 18,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "In 1986, conceptual artist Sophie Calle asked twenty-three people, all of whom had been born without sight, to describe “their image of beauty” in rich detail. Calle paired excerpts of these conversations with photographs—both of interviewees and the items they___ to powerful effect in her exhibition The Blind.",
+          "passage": "In 1986, conceptual artist Sophie Calle asked twenty-three people, all of whom had been born without sight, to describe “their image of beauty” in rich detail. Calle paired excerpts of these conversations with photographs—both of interviewees and the items they ____ to powerful effect in her exhibition The Blind.",
           "choices": {
             "A": "described, from hair to grass to sculptures",
             "B": "described—from hair to grass to sculptures—",
@@ -6126,7 +6126,7 @@
           "id": "bbpt6_RW_19",
           "num": 19,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "American abstract artist Richard his installations to make passersby keenly aware of how one’s movements are affected by the physical features of one’s environment, assembles large-scale steel plates into sculptures that dominate the outdoor spaces they occupy.",
+          "passage": "American abstract artist Richard Serra, who designs his installations to make passersby keenly aware of how one's movements are affected by the physical features of one's environment, assembles large-scale steel plates into sculptures that dominate the outdoor spaces they occupy.",
           "choices": {
             "A": "Serra is intending",
             "B": "Serra, intending",
@@ -6144,7 +6144,7 @@
           "id": "bbpt6_RW_20",
           "num": 20,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "A species of Byropsis algae produces toxins to avoid being eaten by predators. However, in some cases, the toxins the organism uses to protect itself from predation actually__ its attractiveness to predators. The Hawaiian sea slug, for example, not only tolerates Byropsis toxins but actually uses them for protection in the same way the algae does.",
+          "passage": "A species of Byropsis algae produces toxins to avoid being eaten by predators. However, in some cases, the toxins the organism uses to protect itself from predation actually ____ its attractiveness to predators. The Hawaiian sea slug, for example, not only tolerates Byropsis toxins but actually uses them for protection in the same way the algae does.",
           "choices": {
             "A": "is increasing",
             "B": "increase",
@@ -6162,7 +6162,7 @@
           "id": "bbpt6_RW_21",
           "num": 21,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Fans of the film Moana (2016) may not know that the deep and humorous voice behind the ___ belongs to comedian, actor, and musician Jemaine Clement. The versatile performer has appeared in everything from television commercials to action movies, but voice acting, specifically, has become a notable part of his career.",
+          "passage": "Fans of the film Moana (2016) may not know that the deep and humorous voice behind the ____ belongs to comedian, actor, and musician Jemaine Clement. The versatile performer has appeared in everything from television commercials to action movies, but voice acting, specifically, has become a notable part of his career.",
           "choices": {
             "A": "character Tamatoa the crab",
             "B": "character, Tamatoa the crab,",
@@ -6198,7 +6198,7 @@
           "id": "bbpt6_RW_26",
           "num": 26,
           "text": "The student wants to emphasize a difference between the two approaches to dyeing blue jeans. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken eal the following notes: • Traditionally, manufacturers have dyed denim jeans blue by dipping them ina solution containing indigo powder. • Indigo doesn’t dissolve in just water, so manufacturers must mix hazardous chemicals with water to dissolve the powder. • Textile researcher Smriti Rai discovered a process for dyeing blue jeans without chemicals. • Rai added indigo powder to a hydrogel containing nanocellulose and produced a dye that could be spread directly onto the denim. • Nanocellulose is a natural, plant-based substance that separates the molecules of indigo powder.",
+          "passage": "While researching a topic, a student has taken the following notes: • Traditionally, manufacturers have dyed denim jeans blue by dipping them in a solution containing indigo powder. • Indigo doesn’t dissolve in just water, so manufacturers must mix hazardous chemicals with water to dissolve the powder. • Textile researcher Smriti Rai discovered a process for dyeing blue jeans without chemicals. • Rai added indigo powder to a hydrogel containing nanocellulose and produced a dye that could be spread directly onto the denim. • Nanocellulose is a natural, plant-based substance that separates the molecules of indigo powder.",
           "choices": {
             "A": "Unlike the traditional approach, which requires hazardous chemicals to dissolve indigo, Rai’s approach uses natural nanocellulose.",
             "B": "Rai’s process for dyeing blue jeans uses nanocellulose, whereas the traditional approach requires hazardous chemicals.",
@@ -6216,7 +6216,7 @@
           "id": "bbpt6_RW_27",
           "num": 27,
           "text": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has eal taken the following notes: • The ancient Arab dhow was a sailing vessel distinguishable by its triangular sails and stitched hull construction. • Dhows were used primarily for trade along the coasts of Arab, South Asian, and East African countries. • Contemporary shipbuilders in Oman use a mix of modern and traditional materials to build replicas of ancient dhows. • Most of the materials used are traditional. • Replica hulls are stitched together using the same traditional coconut palm fiber rope used on the hulls of ancient dhows.",
+          "passage": "While researching a topic, a student has taken the following notes: • The ancient Arab dhow was a sailing vessel distinguishable by its triangular sails and stitched hull construction. • Dhows were used primarily for trade along the coasts of Arab, South Asian, and East African countries. • Contemporary shipbuilders in Oman use a mix of modern and traditional materials to build replicas of ancient dhows. • Most of the materials used are traditional. • Replica hulls are stitched together using the same traditional coconut palm fiber rope used on the hulls of ancient dhows.",
           "choices": {
             "A": "Coconut palm fiber rope is a traditional material that was used to stitch together the hulls of ancient dhows.",
             "B": "Dhows are traditional sailing vessels distinguishable by their triangular sails.",
@@ -6808,7 +6808,7 @@
           "id": "bbpt7_RW_9",
           "num": 9,
           "text": "Which finding from the study, if true, would most directly support the researchers’ conclusion?",
-          "passage": "Almost all works of fiction contain including the time of day when events ina story take place. In a 2020 study, Allen Kim, Charuta Pethe, and Steven Skiena claim that an observable pattern in such references reflects a shift in human behavior prompted by the spread of electric lighting in the late nineteenth century. The researchers drew this conclusion from an analysis of more than 50,000 novels spanning many centuries and cultures, using software to recognize and tally both specific time references—that is, clock phrases, such as 7 a.m. or 2:30 p.m.— and implied ones, such as mentions of meals typically associated with a particular time of day.",
+          "passage": "Almost all works of fiction contain references to the time of day when events in a story take place. In a 2020 study, Allen Kim, Charuta Pethe, and Steven Skiena claim that an observable pattern in such references reflects a shift in human behavior prompted by the spread of electric lighting in the late nineteenth century. The researchers drew this conclusion from an analysis of more than 50,000 novels spanning many centuries and cultures, using software to recognize and tally both specific time references—that is, clock phrases, such as 7 a.m. or 2:30 p.m.— and implied ones, such as mentions of meals typically associated with a particular time of day.",
           "choices": {
             "A": "Novels published after the late nineteenth century include late-night clock time references more frequently than novels published before the late nineteenth century do.",
             "B": "Novels published before the late nineteenth century include late-night clock time references more frequently than novels published after the late nineteenth century do.",
@@ -7217,7 +7217,7 @@
           "id": "bbpt7_RW_27",
           "num": 27,
           "text": "The student wants to place Einstein’s argument within its historical context. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken m7] the following notes: • The fifth Solvay Conference on Physics was held in 1927. • It brought together twenty-nine of the era’s preeminent scientists to discuss the emerging field of quantum theory. • The conference famously featured a debate between physicists Albert Einstein and Niels Bohr. • Bohr proposed that subatomic entities like electrons had only probable realities until they were observed. • Einstein argued that subatomic entities like electrons had a reality independent of observation. • Bohr’s position, later called the Copenhagen interpretation, remains the most widely accepted theory of quantum mechanics.",
+          "passage": "While researching a topic, a student has taken the following notes: • The fifth Solvay Conference on Physics was held in 1927. • It brought together twenty-nine of the era’s preeminent scientists to discuss the emerging field of quantum theory. • The conference famously featured a debate between physicists Albert Einstein and Niels Bohr. • Bohr proposed that subatomic entities like electrons had only probable realities until they were observed. • Einstein argued that subatomic entities like electrons had a reality independent of observation. • Bohr’s position, later called the Copenhagen interpretation, remains the most widely accepted theory of quantum mechanics.",
           "choices": {
             "A": "During the dawn of quantum theory, Einstein maintained the independent reality of subatomic entities.",
             "B": "At the 1927 Solvay Conference, Einstein argued that subatomic entities had a reality independent of observation.",
@@ -7650,7 +7650,7 @@
           "id": "bbpt8_RW_7",
           "num": 7,
           "text": "Based on the text, how does the Lord Chancellor respond to the crowd?",
-          "passage": "The following text is adapted from Lewis Carroll’s 1889 sa Sylvie and Bruno. A crowd has gathered outside a room be the Warden, an official who reports to the Lord Chancello: One man, who was more excited than the rest, flung I into the air, and shouted (as well as I could make out) for the Sub-Warden?” Everybody roared, but whethe1 the Sub-Warden, or not, did not clearly appear: some shouting “Bread!” and some “Taxes!”, but no one seen what it was they really wanted. All this I saw from the open window of the Warden’s saloon, looking across the shoulder of the Lord Chanc “What can it all mean?” he kept repeating to himself. heard such shouting before—and at this time of the n And with such unanimity!”",
+          "passage": "The following text is adapted from Lewis Carroll's 1889 satirical novel Sylvie and Bruno. A crowd has gathered outside a room belonging to the Warden, an official who reports to the Lord Chancellor.\n\nOne man, who was more excited than the rest, flung his hat into the air, and shouted (as well as I could make out) \"Who roars for the Sub-Warden?\" Everybody roared, but whether it was for the Sub-Warden, or not, did not clearly appear: some were shouting \"Bread!\" and some \"Taxes!\", but no one seemed to know what it was they really wanted. All this I saw from the open window of the Warden's saloon, looking across the shoulder of the Lord Chancellor. \"What can it all mean?\" he kept repeating to himself. \"I never heard such shouting before—and at this time of the morning, too! And with such unanimity!\"",
           "choices": {
             "A": "He asks about the meaning of the crowd’s shouting, even though he claims to know what the crowd wants.",
             "B": "He indicates a desire to speak to the crowd, even though the crowd has asked to speak to the Sub-Warden.",
@@ -7755,7 +7755,7 @@
         {
           "id": "bbpt8_RW_10",
           "num": 10,
-          "text": "Which finding, if true, would most directly undermine Foster’s hypothesis? @ At some sites in the study, eelgrass meadows are found near otter populations that are small and have only recently been reintroduced. At several sites not included in the study, there are large, well-established sea otter populations but no eelgrass meadows. • At several sites not included in the study, eelgrass meadows’ health correlates negatively with the length of residence and size of otter populations.",
+          "text": "Which finding, if true, would most directly undermine Foster’s hypothesis?",
           "passage": "When digging for clams, their primary food, sea otters damage the roots of eelgrass plants growing on the seafloor. Near Vancouver Island in Canada, the otter population is large and well established, yet the eelgrass meadows are healthier than those found elsewhere off Canada’s coast. To explain this, conservation scientist Erin Foster and colleagues compared the Vancouver Island meadows to meadows where otters are absent or were reintroduced only recently. Finding that the Vancouver Island meadows have a more diverse gene pool than the others do, Foster hypothesized that damage to eelgrass roots increases the plant’s rate of sexual reproduction; this, in turn, boosts genetic diversity, which benefits the meadows’ health overall.",
           "choices": {
             "A": "At some sites in the study, eelgrass meadows are found near otter populations that are small and have only recently been reintroduced.",
@@ -7792,7 +7792,7 @@
           "id": "bbpt8_RW_12",
           "num": 12,
           "text": "Based on the information in the table, at what depth does the southern stoplight loosejaw live?",
-          "passage": "Depths at Which Four Deep-Sea Fish Species L: Depth below the o Species surface Footballfish 200-1,000 mete! Southern stoplight 500-—2,000 mete: loosejaw Black seadevil 250-2,000 mete! Bollons’ rattail 300-800 meter Some oceanic fish species live very deep underwate! Researchers collected data about the depths at whicl species live.",
+          "passage": "Depths at Which Four Deep-Sea Fish Species Live\n\n| Species | Depth below the surface |\n|---|---|\n| Footballfish | 200–1,000 meters |\n| Southern stoplight loosejaw | 500–2,000 meters |\n| Black seadevil | 250–2,000 meters |\n| Bollons' rattail | 300–800 meters |\n\nSome oceanic fish species live very deep underwater. Researchers collected data about the depths at which these species live.",
           "choices": {
             "A": "500 to 2,000 meters below the surface",
             "B": "250 to 500 meters below the surface",
@@ -8062,7 +8062,7 @@
           "id": "bbpt8_RW_27",
           "num": 27,
           "text": "The student wants to emphasize the aim of the research study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken = al the following notes: • In North America, woodlands have expanded into areas that were once grasslands. • Thomas Rogers and F. Leland Russell of Wichita State University investigated whether woodland expansion is related to changes in climate. • Rogers and Russell analyzed core samples from oak trees on a site that was not wooded in the past and indexed the age of the trees with historical climate data to see if tree populations and climate were correlated. • Tree population growth was associated with dry intervals. • Droughts may have played a role in woodland expansion.",
+          "passage": "While researching a topic, a student has taken the following notes: • In North America, woodlands have expanded into areas that were once grasslands. • Thomas Rogers and F. Leland Russell of Wichita State University investigated whether woodland expansion is related to changes in climate. • Rogers and Russell analyzed core samples from oak trees on a site that was not wooded in the past and indexed the age of the trees with historical climate data to see if tree populations and climate were correlated. • Tree population growth was associated with dry intervals. • Droughts may have played a role in woodland expansion.",
           "choices": {
             "A": "Thomas Rogers and F. Leland Russell, researchers at Wichita State University,",
             "B": "that droughts may have played a role in woodland expansion.",
@@ -8481,7 +8481,7 @@
           "id": "bbpt9_RW_6",
           "num": 6,
           "text": "Based on the texts, how would Behrenfeld and colleagues most likely respond to the explanation offered in Text 1?",
-          "passage": "Text 1 Ecologists have long wondered how thousands of microsc phytoplankton species can live together near ocean surfac competing for the same resources. According to conventio wisdom, one species should emerge after outcompeting th rest. So why do so many species remain? Ecologists’ many efforts to explain this phenomenon still haven’t uncoveret satisfactory explanation. Text 2 Ecologist Michael Behrenfeld and colleagues have connect phytoplankton’s diversity to their microscopic size. Becau: these organisms are so tiny, they are spaced relatively far apart from each other in ocean water and, moreover, experience that water as a relatively dense substance. Thi turn makes it hard for them to move around and interact ' one another. Therefore, says Behrenfeld’s team, direct competition among phytoplankton probably happens muc less than previously thought.",
+          "passage": "Text 1\nEcologists have long wondered how thousands of microscopic phytoplankton species can live together near ocean surfaces competing for the same resources. According to conventional wisdom, one species should emerge after outcompeting the rest. So why do so many species remain? Ecologists' many efforts to explain this phenomenon still haven't uncovered a satisfactory explanation.\n\nText 2\nEcologist Michael Behrenfeld and colleagues have connected phytoplankton's diversity to their microscopic size. Because these organisms are so tiny, they are spaced relatively far apart from each other in ocean water and, moreover, experience that water as a relatively dense substance. This in turn makes it hard for them to move around and interact with one another. Therefore, says Behrenfeld's team, direct competition among phytoplankton probably happens much less than previously thought.",
           "choices": {
             "A": "By arguing that phytoplankton species do not actually compete for the same resources",
             "B": "By suggesting that environmental conditions fluctuate too rapidly for one species to outcompete the others",
@@ -8498,7 +8498,7 @@
           "id": "bbpt9_RW_7",
           "num": 7,
           "text": "According to the text, why was Wang and his team’s discovery of the Terropterus ushanensis fossil significant?",
-          "passage": "For many years, the only existing oI] ofl fossil evidence of mixopterid eurypterids—an extinct family of = large aquatic arthropods known as mn sea scorpions and related to - modern arachnids and horseshoe crabs—came from four species living on the paleocontinent of ~ Laurussia. In a discovery that } expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus = xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.",
+          "passage": "For many years, the only existing fossil evidence of mixopterid eurypterids—an extinct family of large aquatic arthropods known as sea scorpions and related to modern arachnids and horseshoe crabs—came from four species living on the paleocontinent of Laurussia. In a discovery that expands our understanding of the geographical distribution of mixopterids, paleontologist Bo Wang and others have identified fossilized remains of a new mixopterid species, Terropterus xiushanensis, that lived over 400 million years ago on the paleocontinent of Gondwana.",
           "choices": {
             "A": "The fossil constitutes the first evidence found by scientists that mixopterids lived on the paleocontinent of Gondwana.",
             "B": "The fossil constitutes the first evidence found by scientists that mixopterids were related to modern arachnids and horseshoe crabs.",
@@ -8517,7 +8517,7 @@
           "id": "bbpt9_RW_8",
           "num": 8,
           "text": "Which statement about the difrasismo in cuauhtli in ocelotl is most strongly supported by the text?",
-          "passage": "Poetry in Classical Nahuatl, the Fl language of the Aztec Empire, relies on difrasismo, or a parallel noun construction that conventionally operates as a single metaphor. For example, the common difrasismo in cuauhtli in ocelotl (literally, “the eagle, the jaguar”) signifies “warrior.” The device’s function is both formal— providing structure to lines of verse— and ritual: semantic relations among the two nouns and the concept they signify can be tenuous, as in the previous example, such that difrasismos are often only intelligible according to the conceptual associations observed in Aztec ceremonial culture.",
+          "passage": "Poetry in Classical Nahuatl, the language of the Aztec Empire, relies on difrasismo, or a parallel noun construction that conventionally operates as a single metaphor. For example, the common difrasismo in cuauhtli in ocelotl (literally, “the eagle, the jaguar”) signifies “warrior.” The device’s function is both formal— providing structure to lines of verse— and ritual: semantic relations among the two nouns and the concept they signify can be tenuous, as in the previous example, such that difrasismos are often only intelligible according to the conceptual associations observed in Aztec ceremonial culture.",
           "choices": {
             "A": "Its metaphorical significance derives from the semantic equivalence of the two nouns.",
             "B": "The two nouns constituting the difrasismo are synonymous in modern Nahuatl.",
@@ -8827,7 +8827,7 @@
           "id": "bbpt9_RW_25",
           "num": 25,
           "text": "The student wants to present the Quanhucun study and its conclusions. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: • In 2013, archaeologists studied cat bone fragments they had found in the ruins of Quanhucun, a Chinese farming village. • The fragments were estimated to be 5,300 years old. e• Achemical analysis of the fragments revealed that the cats had consumed large amounts of grain. • The grain consumption is evidence that the Quanhucun cats may have been domesticated.",
+          "passage": "While researching a topic, a student has taken the following notes: • In 2013, archaeologists studied cat bone fragments they had found in the ruins of Quanhucun, a Chinese farming village. • The fragments were estimated to be 5,300 years old. • A chemical analysis of the fragments revealed that the cats had consumed large amounts of grain. • The grain consumption is evidence that the Quanhucun cats may have been domesticated.",
           "choices": {
             "A": "As part of a 2013 study of cat domestication, a chemical analysis was conducted on cat bone fragments found in Quanhucun, China, suggesting that cats there may have been domesticated 5,300 years ago.",
             "B": "In 2013, archaeologists studied cat bone fragments from Quanhucun, China, and concluded that the cats had consumed grain, which is evidence of domestication 5,300 years ago.",
