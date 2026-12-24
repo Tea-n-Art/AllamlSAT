@@ -47,7 +47,13 @@ console.log('Step 2: Fixing ¢ artifacts and superscripts...');
 let n2=0;
 each(q=>{
   const orig=q.passage+q.text;
-  q.passage=(q.passage||'').replace(/¢\s*/g,'• ').replace(/©\s+(?=[A-Z0-9])/g,'• ');
+  q.passage=(q.passage||'')
+    .replace(/¢\s*/g,'• ')
+    .replace(/©\s+(?=[A-Z0-9])/g,'• ')
+    // Fix 'e ' OCR bullet artifact: 'e ' before capital letter in notes-style passages
+    .replace(/(\n)e\s+(?=[A-Z])/g,'$1• ')
+    .replace(/^e\s+(?=[A-Z])/,'• ')
+    .replace(/([.:])\s+e\s+(?=[A-Z])/g,'$1 • ');
   q.text=(q.text||'').replace(/¢\s*/g,'• ').replace(/¢\?/g,'²').replace(/¢"/g,'²')
     .replace(/cm\?/g,'cm²').replace(/cm"/g,'cm²').replace(/x\?/g,'x²');
   if(q.passage+q.text!==orig)n2++;
