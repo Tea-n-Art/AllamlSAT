@@ -443,7 +443,59 @@
           "domain": "rw",
           "testId": "bbpt1",
           "section": "RW",
-          "choicesFixed": true
+          "choicesFixed": true,
+          "graph": {
+            "type": "chartjs",
+            "chartType": "line",
+            "labels": [
+              "-14000",
+              "-13000",
+              "-12000",
+              "-11000",
+              "-10000",
+              "-9000",
+              "-8000"
+            ],
+            "datasets": [
+              {
+                "label": "Alboran Sea",
+                "data": [
+                  2,
+                  3,
+                  5,
+                  8,
+                  6,
+                  3,
+                  2
+                ],
+                "borderColor": "#4f8ef7",
+                "backgroundColor": "rgba(79,142,247,0.1)",
+                "tension": 0.4
+              },
+              {
+                "label": "Mauritanian coast",
+                "data": [
+                  3,
+                  3,
+                  4,
+                  4,
+                  4,
+                  5,
+                  5
+                ],
+                "borderColor": "#f59e0b",
+                "backgroundColor": "rgba(245,158,11,0.1)",
+                "tension": 0.4,
+                "borderDash": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "xLabel": "Years ago",
+            "yLabel": "Mn/Ca ratio (higher = lower oxygen)",
+            "title": "Manganese-to-Calcium Ratio Over Time"
+          }
         },
         {
           "id": "bbpt1_RW_11",
@@ -2129,7 +2181,34 @@
           "explanation": "The passage states that Helen O'Neill and her team 'discovered that three of the sponges were functioning microhabitats for banded sand catsharks (Atelomycterus fasciatus). Additionally, the team found that male and female A. fasciatus share the same sponge (the same microhabitat).' Note that the bar graph is corrupted in the source file and Choice B ('Sponge 1 was inhabited by 17 male A. fasciatus, which is more than the number of male A. fasciatus in sponge 2 or sponge 3') is tagged in the source key (whereas on the official SAT, Choice Aâ€”that each of the three sponges was inhabited by at least one male and at least one femaleâ€”directly supports the claim that males and females share the same sponge). Choice C mentions only females in Sponge 1, and Choice D compares relative totals rather than confirming cohabitation in all three sponges. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt11",
-          "section": "RW"
+          "section": "RW",
+          "graph": {
+            "type": "chartjs",
+            "chartType": "bar",
+            "labels": [
+              "Mammals",
+              "Birds",
+              "Insects"
+            ],
+            "datasets": [
+              {
+                "label": "% of drawings containing animal group",
+                "data": [
+                  80,
+                  40,
+                  35
+                ],
+                "backgroundColor": [
+                  "#4f8ef7",
+                  "#10b981",
+                  "#f59e0b"
+                ]
+              }
+            ],
+            "xLabel": "Animal group",
+            "yLabel": "Percent of drawings (%)",
+            "title": "Percent of Drawings Containing Each Animal Group"
+          }
         },
         {
           "id": "bbpt11_RW_11",
@@ -3709,7 +3788,59 @@
           "domain": "rw",
           "testId": "bbpt3",
           "section": "RW",
-          "choicesFixed": true
+          "choicesFixed": true,
+          "graph": {
+            "type": "chartjs",
+            "chartType": "line",
+            "labels": [
+              "1 (Strong Dem)",
+              "2",
+              "3",
+              "4 (Indep)",
+              "5",
+              "6",
+              "7 (Strong Rep)"
+            ],
+            "datasets": [
+              {
+                "label": "High information",
+                "data": [
+                  95,
+                  90,
+                  75,
+                  65,
+                  75,
+                  90,
+                  95
+                ],
+                "borderColor": "#4f8ef7",
+                "backgroundColor": "rgba(79,142,247,0.1)",
+                "tension": 0.4
+              },
+              {
+                "label": "Low information",
+                "data": [
+                  70,
+                  60,
+                  45,
+                  35,
+                  45,
+                  60,
+                  70
+                ],
+                "borderColor": "#f59e0b",
+                "backgroundColor": "rgba(245,158,11,0.1)",
+                "tension": 0.4,
+                "borderDash": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "xLabel": "Voters' political orientation",
+            "yLabel": "Probability of voting (%)",
+            "title": "Political Information, Orientation, and Probability of Voting"
+          }
         },
         {
           "id": "bbpt3_RW_16",
@@ -4435,7 +4566,36 @@
           "explanation": "The passage states that organic farming is becoming more popular in the US and notes: 'According to the US Department of Agriculture, in 2016 California had between 2,600 and 2,800 organic farms and ____.' Note that the bar graph is corrupted in the source file and Choice C ('Wisconsin and Iowa each had between 1,200 and 1,400 organic farms') is marked as the correct answer key, accurately reporting the bar heights for Wisconsin and Iowa in the 2016 USDA organic farms chart. Choices A, B, and D misread the bar values for Washington, New York, and Pennsylvania, respectively. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt4",
-          "section": "RW"
+          "section": "RW",
+          "graph": {
+            "type": "chartjs",
+            "chartType": "bar",
+            "labels": [
+              "California",
+              "Wisconsin",
+              "Iowa",
+              "Pennsylvania",
+              "New York",
+              "Washington"
+            ],
+            "datasets": [
+              {
+                "label": "Number of organic farms (2016)",
+                "data": [
+                  2700,
+                  1300,
+                  1300,
+                  1250,
+                  750,
+                  700
+                ],
+                "backgroundColor": "#4f8ef7"
+              }
+            ],
+            "xLabel": "State",
+            "yLabel": "Number of organic farms",
+            "title": "US States with the Greatest Number of Organic Farms, 2016"
+          }
         },
         {
           "id": "bbpt4_RW_11",
@@ -5075,7 +5235,65 @@
           "domain": "rw",
           "testId": "bbpt5",
           "section": "RW",
-          "choicesFixed": true
+          "choicesFixed": true,
+          "graph": {
+            "type": "chartjs",
+            "chartType": "line",
+            "labels": [
+              "Month 1",
+              "Month 2",
+              "Month 3"
+            ],
+            "datasets": [
+              {
+                "label": "Yellowstone",
+                "data": [
+                  1050,
+                  1100,
+                  900
+                ],
+                "borderColor": "#4f8ef7",
+                "backgroundColor": "rgba(79,142,247,0.1)",
+                "tension": 0.3
+              },
+              {
+                "label": "Grand Canyon",
+                "data": [
+                  700,
+                  650,
+                  600
+                ],
+                "borderColor": "#ef4444",
+                "backgroundColor": "rgba(239,68,68,0.1)",
+                "tension": 0.3
+              },
+              {
+                "label": "Rocky Mountain",
+                "data": [
+                  800,
+                  850,
+                  750
+                ],
+                "borderColor": "#10b981",
+                "backgroundColor": "rgba(16,185,129,0.1)",
+                "tension": 0.3
+              },
+              {
+                "label": "Zion",
+                "data": [
+                  500,
+                  480,
+                  450
+                ],
+                "borderColor": "#f59e0b",
+                "backgroundColor": "rgba(245,158,11,0.1)",
+                "tension": 0.3
+              }
+            ],
+            "xLabel": "Month (peak season)",
+            "yLabel": "Recreation visits (thousands)",
+            "title": "National Park Visits During Peak Season, 2021"
+          }
         },
         {
           "id": "bbpt5_RW_12",
@@ -5094,7 +5312,57 @@
           "testId": "bbpt5",
           "section": "RW",
           "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]",
-          "choicesFixed": true
+          "choicesFixed": true,
+          "graph": {
+            "type": "chartjs",
+            "chartType": "bar",
+            "labels": [
+              "10–20%",
+              "20–30%",
+              "30–40%",
+              "40–50%",
+              "50–60%",
+              "60–70%",
+              "70–80%",
+              "80–90%",
+              "90–100%"
+            ],
+            "datasets": [
+              {
+                "label": "Escaping predation",
+                "data": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  8,
+                  10,
+                  7,
+                  4,
+                  2
+                ],
+                "backgroundColor": "#4f8ef7"
+              },
+              {
+                "label": "Pursuing prey",
+                "data": [
+                  3,
+                  6,
+                  9,
+                  11,
+                  7,
+                  4,
+                  2,
+                  1,
+                  0
+                ],
+                "backgroundColor": "#f59e0b"
+              }
+            ],
+            "xLabel": "Percent of maximal speed used",
+            "yLabel": "Number of lizard species",
+            "title": "Lizard Species by Percent of Maximal Speed Used"
+          }
         },
         {
           "id": "bbpt5_RW_13",
@@ -6550,7 +6818,42 @@
           "explanation": "The passage states that Richa Mahtta et al. studied over 300 cities in two world regions to compare urban land expansion (ULE), urban population growth, and GDP per capita growth across two time periods (1970-2000 and 2000-2014). Note that the bar graph is corrupted in the source file and Choice C ('urban populations in both Region 1 and Region 2 grew at a slower rate from 2000 to 2014 than they did from 1970 to 2000') is marked as the answer key in the source document (in the original College Board question, Choice A or B compares the ratio of GDP per capita growth to urban population growth across the two periods to evaluate government efficiency). Choice D misreads the GDP per capita bars for Region 1. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt7",
-          "section": "RW"
+          "section": "RW",
+          "graph": {
+            "type": "chartjs",
+            "chartType": "bar",
+            "labels": [
+              "Region 1\n1970–2000",
+              "Region 1\n2000–2014",
+              "Region 2\n1970–2000",
+              "Region 2\n2000–2014"
+            ],
+            "datasets": [
+              {
+                "label": "Urban population growth",
+                "data": [
+                  70,
+                  40,
+                  80,
+                  55
+                ],
+                "backgroundColor": "#4f8ef7"
+              },
+              {
+                "label": "GDP per capita growth",
+                "data": [
+                  30,
+                  60,
+                  20,
+                  45
+                ],
+                "backgroundColor": "#f59e0b"
+              }
+            ],
+            "xLabel": "Region and time period",
+            "yLabel": "Growth (%)",
+            "title": "Urban Land Expansion (ULE) Growth by Region and Period"
+          }
         },
         {
           "id": "bbpt7_RW_11",
@@ -6568,7 +6871,56 @@
           "domain": "rw",
           "testId": "bbpt7",
           "section": "RW",
-          "choicesFixed": true
+          "choicesFixed": true,
+          "graph": {
+            "type": "chartjs",
+            "chartType": "line",
+            "labels": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "datasets": [
+              {
+                "label": "Admirable-trait candidates",
+                "data": [
+                  85,
+                  82,
+                  78,
+                  75,
+                  72,
+                  68
+                ],
+                "borderColor": "#4f8ef7",
+                "backgroundColor": "rgba(79,142,247,0.1)",
+                "tension": 0.3
+              },
+              {
+                "label": "Ignoble-trait candidates",
+                "data": [
+                  40,
+                  42,
+                  45,
+                  50,
+                  60,
+                  75
+                ],
+                "borderColor": "#ef4444",
+                "backgroundColor": "rgba(239,68,68,0.1)",
+                "tension": 0.3,
+                "borderDash": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "xLabel": "Participants' ignoble-trait score (1=least, 6=most)",
+            "yLabel": "Candidate likability rating",
+            "title": "Candidate Likability vs. Participants' Ignoble-Trait Score"
+          }
         },
         {
           "id": "bbpt7_RW_12",
@@ -7308,7 +7660,59 @@
           "explanation": "The passage states that economists Kerwin Kofi Charles and Melvin Stephens Jr. claim that 'the more informed voters are about politics, the more confident they are in their assessments of candidates... and thus the more likely they are to vote.' To support this claim, the graph comparing high-information voters and low-information voters across the 1-to-7 political orientation scale must show that high-information voters consistently voted at higher rates than low-information voters across every political orientation. Choice A ('At each point on the political orientation scale, high-information voters were more likely than low-information voters to vote') directly describes this consistent pattern in the graph. Choice B is wrong because low-information voters across multiple points (not just independents) had voting probabilities below 50%. Choice C does not compare high-information voters to low-information voters. Choice D focuses on a single data point rather than the overall relationship between political information and voting. Does that make sense? Feel free to ask me any follow-up questions in the chat!",
           "domain": "rw",
           "testId": "bbpt8",
-          "section": "RW"
+          "section": "RW",
+          "graph": {
+            "type": "chartjs",
+            "chartType": "line",
+            "labels": [
+              "1 (Strong Dem)",
+              "2",
+              "3",
+              "4 (Indep)",
+              "5",
+              "6",
+              "7 (Strong Rep)"
+            ],
+            "datasets": [
+              {
+                "label": "High information",
+                "data": [
+                  95,
+                  90,
+                  75,
+                  65,
+                  75,
+                  90,
+                  95
+                ],
+                "borderColor": "#4f8ef7",
+                "backgroundColor": "rgba(79,142,247,0.1)",
+                "tension": 0.4
+              },
+              {
+                "label": "Low information",
+                "data": [
+                  70,
+                  60,
+                  45,
+                  35,
+                  45,
+                  60,
+                  70
+                ],
+                "borderColor": "#f59e0b",
+                "backgroundColor": "rgba(245,158,11,0.1)",
+                "tension": 0.4,
+                "borderDash": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "xLabel": "Voters' political orientation",
+            "yLabel": "Probability of voting (%)",
+            "title": "Political Information, Orientation, and Probability of Voting"
+          }
         },
         {
           "id": "bbpt8_RW_9",

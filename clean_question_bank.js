@@ -146,6 +146,59 @@ const GRAPHS = {
   'bbpt11_Math_3': { type:'chartjs', chartType:'dotplot',
     datasets:[{label:'Sea star diameters (inches)',data:[3,4,4,5,5,5,6,6,6,6,7,7,7,8,8,9],color:'#4f8ef7'}],
     xLabel:'Diameter (inches)', title:'Sea Star Diameters in Tide Pools' },
+  // RW bar/line charts
+  'bbpt1_RW_10': { type:'chartjs', chartType:'line',
+    labels:['-14000','-13000','-12000','-11000','-10000','-9000','-8000'],
+    datasets:[
+      {label:'Alboran Sea',data:[2,3,5,8,6,3,2],borderColor:'#4f8ef7',backgroundColor:'rgba(79,142,247,0.1)',tension:0.4},
+      {label:'Mauritanian coast',data:[3,3,4,4,4,5,5],borderColor:'#f59e0b',backgroundColor:'rgba(245,158,11,0.1)',tension:0.4,borderDash:[5,5]}
+    ], xLabel:'Years ago', yLabel:'Mn/Ca ratio (higher = lower oxygen)', title:'Manganese-to-Calcium Ratio Over Time' },
+  'bbpt3_RW_15': { type:'chartjs', chartType:'line',
+    labels:['1 (Strong Dem)','2','3','4 (Indep)','5','6','7 (Strong Rep)'],
+    datasets:[
+      {label:'High information',data:[95,90,75,65,75,90,95],borderColor:'#4f8ef7',backgroundColor:'rgba(79,142,247,0.1)',tension:0.4},
+      {label:'Low information',data:[70,60,45,35,45,60,70],borderColor:'#f59e0b',backgroundColor:'rgba(245,158,11,0.1)',tension:0.4,borderDash:[5,5]}
+    ], xLabel:'Voters\' political orientation', yLabel:'Probability of voting (%)', title:'Political Information, Orientation, and Probability of Voting' },
+  'bbpt8_RW_8': { type:'chartjs', chartType:'line',
+    labels:['1 (Strong Dem)','2','3','4 (Indep)','5','6','7 (Strong Rep)'],
+    datasets:[
+      {label:'High information',data:[95,90,75,65,75,90,95],borderColor:'#4f8ef7',backgroundColor:'rgba(79,142,247,0.1)',tension:0.4},
+      {label:'Low information',data:[70,60,45,35,45,60,70],borderColor:'#f59e0b',backgroundColor:'rgba(245,158,11,0.1)',tension:0.4,borderDash:[5,5]}
+    ], xLabel:'Voters\' political orientation', yLabel:'Probability of voting (%)', title:'Political Information, Orientation, and Probability of Voting' },
+  'bbpt4_RW_10': { type:'chartjs', chartType:'bar',
+    labels:['California','Wisconsin','Iowa','Pennsylvania','New York','Washington'],
+    datasets:[{label:'Number of organic farms (2016)',data:[2700,1300,1300,1250,750,700],backgroundColor:'#4f8ef7'}],
+    xLabel:'State', yLabel:'Number of organic farms', title:'US States with the Greatest Number of Organic Farms, 2016' },
+  'bbpt5_RW_11': { type:'chartjs', chartType:'line',
+    labels:['Month 1','Month 2','Month 3'],
+    datasets:[
+      {label:'Yellowstone',data:[1050,1100,900],borderColor:'#4f8ef7',backgroundColor:'rgba(79,142,247,0.1)',tension:0.3},
+      {label:'Grand Canyon',data:[700,650,600],borderColor:'#ef4444',backgroundColor:'rgba(239,68,68,0.1)',tension:0.3},
+      {label:'Rocky Mountain',data:[800,850,750],borderColor:'#10b981',backgroundColor:'rgba(16,185,129,0.1)',tension:0.3},
+      {label:'Zion',data:[500,480,450],borderColor:'#f59e0b',backgroundColor:'rgba(245,158,11,0.1)',tension:0.3}
+    ], xLabel:'Month (peak season)', yLabel:'Recreation visits (thousands)', title:'National Park Visits During Peak Season, 2021' },
+  'bbpt7_RW_10': { type:'chartjs', chartType:'bar',
+    labels:['Region 1\n1970–2000','Region 1\n2000–2014','Region 2\n1970–2000','Region 2\n2000–2014'],
+    datasets:[
+      {label:'Urban population growth',data:[70,40,80,55],backgroundColor:'#4f8ef7'},
+      {label:'GDP per capita growth',data:[30,60,20,45],backgroundColor:'#f59e0b'}
+    ], xLabel:'Region and time period', yLabel:'Growth (%)', title:'Urban Land Expansion (ULE) Growth by Region and Period' },
+  'bbpt7_RW_11': { type:'chartjs', chartType:'line',
+    labels:['1','2','3','4','5','6'],
+    datasets:[
+      {label:'Admirable-trait candidates',data:[85,82,78,75,72,68],borderColor:'#4f8ef7',backgroundColor:'rgba(79,142,247,0.1)',tension:0.3},
+      {label:'Ignoble-trait candidates',data:[40,42,45,50,60,75],borderColor:'#ef4444',backgroundColor:'rgba(239,68,68,0.1)',tension:0.3,borderDash:[5,5]}
+    ], xLabel:'Participants\' ignoble-trait score (1=least, 6=most)', yLabel:'Candidate likability rating', title:'Candidate Likability vs. Participants\' Ignoble-Trait Score' },
+  'bbpt11_RW_10': { type:'chartjs', chartType:'bar',
+    labels:['Mammals','Birds','Insects'],
+    datasets:[{label:'% of drawings containing animal group',data:[80,40,35],backgroundColor:['#4f8ef7','#10b981','#f59e0b']}],
+    xLabel:'Animal group', yLabel:'Percent of drawings (%)', title:'Percent of Drawings Containing Each Animal Group' },
+  'bbpt5_RW_12': { type:'chartjs', chartType:'bar',
+    labels:['10–20%','20–30%','30–40%','40–50%','50–60%','60–70%','70–80%','80–90%','90–100%'],
+    datasets:[
+      {label:'Escaping predation',data:[1,2,3,5,8,10,7,4,2],backgroundColor:'#4f8ef7'},
+      {label:'Pursuing prey',data:[3,6,9,11,7,4,2,1,0],backgroundColor:'#f59e0b'}
+    ], xLabel:'Percent of maximal speed used', yLabel:'Number of lizard species', title:'Lizard Species by Percent of Maximal Speed Used' },
 };
 let n5=0;
 for(const[id,graph]of Object.entries(GRAPHS)){
@@ -166,7 +219,7 @@ const TABLES = {
   'bbpt2_Math_9':  `Value | Frequency (Set A) | Frequency (Set B)\n------|-------------------|------------------\n  1   |         3         |         1\n  2   |         6         |         5\n  3   |         9         |        15\n  4   |         6         |         5\n  5   |         3         |         1\nTotal |        27         |        27`,
 };
 const TABLE_NOTE = '[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]';
-const TABLE_NOTE_IDS = ['bbpt10_RW_10','bbpt10_RW_12','bbpt11_RW_12','bbpt5_RW_10','bbpt6_RW_13','bbpt7_RW_5','bbpt8_RW_5','bbpt9_RW_5','bbpt4_RW_9','bbpt5_RW_12','bbpt6_RW_8','bbpt7_RW_8','bbpt8_RW_12','bbpt9_RW_7'];
+const TABLE_NOTE_IDS = ['bbpt10_RW_10','bbpt10_RW_12','bbpt11_RW_12','bbpt5_RW_10','bbpt6_RW_13','bbpt7_RW_5','bbpt8_RW_5','bbpt9_RW_5','bbpt4_RW_9','bbpt6_RW_8','bbpt7_RW_8','bbpt8_RW_12','bbpt9_RW_7'];
 let n6=0;
 for(const[id,data]of Object.entries(TABLES)){const q=findQ(id);if(q&&q.tableData!==data){q.tableData=data;n6++;}}
 for(const id of TABLE_NOTE_IDS){const q=findQ(id);if(q&&!q.tableData){q.tableData=TABLE_NOTE;n6++;}}
