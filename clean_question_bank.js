@@ -5,6 +5,7 @@
 //   a 3], dl 3], real is, mal is], One/dl ea, ee/dl, ——/a, etc.),
 //   SPR directions, superscripts,
 //   OCR right-column choice bleed (| @) text | and | (A) text | ay | patterns),
+//   'e ' OCR bullet artifact in notes-style passages (e Capital → • Capital),
 //   answer validation, graph data, table data, split-choice detection, coverage report.
 // Usage: node clean_question_bank.js
 
