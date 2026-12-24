@@ -80,8 +80,14 @@ each(q=>{
   // Strip garbage passage prefixes
   if(q.passage){
     q.passage=q.passage
-      .replace(/^(rag\]?\s*ed?\s*|mal\s*a\]\s*|Al\s*[aA]\]\s*|[a-z]{1,3}\]\s*ed?\s*|rag\]\s*fa\s*|—oOneeeee\s*(dl\s*ea\s*)?)/i,'')
-      .replace(/^(7\s*¢\s*|fa\s+(?=While)|qq\s+(?=taken))/i,'')
+      .replace(/^(rag\]?\s*[a-z]{0,3}\s*\n?|rad\s+[a-z\]]{0,3}\s*\n?|fag\]\s*[a-z\]]{0,3}\s*\n?)/i,'')
+      .replace(/^(mal\s*a\]\s*\n?|Al\s*[aA]\]\s*\n?|[a-z]{1,3}\]\s*ed?\s*\n?)/i,'')
+      .replace(/^(—oOneeeee\s*(dl\s*ea\s*)?\n?)/i,'')
+      .replace(/^(One\s*\n\s*dl\s+[a-z]+\s*\n)/i,'')
+      .replace(/^(al\s+et\)\s*\n?|ad\s+re\s*\n?|af\)\s*sg\s*\n?)/i,'')
+      .replace(/^(ee\s+dl\s*\n|al\s+[a-z]{1,3}\s*\n)/i,'')
+      .replace(/^(——\s*\n\s*a\s*\n\s*|——\s*\n\s*ad\s+[a-z]{1,3}\s*\n)/i,'')
+      .replace(/^(7\s*¢\s*|fa\s+(?=While|The|In|A |An )|qq\s+(?=taken|the|a ))/i,'')
       .trim();
   }
   // Strip SPR directions and garbage from question text
@@ -268,6 +274,9 @@ console.log('  2. node generate_explanations.js     (new questions only, Groq)')
 console.log('  3. node fix_split_choices.js          (when Gemini available — fixes split OCR choices)');
 console.log('  4. node mark_all_fixed.js             (marks all complete choices as done)');
 console.log('  5. node infer_answers.js              (infers missing MCQ answers via Gemini)');
-console.log('  6. node _full_audit.js                (comprehensive audit — 0 issues before deploying)');
-console.log('  7. git add question_bank.json && .\\deploy.ps1');
+console.log('  6. node _full_audit.js                (comprehensive audit)');
+console.log('  7. node _deep_audit.js                (exhaustive passage/text/choice audit)');
+console.log('  8. node _answer_audit.js              (structural answer audit)');
+console.log('  9. node _answer_sense_check.js        (semantic answer audit — if issues: node _regen_explanations.js)');
+console.log(' 10. git add question_bank.json && .\\deploy.ps1');
 if(remaining.length) console.log('  ⚠ Manual review of flagged questions above required before deploy');

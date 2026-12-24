@@ -44,6 +44,10 @@ C:\AllamlSAT\
 ├── deep_scan.js               # Comprehensive character-level scan, writes scan_report.txt
 ├── _audit_graphs.js           # Audits questions referencing graphs; flags missing graph data
 ├── _full_audit.js             # Comprehensive 18-category audit of all questions + passages
+├── _deep_audit.js             # Exhaustive per-field audit: garbage prefixes, OCR bleed, placeholders
+├── _answer_audit.js           # Structural answer audit: answer-in-choices, SPR, duplicates
+├── _answer_sense_check.js     # Semantic answer audit: explanation-letter mismatches
+├── _regen_explanations.js     # Regenerates stale explanations via Gemini → Groq fallback chain
 ├── _status.js                 # Quick status: garbage, SPR bad answers, partial choices
 ├── _breakdown.js              # Per-test answer coverage breakdown
 ├── test_gemini2.js            # Tests which Gemini models are currently available
@@ -136,7 +140,7 @@ node build_question_bank.js
 node clean_question_bank.js
 ```
 
-Always run this after any rebuild. Fixes mojibake, garbage prefixes, superscripts, applies all graph/table data, validates answers.
+Always run this after any rebuild. Fixes mojibake, garbage prefixes, superscripts, **strips OCR right-column choice bleed from question text**, applies all graph/table data, validates answers.
 
 ### Step 4 — Generate explanations (new questions only)
 
@@ -153,10 +157,14 @@ node mark_all_fixed.js        # mark all complete choices as done
 node infer_answers.js         # infer missing MCQ answers via Gemini
 ```
 
-### Step 6 — Run full audit
+### Step 6 — Run full audit suite
 
 ```powershell
-node _full_audit.js           # 0 issues expected — fix anything flagged before deploying
+node _full_audit.js           # 0 issues expected
+node _deep_audit.js           # 0 issues expected
+node _answer_audit.js         # 0 issues expected
+node _answer_sense_check.js   # 0 issues expected
+# If _answer_sense_check.js flags stale explanations: node _regen_explanations.js
 ```
 
 ### Step 7 — Commit and deploy
@@ -176,7 +184,7 @@ git add question_bank.json
 6. Run `node generate_explanations.js`
 7. Run `node fix_split_choices.js` then `node mark_all_fixed.js`
 8. Run `node infer_answers.js`
-9. Run `node _full_audit.js` — fix any issues before deploying
+9. Run full audit suite: `node _full_audit.js && node _deep_audit.js && node _answer_audit.js && node _answer_sense_check.js`
 10. `git add question_bank.json && .\deploy.ps1`
 
 ---
