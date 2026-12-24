@@ -293,7 +293,7 @@
           "id": "bbpt1_RW_2",
           "num": 2,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "Handedness, a preferential use of either the right or left hand, typically is easy to observe in humans. Because , this trait is present butless____sin many other animals, animal-behavior researchers often employ tasks specially designed to reveal individual animals’ preferences for a certain hand or paw.",
+          "passage": "Handedness, a preferential use of either the right or left hand, typically is easy to observe in humans. Because this trait is present but less ____ in many other animals, animal-behavior researchers often employ tasks specially designed to reveal individual animals’ preferences for a certain hand or paw.",
           "choices": {
             "A": "recognizable",
             "B": "intriguing",
@@ -661,7 +661,7 @@
           "id": "bbpt1_RW_20",
           "num": 20,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "Researchers studying magnetosensation have determined why some soil-dwelling roundworms , in the Southern Hemisphere move in ] the opposite direction of Earth’s magnetic field when searching for _____in the Northern Hemisphere, the magnetic field points down, into the ground, but in the Southern Hemisphere, it points up, toward the surface and away from worms’ food sources.",
+          "passage": "Researchers studying magnetosensation have determined why some soil-dwelling roundworms in the Southern Hemisphere move in the opposite direction of Earth’s magnetic field when searching for ____ in the Northern Hemisphere, the magnetic field points down, into the ground, but in the Southern Hemisphere, it points up, toward the surface and away from worms’ food sources.",
           "choices": {
             "A": "food:",
             "B": "food,",
@@ -2304,7 +2304,7 @@
           "id": "bbpt11_RW_15",
           "num": 15,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Established in 1936 by African American novelist Richard Wright, ___—_—sit would become a vital part of the creative movement known as the Chicago Black Renaissance.",
+          "passage": "Established in 1936 by African American novelist Richard Wright, ____ it would become a vital part of the creative movement known as the Chicago Black Renaissance.",
           "choices": {
             "A": "the South Side Writers Group provided a valuable forum for Chicago writers to share ideas;",
             "B": "Chicago writers in the South Side Writers Group had a valuable forum for sharing ideas;",
@@ -3038,7 +3038,7 @@
           "id": "bbpt2_RW_17",
           "num": 17,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "Nigerian author Buchi Emecheta’s celebrated literary oeuvre includes The Joys of Motherhood, a novel about the , changing roles of women in 1950s ] ____a television play about the private struggles of a newlywed couple in Nigeria; and Head Above Water, her autobiography.",
+          "passage": "Nigerian author Buchi Emecheta’s celebrated literary oeuvre includes The Joys of Motherhood, a novel about the changing roles of women in 1950s Nigeria; ____ a television play about the private struggles of a newlywed couple in Nigeria; and Head Above Water, her autobiography.",
           "choices": {
             "A": "Lagos, A Kind of Marriage,",
             "B": "Lagos, A Kind of Marriage:",
@@ -3127,7 +3127,7 @@
           "id": "bbpt2_RW_22",
           "num": 22,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Formed in 1967 to foster political and economic stability within the Asia-Pacific region, the Association of Southeast Asian Nations was originally made up of five members: Thailand, the Philippines, Singapore, Malaysia, and Indonesia. By the end of the 1990s, the organization ____its initial membership.",
+          "passage": "Formed in 1967 to foster political and economic stability within the Asia-Pacific region, the Association of Southeast Asian Nations was originally made up of five members: Thailand, the Philippines, Singapore, Malaysia, and Indonesia. By the end of the 1990s, the organization ____ its initial membership.",
           "choices": {
             "A": "has doubled",
             "B": "had doubled",
@@ -3955,7 +3955,7 @@
           "id": "bbpt3_RW_21",
           "num": 21,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Working from an earlier discovery of Charpentier’s, chemists Emmanuelle Charpentier and Jennifer Doudna— winners of the 2020 Nobel Prize in Chemistry—re-created and then reprogrammed the so-called “genetic scissors” of a species of DNA-cleaving bacteria____—_—sa tool that is revolutionizing the field of gene technology.",
+          "passage": "Working from an earlier discovery of Charpentier’s, chemists Emmanuelle Charpentier and Jennifer Doudna— winners of the 2020 Nobel Prize in Chemistry—re-created and then reprogrammed the so-called “genetic scissors” of a species of DNA-cleaving bacteria____ a tool that is revolutionizing the field of gene technology.",
           "choices": {
             "A": "to forge",
             "B": "forging",

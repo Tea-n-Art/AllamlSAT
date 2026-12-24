@@ -111,6 +111,10 @@ each(q=>{
       .replace(/\nIna\s+(?=[A-Z])/, '\nIn a ')
       // Fix "Innear" → "In near" (OCR merges "In near")
       .replace(/•\s*Innear-gale/, '• In near-gale')
+      // Fix garbled blank: ____—_—s<word> or ___—_—<word> (OCR renders blank+dash as garbage)
+      .replace(/____?[—\u2013-]+_[—\u2013-]+s?(\s*[a-z])/g, '____ $1')
+      // Fix blank merged with following word: ____word → ____ word
+      .replace(/____([a-z])/g, '____ $1')
       // Ensure "...that" / "...to" / "...when he" / "...writing" blank endings have ____ marker
       .replace(/([a-z])\s*$/, (m, c) => {
         // Only add ____ if passage ends with a known blank-trigger word
