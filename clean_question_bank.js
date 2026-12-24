@@ -91,7 +91,7 @@ each(q=>{
       .replace(/^(real\s+[a-z]{0,4}\s*\n?)/i,'')  // real is
       .replace(/^(ee\s*\n\s*[a-z0-9|\]]{1,6}\s*\n)/i,'')  // ee\na | ol etc.
       .replace(/^(—oOneeeee\s*(dl\s*ea\s*)?\n?)/i,'')
-      .replace(/^(One\s*\n\s*dl\s+[a-z]+\s*\n)/i,'')
+      .replace(/^(One\s*\n?\s*dl\s+[a-z]+\s*\n?)/i,'')  // One dl ea / One dl ay (with or without newlines)
       .replace(/^(al\s+et\)\s*\n?|ad\s+re\s*\n?|af\)\s*sg\s*\n?)/i,'')
       .replace(/^(ee\s+dl\s*\n|al\s+[a-z]{1,3}\s*\n)/i,'')
       .replace(/^(——\s*\n\s*a\s*\n\s*|——\s*\n\s*ad\s+[a-z]{1,3}\s*\n)/i,'')
