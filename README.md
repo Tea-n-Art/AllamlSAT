@@ -144,7 +144,7 @@ node build_question_bank.js
 node clean_question_bank.js
 ```
 
-Always run this after any rebuild. Fixes mojibake, garbage prefixes (expanded to catch `a 3]`, `al fa`, `dl 3]`, `real is`, `mal is]` and 20+ other OCR prefix variants), superscripts, **strips OCR right-column choice bleed from question text**, applies all graph/table data, validates answers.
+Always run this after any rebuild. Fixes mojibake, garbage prefixes (expanded to catch `a 3]`, `al fa`, `dl 3]`, `real is`, `mal is]`, `One dl ea` and 20+ other OCR prefix variants), **fixes `e` OCR bullet artifact in notes passages**, superscripts, **strips OCR right-column choice bleed from question text**, applies all graph/table data, validates answers.
 
 ### Step 4 — Generate explanations (new questions only)
 
