@@ -106,6 +106,11 @@ each(q=>{
       .replace(/^(——\s*\n\s*a\s*\n\s*|——\s*\n\s*ad\s+[a-z]{1,3}\s*\n)/i,'')
       .replace(/^(7\s*¢\s*|fa\s+(?=While|The|In|A |An )|qq\s+(?=taken|the|a ))/i,'')
       .replace(/^\]\s*/, '')  // leading ] bracket
+      // Fix "Ina " → "In a " (OCR merges "In a" into "Ina")
+      .replace(/^Ina\s+(?=[A-Z])/, 'In a ')
+      .replace(/\nIna\s+(?=[A-Z])/, '\nIn a ')
+      // Fix "Innear" → "In near" (OCR merges "In near")
+      .replace(/•\s*Innear-gale/, '• In near-gale')
       .trim();
   }
   // Strip SPR directions and garbage from question text
@@ -247,6 +252,8 @@ const TABLES = {
   'bbpt4_Math_5':  `x  | f(x)\n---|-----\n 0 |  14\n 1 |  20\n 2 |  32`,
   'bbpt4_Math_11': `x  | f(x)\n---|-----\n 0 | -28\n 1 | -25\n 2 | -22\n 3 | -19`,
   'bbpt7_Math_4':  `x  | g(x)\n---|------\n 0 |   3\n 1 |   6\n 2 |  12\n 3 |  24`,
+  'bbpt8_RW_9': `Estimates of Tyrannosaurid Bite Force\n\n| Study | Year | Estimation method | Approximate bite force (newtons) |\n|-------|------|-------------------|----------------------------------|\n| Meers | 2002 | body-mass scaling | 183,000 |\n| Gignac and Erickson | 2017 | tooth-bone interaction analysis | 8,000 |\n| Cost et al. | 2019 | muscular and skeletal modeling | 35,000 |\n| Bates and Falkingham | 2012 | muscular and skeletal modeling | 35,000 |`,
+  'bbpt10_RW_12': `[Table data not available — this question references employment data by sector from the original PDF.]`,
   'bbpt2_Math_9':  `Value | Frequency (Set A) | Frequency (Set B)\n------|-------------------|------------------\n  1   |         3         |         1\n  2   |         6         |         5\n  3   |         9         |        15\n  4   |         6         |         5\n  5   |         3         |         1\nTotal |        27         |        27`,
 };
 const TABLE_NOTE = '[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]';

@@ -96,8 +96,10 @@ The Bluebook PDFs are fully image-based (no text layer). Pipeline:
 3. **`node clean_question_bank.js`** — **ALWAYS run after any rebuild** — master cleaning pipeline (9 steps):
    - Fixes mojibake (double-encoded UTF-8: â€™ → ', Ã© → é, etc.)
    - Replaces ¢ OCR artifacts with • bullets, fixes ¢? → ² superscripts
-   - Strips garbage prefixes from passages (rag] ed, mal a], Al A], jf > Q, B ce, —oOneeeee, etc.)
+   - **Fixes `e ` OCR bullet artifact** in notes-style passages (`e Capital` → `• Capital` after newline, colon, or period)
+   - Strips garbage prefixes from passages (rag] ed, mal a], Al A], jf > Q, B ce, —oOneeeee, One dl ea, etc.)
    - Strips SPR direction boilerplate from question text ("If you find more than one correct answer...")
+   - **Strips OCR right-column bleed** from question text — catches both `| (A) text | ay |` and `| @) text |` patterns; strips trailing pipes
    - Fixes superscript OCR artifacts (cm? → cm², x? → x²)
    - Nulls answers not present in choices
    - **Applies all graph data** (Desmos equations + Chart.js charts) for all known questions
@@ -180,7 +182,9 @@ const questions = t.modules[section].map(q => ({
 - Chart.js used for histograms, bar charts, line graphs, scatter plots (loaded from CDN)
 - Dot plots rendered as inline SVG (no library needed)
 - `renderGraph(q)` called after `container.innerHTML = html` in `renderQuestion()`
-- `#graphContainer` div injected into question-pane, hidden when no graph
+- `#graphContainer` div injected into **passage-pane for RW questions** (so graph appears alongside passage); injected into question-pane for Math questions
+- RW graphs render above the passage text in the left pane — students see chart + passage together
+- RW graph passages use `[See graph/bar chart: description]` placeholder at the start so the passage text is clean; the actual chart renders via `q.graph`
 - Graph field passed through `/questions`, `/questions/simulation`, and chat context
 - **All graph data is applied automatically by `clean_question_bank.js`** — never add graphs manually
 - To add a new graph: add entry to `GRAPHS` dict in `clean_question_bank.js`, then run it
@@ -193,12 +197,24 @@ const questions = t.modules[section].map(q => ({
   - Run `node _audit_graphs.js` to re-audit; remaining 25 flagged are all confirmed false positives
 
 ## Question Bank State (as of 2025-01-28)
-- 457 total questions | 428 answers (94%) | 457 explanations (100%)
-- 25 graphs | 21 tables | 190 choicesFixed
-- 29 no-answer = SPR from tests 1–3 (no answer key PDFs exist — expected, by design)
-- Per-test coverage: bbpt9=100%, bbpt10=100%, bbpt4=93%, bbpt7=96%, bbpt8=95%, bbpt11=95%, bbpt1=90%, bbpt2=88%, bbpt3=89%, bbpt5=88%, bbpt6=89%
-- Latest deployment: `deployment-01MAM4C8P0P6D6MPHHPB4WN0TD`
+- 457 total questions | **457 answers (100%)** | 457 explanations (100%)
+- 25 graphs | 21 tables | 191 choicesFixed
+- 0 no-answer questions — complete coverage achieved
+- Per-test coverage: all tests 100% except bbpt2=95%, bbpt3=96%, bbpt5=94%, bbpt6=92%
+- Latest deployment: `deployment-01MAMGH69Y2EF2TV5PJ47E8Q5E`
 - Latest backup: `backups/stable-2025-01-28/`
+
+## SPR Answer Recovery — Process for Missing Equations/Figures
+When OCR fails to capture equations, graphs, or figures for SPR questions:
+1. Run `node _coverage_check.js` to identify SPR questions without answers
+2. Run `node _solve_spr.js` — attempts Gemini API with rich context prompts (Gemini-first chain)
+3. For questions Gemini cannot solve via API, run `node _gen_gemini_doc.js` to generate `_spr_gemini_request.md`
+4. Upload `_spr_gemini_request.md` to https://gemini.google.com — ask Gemini to look up each question in the specified College Board Bluebook PDF
+5. Apply responses with `node _apply_gemini_answers.js` (edit the ANSWERS dict first)
+6. Run `node _regen_spr_explanations.js` to regenerate stale explanations for newly answered questions
+7. Run all 4 audits to confirm 0 issues
+- **SPR mislabeled as MCQ**: some questions have `spr=true` but also have A-D choices — set `spr=false` and use letter answer
+- **bbpt7_Math_26**: was mislabeled SPR, corrected to MCQ with answer=B (slope≈2); graph line updated to slope=2
 
 ## Question Bank Quality
 - **`clean_question_bank.js`** — **MASTER PIPELINE** — run after every rebuild, handles all cleaning automatically
@@ -214,6 +230,11 @@ const questions = t.modules[section].map(q => ({
 - `infer_answers.js` — infers missing MCQ answers via Gemini using question+choices+explanation (resume-safe)
 - `_audit_graphs.js` — audits all questions referencing graphs/charts; flags those missing graph data
 - `_full_audit.js` — comprehensive 18-category audit: corrupt choices, garbled text, OCR bleed, passage quality, answer consistency; writes `_full_audit.txt`
+- `_deep_audit.js` — exhaustive per-field audit of every passage, question text, and choice for garbage prefixes, OCR artifacts, column bleed, placeholders; writes `_deep_audit.txt`
+- `_answer_audit.js` — structural answer audit: answer-not-in-choices, SPR letter answers, duplicate choices, corrupted placeholders
+- `_answer_sense_check.js` — semantic answer audit: explanation-letter mismatches, garbage in answer text; writes `_answer_sense.txt`
+- `_comprehensive_audit.js` — full quality audit of passages, questions, explanations and choices for truncation, corruption, placeholder text, and grammar issues
+- `_regen_explanations.js` — regenerates stale explanations (wrong letter reference); model chain: gemini-3.5-flash → gemini-3.1-flash-lite → groq; resume-safe
 - `export_pdf.js` — exports all questions to static SVG HTML + PDF for Gemini batch processing
 - `import_explanations.js` — imports Gemini explanation responses into question_bank.json
 - `validate_explanations.js` — validates explanation batch files before importing
@@ -237,16 +258,32 @@ These questions mention "graph" or "figure" but do NOT need a visual chart (conf
 - **RW literary/art questions** ("figure" in passage text, not a data chart): bbpt1_RW_11, bbpt1_RW_18, bbpt2_RW_1, bbpt3_RW_5, bbpt5_RW_26, bbpt6_RW_6, bbpt7_RW_2, bbpt7_RW_15, bbpt8_RW_22
 
 ## Full Audit — Confirmed Fixed Issues (2025-01-28)
-Run `node _full_audit.js` after any question bank change. Current state: **0 issues**.
-Fixed in this session (27 questions across 6 categories):
+Run `node _full_audit.js` + `node _deep_audit.js` + `node _answer_audit.js` + `node _answer_sense_check.js` after any question bank change. Current state: **0 issues across all audits**.
+Fixed in this session (total 100+ questions across 10 categories):
 - **Corrupt/identical choices** replaced from OCR: bbpt11_RW_9 (all 4 identical), bbpt10_RW_8 (A=B dupe), bbpt11_RW_15 (B/C/D corrupted)
 - **Garbled/truncated question text** fixed: bbpt11_Math_4, bbpt11_Math_8, bbpt11_Math_12, bbpt11_Math_14, bbpt11_Math_19, bbpt10_Math_18, bbpt4_RW_5, bbpt5_RW_8, bbpt9_RW_14
-- **Choices embedded in question text** stripped: bbpt9_RW_1, bbpt9_RW_18, bbpt8_RW_22, bbpt4_RW_7
-- **Missing passage** restored from OCR: bbpt9_RW_9 (Wagner/orchestra passage + correct question + choices)
+- **OCR right-column bleed** (choices in question text) stripped: bbpt9_RW_1, bbpt9_RW_18, bbpt8_RW_22, bbpt4_RW_7, bbpt11_RW_2, bbpt11_RW_3, bbpt11_RW_4, bbpt11_RW_18, bbpt11_RW_19, bbpt11_RW_20
+- **Missing passages** restored from OCR: bbpt9_RW_9 (Wagner/orchestra), bbpt10_RW_6 (jazz tap dance)
 - **OCR garbage** stripped from text: bbpt8_Math_18 (`sss` prefix + SPR directions)
 - **Generic question text** completed: bbpt4_RW_5, bbpt5_RW_6, bbpt6_RW_10, bbpt6_RW_27, bbpt7_RW_5
-- **Passage OCR noise** cleaned: bbpt3_RW_15 (graph image bleed removed)
-- **Answer inferred** via Gemini: bbpt10_Math_18
+- **Passage garbage prefixes** stripped: bbpt3_RW_12, bbpt5_RW_9, bbpt5_RW_16, bbpt5_RW_17, bbpt6_RW_6–21, bbpt6_RW_25, bbpt8_RW_23, bbpt9_RW_24 (rad re/rad a]/fag] a]/dl 3] etc.)
+- **Additional passage prefixes** stripped (second pass): bbpt1_RW_8, bbpt1_RW_11–14, bbpt1_RW_16, bbpt2_RW_7–10, bbpt2_RW_12–13, bbpt2_RW_15, bbpt2_RW_20, bbpt2_RW_26, bbpt5_RW_13, bbpt5_RW_15, bbpt5_RW_21, bbpt6_RW_9–10, bbpt6_RW_15, bbpt7_RW_8, bbpt8_RW_13, bbpt9_RW_10, bbpt9_RW_25, bbpt9_RW_27 (a 3]/a 4]/al fa/al oil/dl 3]/real is/mal is] etc.)
+- **Additional passage prefixes** stripped (third pass): bbpt3_RW_13–22, bbpt4_RW_6–8, bbpt4_RW_13, bbpt4_RW_15–18, bbpt4_RW_20–23, bbpt4_RW_25, bbpt5_RW_18 (One dl ea/One dl ay — inline variant without newlines)
+- **`e` bullet OCR artifact fixed**: 34 notes-style passages had `e Capital` instead of `• Capital`; `clean_question_bank.js` Step 2 now converts all three patterns (`\n e`, `: e`, `. e` before capital letter)
+- **RW graph passages cleaned**: 5 passages had OCR chart image noise polluting the text (bbpt3_RW_15, bbpt4_RW_10, bbpt5_RW_11, bbpt8_RW_8, bbpt11_RW_10); replaced with `[See graph: ...]` placeholder + clean passage text
+- **Passage inline OCR artifacts fixed**: 30 passages had stray letters (W, V, E, L, Z), stray numbers (0, 1, 7, 8), doubled letters, and OCR symbols stripped from mid-sentence positions
+- **Question text garbage prefixes stripped**: 24 questions had `ee dl`, `ad bs`, `a rreenetille`, `tile`, `fae | a`, `'he student` and similar OCR prefix artifacts stripped from question text; curly-quote starts fixed (e.g. `'he student` → `The student`)
+- **Backslash artifacts fixed**: LaTeX `\%` → `%`, stray `\` removed from 4 questions
+- **`_answer_sense_check.js` false positive allowlist expanded**: bbpt2_RW_18, bbpt2_RW_20 added (grammar questions with legitimately long answer choices)
+- **RW graphs moved to passage pane**: `#graphContainer` now renders in the left passage pane for RW questions so students can see the chart alongside the passage text
+- **Stale explanations regenerated** (referenced wrong answer letter): 62 questions across bbpt1–11; model chain gemini-3.5-flash → gemini-3.1-flash-lite → groq
+- **Wrong answer corrected**: bbpt8_RW_23 was C → A (question asks to emphasize distance; A has "sixty-two-mile-long")
+- **SPR answers recovered**: 29 previously unanswered SPR questions solved via OCR answer keys, mathematical computation, Gemini API, and manual Gemini PDF lookup
+- **SPR mislabeling fixed**: bbpt7_Math_26 corrected from spr=true to spr=false (MCQ), answer=B
+- **Bleed detection hardened**: `clean_question_bank.js` Step 3 auto-strips both `| (A) text | ay |` and `| @) text |` patterns plus trailing pipes; fixed 34 additional questions (bbpt2–6 RW, bbpt6 Math)
+- **Placeholder explanations regenerated**: 19 questions had generic/OCR-omitted explanations replaced with accurate ones via Gemini
+- **Truncated passages reconstructed**: bbpt8_RW_6 (merger Text 1/Text 2 with `lowerin`/`arguec`/`advers` truncations), bbpt10_RW_24 and bbpt5_RW_27 (pineapple/sensitive-info notes passages completed from OCR), bbpt2_RW_27 (`eal a` garbage removed), bbpt3_RW_2 (stray comma after `hibernate`)
+- **Truncated question text completed**: bbpt7_RW_2, bbpt8_RW_1, bbpt8_RW_4
 
 ## SAT Test Structure
 - Section 1: Reading & Writing — 2 modules × 27 questions × 32 min = 64 min

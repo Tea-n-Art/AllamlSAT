@@ -591,7 +591,7 @@
           "id": "bbpt1_RW_16",
           "num": 16,
           "text": "Which choice most logically completes the text?",
-          "passage": "Among social animals that care for their young, such as chickens, _ macaque monkeys, and humans, newborns appear to show an innate attraction to faces and face-like stimuli. Elisabetta Versace and her colleagues used an image of three black dots ( arranged in the shape of eyes anda nose or mouth to test whether this trait also occurs in Testudo tortoises, which ~ live alone and do not engage in (— parental care. They found that tortoise hatchlings showed a significant preference for the image, suggesting = that.",
+          "passage": "Among social animals that care for their young, such as chickens, macaque monkeys, and humans, newborns appear to show an innate attraction to faces and face-like stimuli. Elisabetta Versace and her colleagues used an image of three black dots (arranged in the shape of eyes and a nose or mouth to test whether this trait also occurs in Testudo tortoises, which live alone and do not engage in parental care. They found that tortoise hatchlings showed a significant preference for the image, suggesting that.",
           "choices": {
             "A": "researchers can assume that the attraction to face-like stimuli that is seen in social species is an adaptation specifically for social interaction.",
             "B": "newborns of solitary species are more likely to be attracted to face-like stimuli than adult Testudo tortoises do.",
@@ -785,7 +785,7 @@
           "id": "bbpt1_RW_27",
           "num": 27,
           "text": "The student wants to emphasize the aim of the research study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: 7] a] • The factors that affect clutch size (the number of eggs laid at one time) have been well studied in birds but not in lizards. • Ateam led by Shai Meiri of Tel Aviv University investigated which factors influence lizard clutch size. • Meiri’s team obtained clutch-size and habitat data for over 3,900 lizard species and analyzed the data with statistical models. • Larger clutch size was associated with environments in higher latitudes that have more seasonal change. • Lizards in higher-latitude environments may lay larger clutches to take advantage of shorter windows of favorable conditions",
+          "passage": "While researching a topic, a student has taken the following notes:\n• The factors that affect clutch size (the number of eggs laid at one time) have been well studied in birds but not in lizards. • Ateam led by Shai Meiri of Tel Aviv University investigated which factors influence lizard clutch size. • Meiri’s team obtained clutch-size and habitat data for over 3,900 lizard species and analyzed the data with statistical models. • Larger clutch size was associated with environments in higher latitudes that have more seasonal change. • Lizards in higher-latitude environments may lay larger clutches to take advantage of shorter windows of favorable conditions",
           "choices": {
             "A": "Researchers wanted to know which factors influence lizard egg clutch size",
             "B": "that have more seasonal change",
@@ -1395,7 +1395,7 @@
           "domain": "rw",
           "testId": "bbpt10",
           "section": "RW",
-          "tableData": "[Table data not available — this question references a data table from the original PDF. The passage context should provide enough information to answer the question.]",
+          "tableData": "[Table data not available — this question references employment data by sector from the original PDF.]",
           "choicesFixed": true
         },
         {
@@ -1618,8 +1618,8 @@
         {
           "id": "bbpt10_RW_25",
           "num": 25,
-          "text": "The student wants to explain an advantage of microprobes. Which choice most effectively uses relevant information from the notes to accomplish this goal? | @ Despite being heavy, NASA’s rovers can land successfully on the surface of Mars. | Microprobes, which weigh as little as 50 milligrams, could explore areas of Mars that are inaccessible to NASA’s heavy, wheeled rovers. • NASA currently uses its rovers on Mars, but microprobes have been proposed as an alternative.",
-          "passage": "E While researching a topic, a student has taken the following notes: • NASA uses rovers, large remote vehicles with wheels, to explore the surface of Mars. • NASA’s rovers can’t explore regions inaccessible to wheeled vehicles. • Rovers are also heavy, making them difficult to land on the planet’s surface. • Microprobes, robotic probes that weigh as little as 50 milligrams, could be deployed virtually anywhere on the surface of Mars. • Microprobes have been proposed as an alternative to rovers.",
+          "text": "The student wants to explain an advantage of microprobes. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "passage": "While researching a topic, a student has taken the following notes: • NASA uses rovers, large remote vehicles with wheels, to explore the surface of Mars. • NASA’s rovers can’t explore regions inaccessible to wheeled vehicles. • Rovers are also heavy, making them difficult to land on the planet’s surface. • Microprobes, robotic probes that weigh as little as 50 milligrams, could be deployed virtually anywhere on the surface of Mars. • Microprobes have been proposed as an alternative to rovers.",
           "choices": {
             "A": "explore areas of Mars that are inaccessible to NASA’s heavy, wheeled rovers.",
             "B": "be deployed virtually anywhere on the surface of Mars, unlike heavy rovers.",
@@ -2304,7 +2304,7 @@
           "id": "bbpt11_RW_15",
           "num": 15,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Established in 1936 by African American novelist Richard Wright, ___—_—sit would become a vital part of the creative movement known as the Chicago Black C Renaissance.",
+          "passage": "Established in 1936 by African American novelist Richard Wright, ___—_—sit would become a vital part of the creative movement known as the Chicago Black Renaissance.",
           "choices": {
             "A": "the South Side Writers Group provided a valuable forum for Chicago writers to share ideas;",
             "B": "Chicago writers in the South Side Writers Group had a valuable forum for sharing ideas;",
@@ -2773,7 +2773,7 @@
           "id": "bbpt2_RW_2",
           "num": 2,
           "text": "Which choice completes the text with the most logical and precise word or phrase?",
-          "passage": "A Nigerian American author Teju Cole’s his two passions—photography and the written word—culminates in , his 2017 book, Blind Spot, which evocatively combines his original photographs from his travels with his poetic prose.",
+          "passage": "Nigerian American author Teju Cole’s his two passions—photography and the written word—culminates in his 2017 book, Blind Spot, which evocatively combines his original photographs from his travels with his poetic prose.",
           "choices": {
             "A": "indifference to",
             "B": "enthusiasm for",
@@ -2984,8 +2984,8 @@
         {
           "id": "bbpt2_RW_14",
           "num": 14,
-          "text": "(hich choice most logically completes the text? (@) diminishing the monetary reward that corporations might derive from their agreements with Indigenous communities. limiting the research that corporations conduct on the resources of the Indigenous communities with which they have signed agreements.",
-          "passage": "Ratified by more than 90 countries, the Nagoya Protocol is an a] “ international agreement ensuring = that Indigenous communities are compensated when their me agricultural resources and knowledge of wild plants and animals are utilized by agricultural corporations. However, the protocol has shortcomings. For example, it allows corporations to insist that their agreements with communities to conduct research on the commercial uses of the communities’ resources and knowledge remain confidential. Therefore, some Indigenous advocates express concern that the protocol may have the unintended effect of",
+          "text": "Which choice most logically completes the text?",
+          "passage": "Ratified by more than 90 countries, the Nagoya Protocol is an international agreement ensuring that Indigenous communities are compensated when their agricultural resources and knowledge of wild plants and animals are utilized by agricultural corporations. However, the protocol has shortcomings. For example, it allows corporations to insist that their agreements with communities to conduct research on the commercial uses of the communities’ resources and knowledge remain confidential. Therefore, some Indigenous advocates express concern that the protocol may have the unintended effect of",
           "choices": {
             "A": "diminishing the monetary reward that corporations might derive from their agreements with Indigenous communities.",
             "B": "limiting the research that corporations conduct on the resources of the Indigenous communities with which they have signed agreements.",
@@ -3003,7 +3003,7 @@
           "id": "bbpt2_RW_15",
           "num": 15,
           "text": "Which choice most logically completes the text?",
-          "passage": "domestic sweet potato (Ipomoea batatas) descends from a wild plant native to South America. It also populates the Polynesian Islands, where evidence confirms that Native Hawaiians and other Indigenous peoples were cultivating the plant centuries before seafaring first occurred over the thousands of miles of ocean separating them from South America. To explain how the sweet potato was first introduced in Polynesia, botanist Pablo Mufioz-Rodriguez and colleagues analyzed the DNA of numerous varieties of the plant, concluding that Polynesian varieties diverged from South American ones over 100,000 years ago. Given that Polynesia was peopled only in the last three thousand years, the team concluded that",
+          "passage": "domestic sweet potato (Ipomoea batatas) descends from a wild plant native to South America. It also populates the Polynesian Islands, where evidence confirms that Native Hawaiians and other Indigenous peoples were cultivating the plant centuries before seafaring first occurred over the thousands of miles of ocean separating them from South America. To explain how the sweet potato was first introduced in Polynesia, botanist Pablo Muñoz-Rodríguez and colleagues analyzed the DNA of numerous varieties of the plant, concluding that Polynesian varieties diverged from South American ones over 100,000 years ago. Given that Polynesia was peopled only in the last three thousand years, the team concluded that",
           "choices": {
             "A": "the cultivation of the sweet potato in Polynesia likely predates its divergence from South American varieties.",
             "B": "human activity likely played no role in the introduction of the sweet potato in Polynesia.",
@@ -3110,7 +3110,7 @@
           "id": "bbpt2_RW_21",
           "num": 21,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "C4] Sociologist Alton Okinaka sits on the review board tasked with adding new sites to the Hawai‘i E Register of Historic Places, which includes Pi‘ilanihale Heiau and the ‘Opaeka‘a Road Bridge. [ Okinaka doesn’t make such _ decisions __all historical designations must be approved by a group of nine other experts from the fields of architecture, f archaeology, history, and > Hawaiian culture. [",
+          "passage": "Sociologist Alton Okinaka sits on the review board tasked with adding new sites to the Hawai‘i Register of Historic Places, which includes Pi‘ilanihale Heiau and the ‘Opaeka‘a Road Bridge. Okinaka doesn’t make such decisionsall historical designations must be approved by a group of nine other experts from the fields of architecture, archaeology, history, and Hawaiian culture.",
           "choices": {
             "A": "single-handedly, however;",
             "B": "single-handedly; however,",
@@ -3126,8 +3126,8 @@
         {
           "id": "bbpt2_RW_22",
           "num": 22,
-          "text": "Which choice completes the text so that it conforms to the conventions of Standard =nglish?",
-          "passage": "A Formed in 1967 to foster political and economic stability within the Asia- . Pacific region, the Association of , Southeast Asian Nations was originally ] made up of five members: Thailand, the Philippines, Singapore, Malaysia, and Indonesia. By the end of the 1990s, the organization ____its initial membership.",
+          "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "passage": "Formed in 1967 to foster political and economic stability within the Asia-Pacific region, the Association of Southeast Asian Nations was originally made up of five members: Thailand, the Philippines, Singapore, Malaysia, and Indonesia. By the end of the 1990s, the organization ____its initial membership.",
           "choices": {
             "A": "has doubled",
             "B": "had doubled",
@@ -4783,7 +4783,7 @@
           "id": "bbpt4_RW_20",
           "num": 20,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Bengali author Toru Dutt’s A Sheaf Gleaned in French Fields (1876), a volume of English translations of French poems, scholars’ understanding of the transnational and multilingual contexts in which Dutt lived and worked.",
+          "passage": "The Bengali author Toru Dutt’s A Sheaf Gleaned in French Fields (1876), a volume of English translations of French poems, scholars’ understanding of the transnational and multilingual contexts in which Dutt lived and worked.",
           "choices": {
             "A": "has enhanced",
             "B": "have enhanced",
@@ -4890,7 +4890,7 @@
           "id": "bbpt4_RW_26",
           "num": 26,
           "text": "The student wants to summarize the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: • In 2019, Emily Shepard and colleagues in the UK and Germany studied the effect of wind on auks’ success in landing at cliffside nesting sites. • They found as wind conditions intensified, the birds needed more attempts in order to make a successful landing. • When the wind was still, almost 100% of landing attempts were successful. • Ina strong breeze, approximately 40% of attempts were successful. • Innear-gale conditions, only around",
+          "passage": "While researching a topic, a student has taken the following notes: • In 2019, Emily Shepard and colleagues in the UK and Germany studied the effect of wind on auks’ success in landing at cliffside nesting sites. • They found as wind conditions intensified, the birds needed more attempts in order to make a successful landing. • When the wind was still, almost 100% of landing attempts were successful. • In a strong breeze, approximately 40% of attempts were successful. • In near-gale conditions, only around",
           "choices": {
             "A": "For a 2019 study, researchers from the UK and Germany collected data on auks’ landing success at cliffside nesting sites, finding that stronger winds required the birds to make more landing attempts.",
             "B": "Emily Shepard and colleagues conducted a 2019 study on auks, discovering that the birds’ landing success at cliffside nesting sites decreases as wind speeds increase.",
@@ -5459,7 +5459,7 @@
           "id": "bbpt5_RW_17",
           "num": 17,
           "text": "Which choice completes the text so that it conforms to the conventions of Standard English?",
-          "passage": "Ina painting titled “The Milkmaid” by Johannes Vermeer, the artist prominently features a bread basket, milk pitcher, and bowl. Such quotidian objects, depicted in exquisite detail by Vermeer, a painter celebrated for his naturalism, __—the daily minutiae of a seventeenth-century Dutch household.",
+          "passage": "In a painting titled “The Milkmaid” by Johannes Vermeer, the artist prominently features a bread basket, milk pitcher, and bowl. Such quotidian objects, depicted in exquisite detail by Vermeer, a painter celebrated for his naturalism, __—the daily minutiae of a seventeenth-century Dutch household.",
           "choices": {
             "A": "was revealing",
             "B": "has revealed",
@@ -6826,7 +6826,7 @@
           "id": "bbpt7_RW_10",
           "num": 10,
           "text": "Which choice most effectively uses data from the graph to complete the statement?",
-          "passage": "[See bar chart: Urban population growth vs GDP per capita growth by region, 1970-2000 and 2000-2014]\n\nIna study of urban physical expansion, Richa Mahtta et al. more than 300 cities worldwide to determine whether urb: more strongly influenced by urban population growth or b product (GDP) per capita, a measure of economic activity. I government is necessary to provide urban services and inf economic investment, Mahtta et al. propose that absent ot! GDP per capita growth to ULE would likely increase relativ population growth as governments become more efficient. possibility that",
+          "passage": "[See bar chart: Urban population growth vs GDP per capita growth by region, 1970-2000 and 2000-2014]\n\nIn a study of urban physical expansion, Richa Mahtta et al. more than 300 cities worldwide to determine whether urb: more strongly influenced by urban population growth or b product (GDP) per capita, a measure of economic activity. I government is necessary to provide urban services and inf economic investment, Mahtta et al. propose that absent ot! GDP per capita growth to ULE would likely increase relativ population growth as governments become more efficient. possibility that",
           "choices": {
             "A": "national governments of most countries in Region 2 experienced declines in efficiency in the period from 2000 to 2014, relative to the period from 1970 to 2000.",
             "B": "national governments of countries in Region 1 experienced declines in efficiency in the period from 2000 to 2014, relative to the period from 1970 to 2000.",
@@ -6980,7 +6980,7 @@
           "id": "bbpt7_RW_14",
           "num": 14,
           "text": "Which choice most logically completes the text?",
-          "passage": "EF An analysis by Alain Elayi and colleagues of coins minted in Sidon in the fifth and fourth centuries BCE reveals a change in their composition over time: while a coin from circa 450 BCE contains about 98% silver and 1% copper, a coin from 367 BCE (the end of Ba’alSillem II’s reign) contains 74.2% silver and 24.7% copper, giving it a relatively yellowish appearance that traders would have noticed. Because coins with a silver content below 80% were widely considered unsuitable for trade, Elayi et al. speculate that a crisis in confidence in the currency occurred in Sidon around 367 BCE, which was likely relieved—despite Sidon’s persistent oppressive financial obligations—as a result of Ba’alSillem II’s successor Abd’a8tart I’s decision to",
+          "passage": "An analysis by Alain Elayi and colleagues of coins minted in Sidon in the fifth and fourth centuries BCE reveals a change in their composition over time: while a coin from circa 450 BCE contains about 98% silver and 1% copper, a coin from 367 BCE (the end of Ba’alSillem II’s reign) contains 74.2% silver and 24.7% copper, giving it a relatively yellowish appearance that traders would have noticed. Because coins with a silver content below 80% were widely considered unsuitable for trade, Elayi et al. speculate that a crisis in confidence in the currency occurred in Sidon around 367 BCE, which was likely relieved—despite Sidon’s persistent oppressive financial obligations—as a result of Ba’alSillem II’s successor Abd'astart I’s decision to",
           "choices": {
             "A": "proclaim that the percentage of silver in coins suitable for trade would be raised to a threshold higher than 80%.",
             "B": "keep the amount of silver in Sidonian coins consistent with that in coins minted in 367 BCE but decrease their weight.",
@@ -7737,7 +7737,7 @@
           "id": "bbpt8_RW_9",
           "num": 9,
           "text": "Which choice best describes data from the table that support the researchers' claim?",
-          "passage": "Estimates of Tyrannosaurid Bite Force Approxim Study Year Estimation method (ne muscular and skeletal Cost et al. 2019 : 35,00 modeling Gignac and tooth-bone interaction ie 2017 8,001 Erickson analysis 2002 body-mass scaling 183,00 Bates and muscular and skeletal : 2012 ; 35,00 Falkingham modeling The largest tyrannosaurids—the family of carnivorous dinosaurs that i Tarbosaurus, Albertosaurus, and, most famously, Tyrannosaurus rex—a have had the strongest bites of any land animals in Earth’s history. Det force of extinct animals can be difficult, however, and paleontologists F Emily Rayfield have suggested that an estimate of dinosaur bite force n significantly influenced by the methodology used in generating that est",
+          "passage": "Estimates of Tyrannosaurid Bite Force\n\nStudy | Year | Estimation method | Approximate bite force (newtons)\nMeers | 2002 | body-mass scaling | 183,000\nGignac and Erickson | 2017 | tooth-bone interaction analysis | 8,000\nCost et al. | 2019 | muscular and skeletal modeling | 35,000\nBates and Falkingham | 2012 | muscular and skeletal modeling | 35,000\n\nThe largest tyrannosaurids—the family of carnivorous dinosaurs that includes Tarbosaurus, Albertosaurus, and, most famously, Tyrannosaurus rex—are thought to have had the strongest bites of any land animals in Earth's history. Determining the bite force of extinct animals can be difficult, however, and paleontologists like Emily Rayfield have suggested that an estimate of dinosaur bite force is significantly influenced by the methodology used in generating that estimate.",
           "choices": {
             "A": "The study by Meers used body-mass scaling and produced the lowest bite-force estimate in the table.",
             "B": "The studies by Cost et al. and Bates and Falkingham used the same methodology and produced identical bite-force estimates.",
@@ -7749,7 +7749,8 @@
           "domain": "rw",
           "testId": "bbpt8",
           "section": "RW",
-          "choicesFixed": true
+          "choicesFixed": true,
+          "tableData": "Estimates of Tyrannosaurid Bite Force\n\n| Study | Year | Estimation method | Approximate bite force (newtons) |\n|-------|------|-------------------|----------------------------------|\n| Meers | 2002 | body-mass scaling | 183,000 |\n| Gignac and Erickson | 2017 | tooth-bone interaction analysis | 8,000 |\n| Cost et al. | 2019 | muscular and skeletal modeling | 35,000 |\n| Bates and Falkingham | 2012 | muscular and skeletal modeling | 35,000 |"
         },
         {
           "id": "bbpt8_RW_10",

@@ -1,0 +1,8 @@
+[LOWERCASE_START] bbpt11_Math_6[text]: "iB ffe) = erbGanll gfe) —Goylhdlisllonibecls(2)-=p3)8 fo 44 (By oer ££ £4°3-=a @"
+[LOWERCASE_START] bbpt2_Math_12[text]: "y = (x — 2)(x + 4) y = 6x — 12 Which ordered pair (2, y) is the solution to the "
+[LOWERCASE_START] bbpt2_Math_38[text]: "f(x) = 6d(20z + 21) +17 Which of the following represents the x-intercept of the"
+[STRAY_LETTER] bbpt3_RW_24[passage]: "study were classified as K or M stars, with surfac"
+[LOWERCASE_START] bbpt5_Math_8[text]: "y = —3(a — 18)? +15 If the given equations are graphed in the xy-plane, at how m"
+[STRAY_DIGIT] bbpt7_RW_9[passage]: ", clock phrases, such as 7 a.m. or 2:30 p.m.— and "
+[LOWERCASE_START] bbpt8_Math_6[text]: "fa + 6y = 25 3a + 6y = 23 The solution to the given system of equations is (x, y"
+[STRAY_DIGIT] bbpt8_RW_25[passage]: "by a formula that awards 1 point per resident and "
