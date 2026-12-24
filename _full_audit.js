@@ -114,8 +114,12 @@ each((q) => {
 const BLEED_PATS = [
   /[|]?\s*[@©(]\s*[A-D0]\s*[).].*[|]\s*(ay|By|ey|Dy|Oy)/i,
   /[|]\s*(ay|By|ey|Dy|Oy)\s*[|]/i,
+  /\|\s*[@©®]\s*\)/i,
 ];
+// False positives: math questions with coordinate pairs like (0,0), (4,d)
+const BLEED_COORD_ALLOWLIST = new Set(['bbpt7_Math_10','bbpt7_Math_17','bbpt9_Math_6']);
 each((q) => {
+  if (BLEED_COORD_ALLOWLIST.has(q.id)) return;
   const t = q.text || '';
   for (const pat of BLEED_PATS)
     if (pat.test(t)) { flag(q.id, '10b_CHOICE_BLEED_IN_TEXT', `Choices leaked into question text: "...${t.slice(-100)}"`); break; }

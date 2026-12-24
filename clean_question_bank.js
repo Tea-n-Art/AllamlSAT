@@ -2,6 +2,7 @@
 // clean_question_bank.js — Master pipeline: run after EVERY question bank rebuild
 // Handles ALL known OCR/cleanup issues automatically:
 //   mojibake, ¢ bullets, garbage prefixes, SPR directions, superscripts,
+//   OCR right-column choice bleed (| @) text | and | (A) text | ay | patterns),
 //   answer validation, graph data, table data, split-choice detection, coverage report.
 // Usage: node clean_question_bank.js
 
@@ -95,9 +96,12 @@ each(q=>{
     let t=q.text;
     for(const pat of SPR_PATTERNS) t=t.replace(pat,'');
     // Strip OCR right-column bleed: choices leaked into question text
-    // Pattern: "Which choice ...? | (A) text | ay | ..." or "...? (@) text | ay"
+    // Patterns: "Which choice ...? | @) text | | text |" or "| (A) text | ay |"
+    t=t.replace(/\s*\|\s*[@©®(]\s*[A-D0]\s*[).]\s*[^|]{0,80}\|.*$/s,'');
+    t=t.replace(/\s*[@©®]\s*\)\s*[^|]{3,}\|.*$/s,'');
     t=t.replace(/\s*[|]?\s*[@©(]\s*[A-D0]\s*[).]\s*[^?]*\|\s*(ay|By|ey|Dy|Oy).*$/s,'');
     t=t.replace(/\s*[|]\s*[@©(]\s*[A-D]\s*[).].*$/s,'');
+    t=t.replace(/\s*\|\s*$/, ''); // strip trailing pipe left after bleed removal
     t=t.replace(/\s+/g,' ').trim();
     if(t.length>20) q.text=t;
   }
