@@ -111,6 +111,12 @@ each(q=>{
       .replace(/\nIna\s+(?=[A-Z])/, '\nIn a ')
       // Fix "Innear" → "In near" (OCR merges "In near")
       .replace(/•\s*Innear-gale/, '• In near-gale')
+      // Ensure "...that" / "...to" / "...when he" / "...writing" blank endings have ____ marker
+      .replace(/([a-z])\s*$/, (m, c) => {
+        // Only add ____ if passage ends with a known blank-trigger word
+        const blankTriggers = /\b(that|to|since|writing|when he|when she|around|and)\s*$/;
+        return blankTriggers.test(q.passage) ? c + ' ____.' : c;
+      })
       .trim();
   }
   // Strip SPR directions and garbage from question text

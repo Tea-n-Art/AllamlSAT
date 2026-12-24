@@ -431,7 +431,7 @@
           "id": "bbpt1_RW_10",
           "num": 10,
           "text": "Which choice most effectively uses data from the graph to complete the statement?",
-          "passage": "[See graph: Manganese-to-calcium ratio over time for Alboran Sea and Mauritanian coast]\n\nThe population of the coral Lophelia pertusa declined significantly ar in the Alboran Sea and around 11,000 years ago near the Mauritania of manganese to calcium, which inversely correlates with ocean oxy; marine scientist Rodrigo da Costa Portilho-Ramos and colleagues eva oxygenation played a role in the declines of L. pertusa. The research oxygenation may have been important in the Alboran Sea but not ne coast, since",
+          "passage": "[See graph: Manganese-to-calcium ratio over time for Alboran Sea and Mauritanian coast]\n\nThe population of the coral Lophelia pertusa declined significantly around 14,000 years ago in the Alboran Sea and around 11,000 years ago near the Mauritanian coast. Using measurements of manganese to calcium, which inversely correlates with ocean oxygenation, marine scientist Rodrigo da Costa Portilho-Ramos and colleagues evaluated whether declining oxygenation played a role in the declines of L. pertusa. The researchers found that oxygenation may have been important in the Alboran Sea but not near the Mauritanian coast, since ____.",
           "choices": {
             "A": "a substantial decrease in oxygenation in the Alboran Sea",
             "B": "a substantial increase in oxygenation in the Alboran Sea",
@@ -785,7 +785,7 @@
           "id": "bbpt1_RW_27",
           "num": 27,
           "text": "The student wants to emphasize the aim of the research study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes:\n• The factors that affect clutch size (the number of eggs laid at one time) have been well studied in birds but not in lizards. • Ateam led by Shai Meiri of Tel Aviv University investigated which factors influence lizard clutch size. • Meiri’s team obtained clutch-size and habitat data for over 3,900 lizard species and analyzed the data with statistical models. • Larger clutch size was associated with environments in higher latitudes that have more seasonal change. • Lizards in higher-latitude environments may lay larger clutches to take advantage of shorter windows of favorable conditions",
+          "passage": "While researching a topic, a student has taken the following notes:\n• The factors that affect clutch size (the number of eggs laid at one time) have been well studied in birds but not in lizards.\n• A team led by Shai Meiri of Tel Aviv University investigated which factors influence lizard clutch size.\n• Meiri's team obtained clutch-size and habitat data for over 3,900 lizard species and analyzed the data with statistical models.\n• Larger clutch size was associated with environments in higher latitudes that have more seasonal change.\n• Lizards in higher-latitude environments may lay larger clutches to take advantage of shorter windows of favorable conditions.",
           "choices": {
             "A": "Researchers wanted to know which factors influence lizard egg clutch size",
             "B": "that have more seasonal change",
@@ -1383,7 +1383,7 @@
           "id": "bbpt10_RW_12",
           "num": 12,
           "text": "Which choice most effectively uses data from the table to complete the statement?",
-          "passage": "Employment by Sector in France and the United employment) Services Agriculture Manufacturing in Agric Year in France in France France in Rows in table may not add up to 100 due to rounding. Over the past two hundred years, the percentage of the agricultural sector has declined in both France and the the service sector (which includes jobs in retail, consult However, this transition happened at very different rat seen most clearly by comparing the employment by sec",
+          "passage": "[See table: Employment by Sector in France and the United States (% of total employment) — Agriculture, Manufacturing, Services — for years 1800, 1900, 1950, 2012]\n\nOver the past two hundred years, the percentage of workers employed in the agricultural sector has declined in both France and the United States, while the percentage employed in the service sector (which includes jobs in retail, consulting, and other non-manufacturing industries) has grown. However, this transition happened at very different rates in the two countries. This can be seen most clearly by comparing the employment by sector in ____.",
           "choices": {
             "A": "1900 with the employment by sector in 2012.",
             "B": "1800 with the employment by sector in 1900.",
@@ -2250,7 +2250,7 @@
           "id": "bbpt11_RW_12",
           "num": 12,
           "text": "Which choice most effectively uses data from the table to complete the example?",
-          "passage": "Properties of TRAPPIST-1 Exoplanets Compared to Earth’s Properties Planet Orbital period (days) Planet radius (Earth ra TRAPPIST-1 is a planetary system with a central red dwarf sta1 several Earth-sized exoplanets. Each planet in this system is so close in orbit to the star that the gravitational forces acting between the planet and the star cause the planet’s rotational period around its axis and orbital period around the star to be equal. For example, the orbital period of TRAPPIST-1e is",
+          "passage": "[See table: Properties of TRAPPIST-1 Exoplanets Compared to Earth's Properties — includes orbital period (days) and planet radius (Earth radii) for each planet]\n\nTRAPPIST-1 is a planetary system with a central red dwarf star orbited by several Earth-sized exoplanets. Each planet in this system is so close in orbit to the star that the gravitational forces acting between the planet and the star cause the planet's rotational period around its axis and orbital period around the star to be equal. For example, the orbital period of TRAPPIST-1e is ____.",
           "choices": {
             "A": "1.51 days, which is the shortest rotational period of any of the TRAPPIST planets.",
             "B": "9.21 days, which is the same as the rotational period of TRAPPIST-1f.",
@@ -2286,7 +2286,7 @@
           "id": "bbpt11_RW_14",
           "num": 14,
           "text": "Which choice most logically completes the text?",
-          "passage": "The ratio of methane to other atmospheric constituents—represented by a measure called the methane mole fraction—influences a variety of meteorological phenomena, notably precipitation and humidity. For Titan, Saturn’s largest moon, the observational data that exist are too sparse and discrepant to fully constrain the range of the methane mole fraction at various atmospheric levels. Juan Lora and colleagues point out that outputs of the IPSL atmospheric model of Titan, which track closely to observations in some respects, reflect how the model’s developers responded to this challenge: by prescribing a uniform methane mole fraction for the lowest level of the atmosphere. It is therefore important to note that",
+          "passage": "The ratio of methane to other atmospheric constituents—represented by a measure called the methane mole fraction—influences a variety of meteorological phenomena, notably precipitation and humidity. For Titan, Saturn’s largest moon, the observational data that exist are too sparse and discrepant to fully constrain the range of the methane mole fraction at various atmospheric levels. Juan Lora and colleagues point out that outputs of the IPSL atmospheric model of Titan, which track closely to observations in some respects, reflect how the model’s developers responded to this challenge: by prescribing a uniform methane mole fraction for the lowest level of the atmosphere. It is therefore important to note that ____.",
           "choices": {
             "A": "even though the model’s outputs sometimes agree with observational data, the model’s accuracy is limited by the uniform methane mole fraction used in the model.",
             "B": "the model’s apparent accuracy may be an artifact of the uniform methane mole fraction used in the model.",
@@ -2967,7 +2967,7 @@
           "id": "bbpt2_RW_13",
           "num": 13,
           "text": "Which choice most logically completes the text?",
-          "passage": "Ancestral Puebloans, the civilization from which present-day Pueblo tribes descended, emerged as early as 1500 B.C.E. in an area of what is now the southwestern United States and dispersed suddenly in the late 1200s C.E., abandoning established villages with systems for farming crops and turkeys. Recent analysis comparing turkey remains at Mesa Verde, one such village in southern Colorado, to samples from modern turkey populations in the Rio Grande Valley of north central New Mexico determined that the latter birds descended in part from turkeys cultivated at Mesa Verde, with shared genetic markers appearing only after 1280. Thus, researchers concluded that",
+          "passage": "Ancestral Puebloans, the civilization from which present-day Pueblo tribes descended, emerged as early as 1500 B.C.E. in an area of what is now the southwestern United States and dispersed suddenly in the late 1200s C.E., abandoning established villages with systems for farming crops and turkeys. Recent analysis comparing turkey remains at Mesa Verde, one such village in southern Colorado, to samples from modern turkey populations in the Rio Grande Valley of north central New Mexico determined that the latter birds descended in part from turkeys cultivated at Mesa Verde, with shared genetic markers appearing only after 1280. Thus, researchers concluded that ____.",
           "choices": {
             "A": "conditions of the terrains in the Rio Grande Valley and Mesa Verde had greater similarities in the past than they do today.",
             "B": "Indigenous peoples migrated from Mesa Verde to the Rio Grande Valley and carried farming practices with them.",
@@ -2985,7 +2985,7 @@
           "id": "bbpt2_RW_14",
           "num": 14,
           "text": "Which choice most logically completes the text?",
-          "passage": "Ratified by more than 90 countries, the Nagoya Protocol is an international agreement ensuring that Indigenous communities are compensated when their agricultural resources and knowledge of wild plants and animals are utilized by agricultural corporations. However, the protocol has shortcomings. For example, it allows corporations to insist that their agreements with communities to conduct research on the commercial uses of the communities’ resources and knowledge remain confidential. Therefore, some Indigenous advocates express concern that the protocol may have the unintended effect of",
+          "passage": "Ratified by more than 90 countries, the Nagoya Protocol is an international agreement ensuring that Indigenous communities are compensated when their agricultural resources and knowledge of wild plants and animals are utilized by agricultural corporations. However, the protocol has shortcomings. For example, it allows corporations to insist that their agreements with communities to conduct research on the commercial uses of the communities’ resources and knowledge remain confidential. Therefore, some Indigenous advocates express concern that the protocol may have the unintended effect of ____.",
           "choices": {
             "A": "diminishing the monetary reward that corporations might derive from their agreements with Indigenous communities.",
             "B": "limiting the research that corporations conduct on the resources of the Indigenous communities with which they have signed agreements.",
@@ -3003,7 +3003,7 @@
           "id": "bbpt2_RW_15",
           "num": 15,
           "text": "Which choice most logically completes the text?",
-          "passage": "domestic sweet potato (Ipomoea batatas) descends from a wild plant native to South America. It also populates the Polynesian Islands, where evidence confirms that Native Hawaiians and other Indigenous peoples were cultivating the plant centuries before seafaring first occurred over the thousands of miles of ocean separating them from South America. To explain how the sweet potato was first introduced in Polynesia, botanist Pablo Muñoz-Rodríguez and colleagues analyzed the DNA of numerous varieties of the plant, concluding that Polynesian varieties diverged from South American ones over 100,000 years ago. Given that Polynesia was peopled only in the last three thousand years, the team concluded that",
+          "passage": "domestic sweet potato (Ipomoea batatas) descends from a wild plant native to South America. It also populates the Polynesian Islands, where evidence confirms that Native Hawaiians and other Indigenous peoples were cultivating the plant centuries before seafaring first occurred over the thousands of miles of ocean separating them from South America. To explain how the sweet potato was first introduced in Polynesia, botanist Pablo Muñoz-Rodríguez and colleagues analyzed the DNA of numerous varieties of the plant, concluding that Polynesian varieties diverged from South American ones over 100,000 years ago. Given that Polynesia was peopled only in the last three thousand years, the team concluded that ____.",
           "choices": {
             "A": "the cultivation of the sweet potato in Polynesia likely predates its divergence from South American varieties.",
             "B": "human activity likely played no role in the introduction of the sweet potato in Polynesia.",
@@ -3778,7 +3778,7 @@
           "id": "bbpt3_RW_14",
           "num": 14,
           "text": "Which choice most effectively uses a quotation from King Lear to illustrate the claim?",
-          "passage": "King Lear is a circa 1606 play by William Shakespeare. In the play, the character of King Lear attempts to test his three daughters’ devotion to him. He later expresses regret for his actions, as is evident when he",
+          "passage": "King Lear is a circa 1606 play by William Shakespeare. In the play, the character of King Lear attempts to test his three daughters' devotion to him. He later expresses regret for his actions, as is evident when he ____.",
           "choices": {
             "A": "says of himself, “I am a man/ more sinned against than sinning.”",
             "B": "says to himself while striking his head, “Beat at this gate that let thy folly in /",
@@ -3865,7 +3865,7 @@
           "id": "bbpt3_RW_16",
           "num": 16,
           "text": "Which choice most logically completes the text?",
-          "passage": "A team of biologists led by Jae-Hoon Jung, Antonio D. Barbosa, and Stephanie Hutin investigated the mechanism that allows Arabidopsis thaliana (thale cress) plants to accelerate flowering at high temperatures. They replaced the protein ELF3 in the plants with a similar protein found in another species (stiff brome) that, unlike A. thaliana, displays no acceleration in flowering with increased temperature. A comparison of unmodified A. thaliana plants with the altered plants showed no difference in flowering at 22° Celsius, but at 27° Celsius, the unmodified plants exhibited accelerated flowering while the altered ones did not, which suggests that",
+          "passage": "A team of biologists led by Jae-Hoon Jung, Antonio D. Barbosa, and Stephanie Hutin investigated the mechanism that allows Arabidopsis thaliana (thale cress) plants to accelerate flowering at high temperatures. They replaced the protein ELF3 in the plants with a similar protein found in another species (stiff brome) that, unlike A. thaliana, displays no acceleration in flowering with increased temperature. A comparison of unmodified A. thaliana plants with the altered plants showed no difference in flowering at 22° Celsius, but at 27° Celsius, the unmodified plants exhibited accelerated flowering while the altered ones did not, which suggests that ____.",
           "choices": {
             "A": "temperature-sensitive accelerated flowering is unique to A. thaliana.",
             "B": "ELF3 enables A. thaliana to respond to increased temperatures.",
@@ -3883,7 +3883,7 @@
           "id": "bbpt3_RW_17",
           "num": 17,
           "text": "Which choice most logically completes the text?",
-          "passage": "Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that",
+          "passage": "Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that ____.",
           "choices": {
             "A": "the explanation that some economists have offered for US firms’ increasing adoption of automation is incomplete",
             "B": "the productivity gains from automation are often overstated by US firms",
@@ -4575,7 +4575,7 @@
           "id": "bbpt4_RW_10",
           "num": 10,
           "text": "Which choice most effectively uses data from the graph to complete the text?",
-          "passage": "[See bar chart: US States with the Greatest Number of Organic Farms, 2016 — shows California ~2,700, Wisconsin/Iowa ~1,300, Pennsylvania ~1,250, New York ~750, Washington ~700]\n\nOrganic farming is a method of growing food that tries to reduce environmental harm by using natural forms of pest control and avoiding fertilizers made with synthetic materials. Organic farms are still a small fraction of the total farms in the United States, but they have been becoming more popular. According to the US Department of Agriculture, in 2016 California had between 2,600 and 2,800 organic farms and",
+          "passage": "[See bar chart: US States with the Greatest Number of Organic Farms, 2016]\n\nOrganic farming is a method of growing food that tries to reduce environmental harm by using natural forms of pest control and avoiding fertilizers made with synthetic materials. Organic farms are still a small fraction of the total farms in the United States, but they have been becoming more popular. According to the US Department of Agriculture, in 2016 California had between 2,600 and 2,800 organic farms and ____.",
           "choices": {
             "A": "Washington had between 600 and 800 organic farms.",
             "B": "New York had fewer than 800 organic farms.",
@@ -4711,7 +4711,7 @@
           "id": "bbpt4_RW_16",
           "num": 16,
           "text": "Which choice most logically completes the text?",
-          "passage": "Compiled in the late 1500s largely through the efforts of Indigenous scribes, Cantares Mexicanos is the j most important collection of poetry in Classical Nahuatl, the principal language of the Aztec Empire. The poems portray Aztec society before the occupation of the empire by the army of Spain, and marginal notes in Cantares Mexicanos indicate that much of the collection’s content predates the initial invasion. Nonetheless, some of the poems contain inarguable references to beliefs and customs common in Spain during this era. Thus, some scholars have concluded that",
+          "passage": "Compiled in the late 1500s largely through the efforts of Indigenous scribes, Cantares Mexicanos is the j most important collection of poetry in Classical Nahuatl, the principal language of the Aztec Empire. The poems portray Aztec society before the occupation of the empire by the army of Spain, and marginal notes in Cantares Mexicanos indicate that much of the collection’s content predates the initial invasion. Nonetheless, some of the poems contain inarguable references to beliefs and customs common in Spain during this era. Thus, some scholars have concluded that ____.",
           "choices": {
             "A": "while its content largely predates the invasion, Cantares Mexicanos also contains additions made after the invasion.",
             "B": "the poets of the Aztec Empire had limited knowledge of the Spanish language.",
@@ -4890,7 +4890,7 @@
           "id": "bbpt4_RW_26",
           "num": 26,
           "text": "The student wants to summarize the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
-          "passage": "While researching a topic, a student has taken the following notes: • In 2019, Emily Shepard and colleagues in the UK and Germany studied the effect of wind on auks’ success in landing at cliffside nesting sites. • They found as wind conditions intensified, the birds needed more attempts in order to make a successful landing. • When the wind was still, almost 100% of landing attempts were successful. • In a strong breeze, approximately 40% of attempts were successful. • In near-gale conditions, only around",
+          "passage": "While researching a topic, a student has taken the following notes:\n• In 2019, Emily Shepard and colleagues in the UK and Germany studied the effect of wind on auks' success in landing at cliffside nesting sites.\n• They found as wind conditions intensified, the birds needed more attempts in order to make a successful landing.\n• When the wind was still, almost 100% of landing attempts were successful.\n• In a strong breeze, approximately 40% of attempts were successful.\n• In near-gale conditions, only around 10% of attempts were successful.",
           "choices": {
             "A": "For a 2019 study, researchers from the UK and Germany collected data on auks’ landing success at cliffside nesting sites, finding that stronger winds required the birds to make more landing attempts.",
             "B": "Emily Shepard and colleagues conducted a 2019 study on auks, discovering that the birds’ landing success at cliffside nesting sites decreases as wind speeds increase.",
@@ -5188,7 +5188,7 @@
           "id": "bbpt5_RW_8",
           "num": 8,
           "text": "How would the author of Text 2 most likely respond to the claim in the underlined sentence of Text 1?",
-          "passage": "Text 1 Efforts to automate classification of paintings into differe1 artistic styles have had little success, and we have probab reached the technological limit of this work. Furthermore not obvious that this is even a useful endeavor—as severa critics have argued, differences between artistic styles are inherently subjective and often not the best way to under. relationships between works. Text 2 Baroque painting utilized a very similar color palette as Renaissance painting did to depict largely the same subjec that Renaissance painting depicted. Automated artistic sty classifiers often struggle to draw distinctions between the two styles, but Ravneet Singh Arora and Ahmed Elgamma were able to achieve a high degree of accuracy in Baroque/Renaissance comparisons by running one classification model atop another, an approach that demonstrates how much innovation is possible in this rea",
+          "passage": "Text 1\nEfforts to automate classification of paintings into different artistic styles have had little success, and we have probably reached the technological limit of this work. Furthermore, it is not obvious that this is even a useful endeavor—as several critics have argued, differences between artistic styles are inherently subjective and often not the best way to understand relationships between works.\n\nText 2\nBaroque painting utilized a very similar color palette as Renaissance painting did to depict largely the same subjects that Renaissance painting depicted. Automated artistic style classifiers often struggle to draw distinctions between the two styles, but Ravneet Singh Arora and Ahmed Elgammal were able to achieve a high degree of accuracy in Baroque/Renaissance comparisons by running one classification model atop another, an approach that demonstrates how much innovation is possible in this realm.",
           "choices": {
             "A": "By emphasizing that there are still advances being made in more automated artistic style classification",
             "B": "By criticizing previous research into automated artistic style classification systems for focusing on a narrow group of styles",
@@ -5224,7 +5224,7 @@
           "id": "bbpt5_RW_10",
           "num": 10,
           "text": "Which choice most effectively uses data from the table to complete the statement?",
-          "passage": "Mean Ratings for Patients after 21 Day Mean rating for participants Meg Measure aware of taking a placebo Symptom severit reduction uality of life improvement To test whether a medication is effective, scientists compare out it and patients taking a placebo (a medically inactive substance) told they’re receiving a placebo, but a research team conducted might be a medical benefit to telling them. The team used variot participants, with higher ratings indicating greater well-being it to the mean ratings after 21 days for participants in the control for participants who were aware of taking a placebo",
+          "passage": "[See table: Mean Ratings for Patients after 21 Days — measures include symptom severity reduction and quality of life improvement, comparing participants aware of taking a placebo vs. control group]\n\nTo test whether a medication is effective, scientists compare outcomes for patients taking it and patients taking a placebo (a medically inactive substance). Typically, patients are not told they're receiving a placebo, but a research team conducted a study to determine whether there might be a medical benefit to telling them. The team used various measures to assess participants, with higher ratings indicating greater well-being. Comparing the mean ratings after 21 days for participants in the control group to those for participants who were aware of taking a placebo, the researchers found that the ratings for the control group ____.",
           "choices": {
             "A": "ranged from 5.0 to 9.2, indicating that well-being varied widely from participant to participant despite the absence of an active treatment.",
             "B": "were lower across all measured categories, demonstrating that the control group experienced consistently poorer outcomes than the treatment group.",
@@ -5319,7 +5319,7 @@
           "id": "bbpt5_RW_12",
           "num": 12,
           "text": "Which choice most effectively uses data from the graph to complete the text?",
-          "passage": "[See bar graph: Number of Lizard Species by Percent of Maximal Speed Used When Pursuing Prey or Escaping Predation]\n\nPercent of maximal sp« Gescaping Mi pursuit It may seem that the optimal strategy for an animal pursuing to move at maximal speed, but the energy expense of exploit disfavor such a strategy even in escape contexts, as evidence",
+          "passage": "[See bar graph: Number of Lizard Species by Percent of Maximal Speed Used When Pursuing Prey or Escaping Predation]\n\nIt may seem that the optimal strategy for an animal pursuing prey or escaping a predator would be to move at maximal speed, but the energy expense of exploiting maximal speed may disfavor such a strategy even in escape contexts, as evidenced by the data shown in the graph.",
           "choices": {
             "A": "most lizard species use about the same percentage of their maximal speed when escaping predation as they do when pursuing prey.",
             "B": "lizard species that use a higher percentage of their maximal speed when pursuing prey also use a higher percentage when escaping predation.",
@@ -5388,7 +5388,7 @@
           "id": "bbpt5_RW_13",
           "num": 13,
           "text": "Which quotation from “Poetry” most effectively illustrates the claim?",
-          "passage": "“Poetry” is a 1919 poem by Marianne Moore. The poem highlights an ambivalence toward poetry as the speaker acknowledges its merits while also expressing a sense of displeasure, writing",
+          "passage": "\"Poetry\" is a 1919 poem by Marianne Moore. The poem highlights an ambivalence toward poetry as the speaker acknowledges its merits while also expressing a sense of displeasure, writing ____.",
           "choices": {
             "A": "“nor is it valid / to discriminate against ‘business documents and / school-books’; all these phenomena are important.”",
             "B": "“poets, the result is not / poetry”",
@@ -5423,7 +5423,7 @@
           "id": "bbpt5_RW_15",
           "num": 15,
           "text": "Which choice most logically completes the text?",
-          "passage": "Some ethicists hold that the moral goodness of an individual’s actions depends solely on whether the actions themselves are good, irrespective of the context in which they are carried out. Philosopher L. Sebastian Purcell has shown that surviving works of Aztec (Nahua) philosophy express a very different view. Purcell reveals that these works posit an ethical system in which an individual’s actions are judged in light of how well they accord with the individual’s role in society and how well they contribute to the community. To the extent that these works are representative of Aztec thought, Purcell’s analysis suggests that",
+          "passage": "Some ethicists hold that the moral goodness of an individual’s actions depends solely on whether the actions themselves are good, irrespective of the context in which they are carried out. Philosopher L. Sebastian Purcell has shown that surviving works of Aztec (Nahua) philosophy express a very different view. Purcell reveals that these works posit an ethical system in which an individual’s actions are judged in light of how well they accord with the individual’s role in society and how well they contribute to the community. To the extent that these works are representative of Aztec thought, Purcell’s analysis suggests that ____.",
           "choices": {
             "A": "the Aztecs would have disputed the idea that the morality of an individual’s actions can be assessed independent of the individual’s social circumstances.",
             "B": "the Aztecs would have argued that moral goodness is determined by the individual’s adherence to universal principles regardless of social context.",
@@ -6036,7 +6036,7 @@
           "id": "bbpt6_RW_14",
           "num": 14,
           "text": "Which choice most logically completes the text?",
-          "passage": "Ina 2013 study, Agness Gidna, José Yravedra, and Manuel Dominguez-Rodrigo compared the feeding behaviors of wild lions in Tanzania’s Tarangire National Park with those of captive lions in Spain’s Cabarceno Reserve. The researchers noted that previous studies focused on other carnivores have shown that providing animals with food at regular intervals, as is common in captive settings, may inadvertently facilitate the development of novel stereotypic (i.e., purposelessly repetitive) behaviors by reducing the need for a high degree of cognitive engagement with the environment; the researchers were therefore not altogether surprised to find that",
+          "passage": "Ina 2013 study, Agness Gidna, José Yravedra, and Manuel Dominguez-Rodrigo compared the feeding behaviors of wild lions in Tanzania’s Tarangire National Park with those of captive lions in Spain’s Cabarceno Reserve. The researchers noted that previous studies focused on other carnivores have shown that providing animals with food at regular intervals, as is common in captive settings, may inadvertently facilitate the development of novel stereotypic (i.e., purposelessly repetitive) behaviors by reducing the need for a high degree of cognitive engagement with the environment; the researchers were therefore not altogether surprised to find that ____.",
           "choices": {
             "A": "bones from carcasses provided to captive lions showed signs of extensive levels of aggression.",
             "B": "hunted by wild lions did not.",
@@ -6826,7 +6826,7 @@
           "id": "bbpt7_RW_10",
           "num": 10,
           "text": "Which choice most effectively uses data from the graph to complete the statement?",
-          "passage": "[See bar chart: Urban population growth vs GDP per capita growth by region, 1970-2000 and 2000-2014]\n\nIn a study of urban physical expansion, Richa Mahtta et al. more than 300 cities worldwide to determine whether urb: more strongly influenced by urban population growth or b product (GDP) per capita, a measure of economic activity. I government is necessary to provide urban services and inf economic investment, Mahtta et al. propose that absent ot! GDP per capita growth to ULE would likely increase relativ population growth as governments become more efficient. possibility that",
+          "passage": "[See bar chart: Urban population growth vs GDP per capita growth by region, 1970–2000 and 2000–2014]\n\nIn a study of urban physical expansion, Richa Mahtta et al. analyzed more than 300 cities worldwide to determine whether urban land expansion (ULE) was more strongly influenced by urban population growth or by gross domestic product (GDP) per capita, a measure of economic activity. Because government investment is necessary to provide urban services and infrastructure, which in turn attracts economic investment, Mahtta et al. propose that absent other factors, the contribution of GDP per capita growth to ULE would likely increase relative to the contribution of urban population growth as governments become more efficient. The data in the graph support the possibility that ____.",
           "choices": {
             "A": "national governments of most countries in Region 2 experienced declines in efficiency in the period from 2000 to 2014, relative to the period from 1970 to 2000.",
             "B": "national governments of countries in Region 1 experienced declines in efficiency in the period from 2000 to 2014, relative to the period from 1970 to 2000.",
@@ -6878,7 +6878,7 @@
           "id": "bbpt7_RW_11",
           "num": 11,
           "text": "Which choice best describes data from the graph that support the student’s assertion?",
-          "passage": "[See bar chart: Chinese import types 2000-2006]\n\nA student is researching the Chinese government’s 1992 s] emphasizes trade liberalization. One means of trade liber from ordinary imports into an emphasis on processing im processing with assembly (in which a firm obtains raw mi partner without payment and sells the final goods to that and processing with inputs (in which a firm expends capi trading partner, processes them into final goods, and sells partner it chooses). The student asserts that while initial e shaped by Chinese firms’ limited capital, this situation res",
+          "passage": "[See bar chart: Chinese import types 2000–2006, showing ordinary imports, processing with assembly, and processing with inputs]\n\nA student is researching the Chinese government's 1992 shift to a policy that emphasizes trade liberalization. One means of trade liberalization was a shift from ordinary imports into an emphasis on processing imports—specifically processing with assembly (in which a firm obtains raw materials from a trading partner without payment and sells the final goods to that partner) and processing with inputs (in which a firm expends capital to purchase raw materials from a trading partner, processes them into final goods, and sells them to whichever trading partner it chooses). The student asserts that while initial emphasis on processing with assembly was shaped by Chinese firms' limited capital, this situation reversed over time as firms accumulated capital.",
           "choices": {
             "A": "From 2000 to 2006, neither processing imports with inputs nor processing imports with assembly were greater than ordinary imports.",
             "B": "From 2000 to 2006, processing imports with inputs grew more rapidly than processing imports with assembly.",
@@ -6945,7 +6945,7 @@
           "id": "bbpt7_RW_12",
           "num": 12,
           "text": "Which choice most logically completes the text?",
-          "passage": "The Uto-Aztecan language family is divided into a northern branch, which includes the Shoshone language of present-day Idaho and Utah, and a southern one, whose best-known representative is Nahuatl, the language of the Aztec Empire in Mexico. Lexical similarities across the family, including of botanical terms, confirm descent from a single language spoken millennia ago, and the family’s geographical distribution suggests an origin in what is now the US Southwest. However, vocabulary pertaining to maize isn’t shared between northern and southern branches, despite the crop’s universal cultivation among Uto-Aztecan tribes. Given archaeological evidence that maize originated in Mexico and diffused northward into what became the US Southwest, some linguists reason that",
+          "passage": "The Uto-Aztecan language family is divided into a northern branch, which includes the Shoshone language of present-day Idaho and Utah, and a southern one, whose best-known representative is Nahuatl, the language of the Aztec Empire in Mexico. Lexical similarities across the family, including of botanical terms, confirm descent from a single language spoken millennia ago, and the family’s geographical distribution suggests an origin in what is now the US Southwest. However, vocabulary pertaining to maize isn’t shared between northern and southern branches, despite the crop’s universal cultivation among Uto-Aztecan tribes. Given archaeological evidence that maize originated in Mexico and diffused northward into what became the US Southwest, some linguists reason that ____.",
           "choices": {
             "A": "northern Uto-Aztecan tribes likely obtained the crop directly from a southern group after the branches had already diverged.",
             "B": "southern Uto-Aztecan tribes likely acquired maize at roughly the same time as northern Uto-Aztecan tribes.",
@@ -6963,7 +6963,7 @@
           "id": "bbpt7_RW_13",
           "num": 13,
           "text": "Which choice most logically completes the text?",
-          "passage": "For its 1974 work Instant Mural, the Chicano art collective Asco taped members Patssi Valdez and Humberto Sandoval to an outdoor wall in East Los Angeles. The work is manifestly a commentary on constraint, but many critics focus on Valdez and the social constraints women faced at the time, which is understandable but leaves the presence of Valdez’s male collaborator Sandoval unexplained. We should instead consider that in 1974, the art establishment’s recognition of Chicano artists was (and had long been) restricted to sociohistorical muralists, leaving nonmuralist Chicano artists—like Asco’s members—struggling to even exhibit their work; attending to this context opens an interpretation that accounts for all the evidence, allowing us to conclude that",
+          "passage": "For its 1974 work Instant Mural, the Chicano art collective Asco taped members Patssi Valdez and Humberto Sandoval to an outdoor wall in East Los Angeles. The work is manifestly a commentary on constraint, but many critics focus on Valdez and the social constraints women faced at the time, which is understandable but leaves the presence of Valdez’s male collaborator Sandoval unexplained. We should instead consider that in 1974, the art establishment’s recognition of Chicano artists was (and had long been) restricted to sociohistorical muralists, leaving nonmuralist Chicano artists—like Asco’s members—struggling to even exhibit their work; attending to this context opens an interpretation that accounts for all the evidence, allowing us to conclude that ____.",
           "choices": {
             "A": "while Valdez’s presence in Instant Mural represents the social constraints placed on women, Sandoval's role has often been overlooked despite its thematic significance.",
             "B": "whereas Sandoval’s role is frequently interpreted as a critique of the limited opportunities available to Chicano men.",
@@ -6980,7 +6980,7 @@
           "id": "bbpt7_RW_14",
           "num": 14,
           "text": "Which choice most logically completes the text?",
-          "passage": "An analysis by Alain Elayi and colleagues of coins minted in Sidon in the fifth and fourth centuries BCE reveals a change in their composition over time: while a coin from circa 450 BCE contains about 98% silver and 1% copper, a coin from 367 BCE (the end of Ba’alSillem II’s reign) contains 74.2% silver and 24.7% copper, giving it a relatively yellowish appearance that traders would have noticed. Because coins with a silver content below 80% were widely considered unsuitable for trade, Elayi et al. speculate that a crisis in confidence in the currency occurred in Sidon around 367 BCE, which was likely relieved—despite Sidon’s persistent oppressive financial obligations—as a result of Ba’alSillem II’s successor Abd'astart I’s decision to",
+          "passage": "An analysis by Alain Elayi and colleagues of coins minted in Sidon in the fifth and fourth centuries BCE reveals a change in their composition over time: while a coin from circa 450 BCE contains about 98% silver and 1% copper, a coin from 367 BCE (the end of Ba’alSillem II’s reign) contains 74.2% silver and 24.7% copper, giving it a relatively yellowish appearance that traders would have noticed. Because coins with a silver content below 80% were widely considered unsuitable for trade, Elayi et al. speculate that a crisis in confidence in the currency occurred in Sidon around 367 BCE, which was likely relieved—despite Sidon’s persistent oppressive financial obligations—as a result of Ba’alSillem II’s successor Abd'astart I’s decision to ____.",
           "choices": {
             "A": "proclaim that the percentage of silver in coins suitable for trade would be raised to a threshold higher than 80%.",
             "B": "keep the amount of silver in Sidonian coins consistent with that in coins minted in 367 BCE but decrease their weight.",
@@ -7811,7 +7811,7 @@
           "id": "bbpt8_RW_13",
           "num": 13,
           "text": "Which choice most logically completes the text?",
-          "passage": "Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that",
+          "passage": "Some economists have attributed the increasing adoption of automation technology by firms in the United States in part to the productivity gains firms can achieve by automating tasks previously requiring paid labor. Daron Acemoglu et al. recently complicated this account by showing not only that automation’s productivity gains are often unremarkable, but that there is a disparity in the US tax code between automation technology and the labor it is nominally equivalent to: the tax code classifies automation-related technology as a depreciating asset, meaning that capital expenditures on that technology can reduce a firm’s tax burden relative to its tax burden if equivalent expenditures were labor costs. Together, these findings suggest that ____.",
           "choices": {
             "A": "the explanation that some economists have offered for US firms’ increasing adoption of automation",
             "B": "the productivity gains that US firms have realized from their recent investments in automation",
@@ -7829,7 +7829,7 @@
           "id": "bbpt8_RW_14",
           "num": 14,
           "text": "Which choice most logically completes the text?",
-          "passage": "The morphological novelty of echinoderms— marine invertebrates with radial symmetry, usually starlike, around a central point— impedes comparisons with most other animals, in which bilateral symmetry on an anterior- posterior (head to tail) axis through a trunk is typical. Particularly puzzling are sea stars, thought to have evolved a headless layout from a known bilateral origin. Applying genomic knowledge of Saccoglossus kowalevskii acorn worms (close relatives of sea stars, and thus expected to have similar markers for corresponding anatomical regions) to the body patterning genes of Patiria miniata sea stars, Laurent Formery et al. observed activity only in anterior genes across P. miniata’s entire body and some posterior genes limited to the edges, suggesting that",
+          "passage": "The morphological novelty of echinoderms— marine invertebrates with radial symmetry, usually starlike, around a central point— impedes comparisons with most other animals, in which bilateral symmetry on an anterior- posterior (head to tail) axis through a trunk is typical. Particularly puzzling are sea stars, thought to have evolved a headless layout from a known bilateral origin. Applying genomic knowledge of Saccoglossus kowalevskii acorn worms (close relatives of sea stars, and thus expected to have similar markers for corresponding anatomical regions) to the body patterning genes of Patiria miniata sea stars, Laurent Formery et al. observed activity only in anterior genes across P. miniata’s entire body and some posterior genes limited to the edges, suggesting that ____.",
           "choices": {
             "A": "despite the greater prevalence of anterior genes in sea stars’ genetic makeup,",
             "B": "rather than undergoing changes resulting in the eventual elimination of a head, sea stars are essentially heads that have lost their trunks,",
