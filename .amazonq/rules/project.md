@@ -201,9 +201,10 @@ const questions = t.modules[section].map(q => ({
 - 25 graphs | 22 tables | 191 choicesFixed
 - 0 no-answer questions — complete coverage achieved
 - 0 truncated passages — all 27 completed
+- 0 OCR passage artifacts — comprehensive sweep complete
 - Per-test coverage: all tests 100% except bbpt2=95%, bbpt3=96%, bbpt5=94%, bbpt6=92%
-- Latest deployment: `deployment-01MAMRN7GMYJ76GVB9VW0EZVVM`
-- Latest backup: `backups/stable-2025-12-24/`
+- Latest deployment: `deployment-01MAN3K0DPZKVN01RQ9FZSBFEY`
+- Latest backup: `backups/stable-2025-12-24b/`
 
 ## SPR Answer Recovery — Process for Missing Equations/Figures
 When OCR fails to capture equations, graphs, or figures for SPR questions:
@@ -245,6 +246,8 @@ When OCR fails to capture equations, graphs, or figures for SPR questions:
 - `_full_audit.js` false positives (suppressed in script): CHOICE_CUTOFF (SAT choices validly end without terminal punctuation), PASSAGE_CONTAINS_CHOICE (q24–27 "notes" style questions where passage IS the bullet-point notes), ANSWER_NOT_IN_CHOICES for SPR (numeric answers with empty choices is correct by design)
 - `_dump_truncated.js` — scans for passages/questions ending mid-sentence; should report 0 after all fixes applied
 - `_scan_passages.js` — targeted OCR artifact scan (Ina, EF prefix, stray letters, Abd'a8tart, etc.)
+- `_scan_blanks.js` — scans for garbled blank patterns (`____—_—`, `____word`) across all passages and question text
+- `_deep_scan_all.js` — exhaustive passage scan: stray punctuation, bracket artifacts, OCR tokens, sentence capitalization
 - **Notation standard**: all math notation uses Unicode symbols — `≤` `≥` `≠` `≈` `×` `÷` `±` `π` `√` `²` `³` — never LaTeX
 - Known icon issue: `&#8962;` (⌂) renders as backtick in many fonts — use `&#127968;` (🏠) instead
 - Gemini API: `gemini-3.5-flash` (primary, 15 req/min) → `gemini-3.1-flash-lite` on 429. Check with `node test_gemini2.js`
@@ -293,6 +296,23 @@ Run `node _full_audit.js` + `node _deep_audit.js` + `node _answer_audit.js` + `n
 - **bbpt8_RW_9**: garbled OCR table reconstructed as clean markdown; `paleontologists F Emily` → `paleontologists like Emily`; `force n significantly` → `force is significantly`
 - **`Ina`/`Innear` auto-fix** added to `clean_question_bank.js` Step 3
 - **bbpt8_RW_9 + bbpt10_RW_12 table data** added to `clean_question_bank.js` Step 6 (tables: 21 → 22)
+
+### Session 4 (garbled blank OCR artifacts — 6 passages):
+- **`____—_—s<word>`** pattern fixed: bbpt3_RW_21 (Charpentier/CRISPR `bacteria____—_—sa tool`), bbpt11_RW_15 (`___—_—sit would become`)
+- **`____<letter>` merge** fixed: bbpt1_RW_2 (`butless____sin` → `but less ____ in`), bbpt1_RW_20 (`_____in` → `____ in`), bbpt2_RW_17 (`____a television` → `____ a television`), bbpt2_RW_22 (`____its` → `____ its`)
+- **Additional passage artifacts**: bbpt1_RW_20 (stray `,` and `]`), bbpt2_RW_17 (stray `,` and `]`)
+- **Auto-fixes added to `clean_question_bank.js` Step 3**: `____—_—s<word>` → `____ <word>` and `____<letter>` → `____ <letter>`
+
+### Session 5 (comprehensive RW passage sweep — 140+ fixes across all 11 tests):
+- **Stray punctuation** (`, ` mid-sentence, `. ` artifacts): bbpt1_RW_1/3/4/17/18/19/21/22/23/24, bbpt2_RW_4/11/16/19/23/24, bbpt3_RW_3/8
+- **Stray bracket artifacts** (`] `, `[ `): bbpt1_RW_17/18/19/21/22, bbpt2_RW_16/19/23, bbpt3_RW_6
+- **Garbled blanks** (`__` → `____`): bbpt1_RW_1/3/5/17/18/19/21/22, bbpt2_RW_6/23, bbpt3_RW_1/3/18/19/20/22, bbpt4_RW_15/17/18/21/22/23, bbpt5_RW_17, bbpt6_RW_15/17/18/20/21, bbpt11_RW_2/4/13/19/20
+- **`0)` OCR artifacts**: bbpt11_RW_16/18/20
+- **Stray OCR tokens** (`qq`, `= oO]`, `Lone =`, `Mo `, `m7]`, `= al`, `eal`): bbpt1_RW_26, bbpt2_RW_5, bbpt6_RW_8/26/27, bbpt7_RW_27, bbpt8_RW_27, bbpt10_RW_27
+- **Sentence capitalization**: bbpt1_RW_23 (`the Sun` → `The Sun`), bbpt2_RW_24 (`archaeologists'` → `Archaeologists'`)
+- **`e •` bullet artifacts**: bbpt11_RW_24/27, bbpt9_RW_25
+- **Choice bleed in question text**: bbpt8_RW_10
+- **10 full passage reconstructions**: bbpt1_RW_15 (tanager/carotenoid), bbpt2_RW_7 (mixopterid eurypterids), bbpt3_RW_9 (phytoplankton Text 1+2), bbpt4_RW_5 (maple sap harvesting), bbpt4_RW_9 (panther worm Text 1+2), bbpt6_RW_13 (precipitation/aquifer table), bbpt6_RW_19 (Richard Serra), bbpt8_RW_7 (Lewis Carroll crowd scene), bbpt8_RW_12 (deep-sea fish table), bbpt9_RW_6 (phytoplankton Text 1+2), bbpt9_RW_7 (mixopterid eurypterids), bbpt10_RW_10 (marmot/squirrel torpor), bbpt11_RW_21/22/23 (topographic maps, Quaoar ring, Dust Bowl)
 
 ### Session 3 (complete all 27 truncated passages):
 - **14 intentional blanks** (`____` marker added): bbpt2_RW_13/14/15, bbpt3_RW_14/16/17, bbpt4_RW_16, bbpt5_RW_15, bbpt6_RW_14, bbpt7_RW_12/13/14, bbpt8_RW_13/14, bbpt11_RW_14
