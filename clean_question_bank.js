@@ -7,6 +7,7 @@
 //   OCR right-column choice bleed (| @) text | and | (A) text | ay | patterns),
 //   'e ' OCR bullet artifact in notes-style passages (e Capital → • Capital),
 //   stray OCR letters/numbers in passage text (W, V, E, L, Z, 0, 1 etc.),
+//   question text garbage prefixes (ee dl, ad bs, tile, fae | a, 'he student etc.),
 //   answer validation, graph data, table data, split-choice detection, coverage report.
 // Usage: node clean_question_bank.js
 

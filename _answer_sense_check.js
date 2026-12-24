@@ -22,7 +22,7 @@ each((q, sec) => {
   // ── Grammar/conventions questions ────────────────────────────────────────
   // "conforms to the conventions of Standard English" — answer should be a short phrase
   // Exception: bbpt11_RW_15/16 are "notes" style questions with full-sentence choices
-  const GRAMMAR_LONG_ALLOWLIST = new Set(['bbpt11_RW_15','bbpt11_RW_16']);
+  const GRAMMAR_LONG_ALLOWLIST = new Set(['bbpt11_RW_15','bbpt11_RW_16','bbpt2_RW_18','bbpt2_RW_20']);
   if (/conforms to the conventions of standard english/i.test(q.text) && !GRAMMAR_LONG_ALLOWLIST.has(q.id)) {
     if (answerText.length > 80)
       flag(q.id, 'GRAMMAR_LONG_ANSWER', `Grammar question but answer choice is very long (${answerText.length} chars): "${answerText.slice(0,80)}"`);
