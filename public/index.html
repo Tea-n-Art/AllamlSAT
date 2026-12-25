@@ -450,7 +450,7 @@ function renderTestView() {
     '<button class="btn-primary" style="width:auto;padding:10px 24px" onclick="finishTest()">Submit Test</button>' +
     '</div></div>';
   renderQuestion();
-}
+
 
 
 
@@ -1103,22 +1103,22 @@ function askHint(qId) {
     var html = renderMarkdownWithChatLink(reply) + geminiLinkHtml(data.geminiUrl, data.geminiPrompt);
     if (isMobile) {
       var overlayContent = document.getElementById('explainOverlayContent');
-      if (overlayContent) { overlayContent.innerHTML = html; document.body.style.overflow = ''; }
+      if (overlayContent) { overlayContent.innerHTML = html; }
     } else if (w && !w.closed) {
       var contentEl = w.document.getElementById('content');
       if (contentEl) contentEl.innerHTML = html;
     }
   }).catch(function(e){
-    {
+
       var errHtml = '<p style="color:#ef4444">' + (e.name === 'AbortError' ? 'Request timed out.' : 'Could not load explanation.') + '</p>' + geminiLinkHtml('https://gemini.google.com/app', null);
       if (isMobile) {
         var oc = document.getElementById('explainOverlayContent');
-        if (oc) { oc.innerHTML = errHtml; document.body.style.overflow = ''; }
+        if (oc) { oc.innerHTML = errHtml; }
       } else if (w && !w.closed) {
         var contentEl = w.document.getElementById('content');
         if (contentEl) contentEl.innerHTML = errHtml;
       }
-    }
+
   });
 }
 
