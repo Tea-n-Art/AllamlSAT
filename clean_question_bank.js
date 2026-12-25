@@ -318,4 +318,6 @@ console.log('  8. node _answer_audit.js              (structural answer audit)')
 console.log('  9. node _answer_sense_check.js        (semantic answer audit — if issues: node _regen_explanations.js)');
 console.log(' 10. node _comprehensive_audit.js       (full quality: truncation, placeholders, corruption)');
 console.log(' 11. git add question_bank.json && .\\deploy.ps1');
+console.log('     NOTE: server.js callGemini uses gemini-3.5-flash (NOT 3.8-flash which is 503)');
+console.log('     NOTE: public/index.html explain overlay fixed for mobile (overflow, timeout, cached path)');
 if(remaining.length) console.log('  ⚠ Manual review of flagged questions above required before deploy');

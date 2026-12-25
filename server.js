@@ -89,7 +89,7 @@ function callOllama(system, user) {
 async function callLLM(system, user) {
   const timeout = new Promise((_, reject) => setTimeout(() => reject(new Error('LLM timeout')), 20000));
   async function _call() {
-    // Groq primary — Gemini free tier is only 20 req/day total, not worth the failover delay
+    // Groq primary — falls back to Gemini (15 req/min free tier) then rule-based
     if (GROQ_API_KEY) {
       try { return await callGroq(system, user); } catch (e) { console.error('Groq error:', e.message); }
     }

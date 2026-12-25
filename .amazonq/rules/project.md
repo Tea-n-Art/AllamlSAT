@@ -203,8 +203,8 @@ const questions = t.modules[section].map(q => ({
 - 0 truncated passages — all 27 completed
 - 0 OCR passage artifacts — comprehensive sweep complete
 - Per-test coverage: all tests 100% except bbpt2=95%, bbpt3=96%, bbpt5=94%, bbpt6=92%
-- Latest deployment: `deployment-01MAN3K0DPZKVN01RQ9FZSBFEY`
-- Latest backup: `backups/stable-2025-12-24b/`
+- Latest deployment: `deployment-01MAN8WTX1RVEE22F5K0557QH6`
+- Latest backup: `backups/stable-2025-12-24c/`
 
 ## SPR Answer Recovery — Process for Missing Equations/Figures
 When OCR fails to capture equations, graphs, or figures for SPR questions:
@@ -302,6 +302,15 @@ Run `node _full_audit.js` + `node _deep_audit.js` + `node _answer_audit.js` + `n
 - **`____<letter>` merge** fixed: bbpt1_RW_2 (`butless____sin` → `but less ____ in`), bbpt1_RW_20 (`_____in` → `____ in`), bbpt2_RW_17 (`____a television` → `____ a television`), bbpt2_RW_22 (`____its` → `____ its`)
 - **Additional passage artifacts**: bbpt1_RW_20 (stray `,` and `]`), bbpt2_RW_17 (stray `,` and `]`)
 - **Auto-fixes added to `clean_question_bank.js` Step 3**: `____—_—s<word>` → `____ <word>` and `____<letter>` → `____ <letter>`
+
+### Session 6 (mobile explain crashes — 4 bugs fixed):
+- **`callGemini` used `gemini-3.8-flash`** (503 high demand) — changed to `gemini-3.5-flash`; was causing 20s hang on every Groq failure
+- **Desktop cached explanation never showed** — popup opened with spinner but `return` fired before writing explanation into it; fixed to write `q.explanation` into popup before returning
+- **Mobile overlay stuck / page frozen** — `document.body.style.overflow = ''` was reset while overlay was still open on the cached path; removed premature reset
+- **Timeout errors silently swallowed on mobile** — `AbortError` was excluded from catch block leaving spinner spinning forever; now shows "Request timed out" message
+- **Frontend abort timeout** increased 25s → 30s to give server's 20s LLM timeout room to complete
+- **Duplicate graph block** in `buildGeminiPrompt` removed
+- **Wrong Gemini rate limit comment** fixed (was "20 req/day", is "15 req/min")
 
 ### Session 5 (comprehensive RW passage sweep — 140+ fixes across all 11 tests):
 - **Stray punctuation** (`, ` mid-sentence, `. ` artifacts): bbpt1_RW_1/3/4/17/18/19/21/22/23/24, bbpt2_RW_4/11/16/19/23/24, bbpt3_RW_3/8
