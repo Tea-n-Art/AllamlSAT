@@ -1028,7 +1028,6 @@ function askHint(qId) {
   _explanations[popupId] = null; // will be filled when response arrives
 
   // On mobile, use in-page overlay instead of popup window
-  function closeExplainOverlay(){var o=document.getElementById('explainOverlay');if(o)o.style.display='none';document.body.style.overflow='';}
   var isMobile = window.innerWidth <= 640;
   if (!isMobile && _explainWin && !_explainWin.closed) _explainWin.close();
   var w = isMobile ? null : window.open('about:blank', 'sat_explain',
@@ -1126,6 +1125,7 @@ function askHint(qId) {
 
 // ── Init ───────────────────────────────────────────────────────────────────
 
+function closeExplainOverlay(){var o=document.getElementById('explainOverlay');if(o)o.style.display='none';document.body.style.overflow='';}
 function openChat(){if(!chatOpen)toggleChat();}
 function openFAQ() { document.getElementById('faqModal').classList.add('show'); }
 function closeFAQ() { document.getElementById('faqModal').classList.remove('show'); }
