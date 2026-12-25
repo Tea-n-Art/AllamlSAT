@@ -452,7 +452,7 @@ function renderTestView() {
     '<button class="btn-primary" style="width:auto;padding:10px 24px" onclick="finishTest()">Submit Test</button>' +
     '</div></div>';
   renderQuestion();
-
+}
 
 
 
@@ -1070,29 +1070,31 @@ function askHint(qId) {
   if (!isMobile && w) {
     w.document.open();
     w.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Solution & Explanation</title><style>' + CSS + '</style></head>' +
-    '<body><button class="close-btn" onclick="window.close()">&#10005; Close</button>' +
-    '<h1>&#128218; Solution &amp; Explanation</h1>' +
-    '<div id="content"><div class="loading"><div class="spinner"></div>Getting explanation from AI tutor...</div></div>' +
-    '</body></html>');
+      '<body><button class="close-btn" onclick="window.close()">&#10005; Close</button>' +
+      '<h1>&#128218; Solution &amp; Explanation</h1>' +
+      '<div id="content"><div class="loading"><div class="spinner"></div>Getting explanation from AI tutor...</div></div>' +
+      '</body></html>');
     w.document.close();
   }
 
+  // Fetch and update the popup content
 
-  // Use cached explanation if available â€” no tokens needed
+  // Use cached explanation if available — no tokens needed
   if (q.explanation) {
     if (isMobile) {
       var oc = document.getElementById('explainOverlayContent');
       if (oc) { oc.innerHTML = renderMarkdownWithChatLink(q.explanation); }
+
     } else if (w && !w.closed) {
       var contentEl = w.document.getElementById('content');
       if (contentEl) contentEl.innerHTML = renderMarkdownWithChatLink(q.explanation) + geminiLinkHtml('https://gemini.google.com/app', null);
     }
+
     return;
   }
 
-  // Fetch explanation from AI â€” only reached when no cached explanation
-  var _ac = new AbortController();
   setTimeout(function(){_ac.abort();}, 30000);
+  var _ac = new AbortController();
   fetch('/chat', {
     method: 'POST',
     headers: {'Content-Type':'application/json'},
@@ -1109,13 +1111,15 @@ function askHint(qId) {
       if (contentEl) contentEl.innerHTML = html;
     }
   }).catch(function(e){
-    var errHtml = '<p style="color:#ef4444">' + (e.name === 'AbortError' ? 'Request timed out.' : 'Could not load explanation.') + '</p>' + geminiLinkHtml('https://gemini.google.com/app', null);
-    if (isMobile) {
-      var oc = document.getElementById('explainOverlayContent');
-      if (oc) { oc.innerHTML = errHtml; }
-    } else if (w && !w.closed) {
-      var contentEl = w.document.getElementById('content');
-      if (contentEl) contentEl.innerHTML = errHtml;
+    {
+      var errHtml = '<p style="color:#ef4444">' + (e.name === 'AbortError' ? 'Request timed out.' : 'Could not load explanation.') + '</p>' + geminiLinkHtml('https://gemini.google.com/app', null);
+      if (isMobile) {
+        var oc = document.getElementById('explainOverlayContent');
+        if (oc) { oc.innerHTML = errHtml; }
+      } else if (w && !w.closed) {
+        var contentEl = w.document.getElementById('content');
+        if (contentEl) contentEl.innerHTML = errHtml;
+      }
     }
   });
 }
