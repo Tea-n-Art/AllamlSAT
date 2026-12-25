@@ -311,6 +311,7 @@ var lastChatContext = {}; // persists context across follow-up messages
 
 // ── Home ───────────────────────────────────────────────────────────────────
 function showHome() {
+  closeExplainOverlay();
   stopTimer();
   reviewMode = false;
   document.getElementById('mainContent').innerHTML = '';
@@ -430,6 +431,7 @@ function startTest(testId, section) {
 }
 
 function renderTestView() {
+  closeExplainOverlay();
   var mc = document.getElementById('mainContent');
   var sectionLabel = currentSection === 'RW' ? 'Reading & Writing' : 'Math';
   mc.innerHTML =
