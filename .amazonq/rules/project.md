@@ -172,6 +172,9 @@ const questions = t.modules[section].map(q => ({
 - `openChat()` — global alias for `toggleChat()`, used by the chat link in explanations
 - Desktop: explanation opens in popup window; cached explanation written directly into popup HTML
 - Mobile: explanation renders in full-screen `#explainOverlay`; `closeExplainOverlay()` closes it
+- **`closeExplainOverlay()` MUST be global** — defined outside `askHint()`, just before `openChat()`; overlay close button calls it via `onclick=` which requires global scope
+- **`overflow:hidden` lifecycle**: set when overlay opens (inside `askHint`); cleared ONLY by `closeExplainOverlay()` — never reset in fetch callbacks
+- **`w.document.*` calls MUST be guarded** with `if (!isMobile && w)` — `w` is `null` on mobile
 - Syntax rule: never use single quotes inside single-quoted JS strings in HTML — use a named function instead
 - `_explainWin` — tracks the open popup window; closed before opening a new one to prevent duplicates
 
@@ -203,8 +206,8 @@ const questions = t.modules[section].map(q => ({
 - 0 truncated passages — all 27 completed
 - 0 OCR passage artifacts — comprehensive sweep complete
 - Per-test coverage: all tests 100% except bbpt2=95%, bbpt3=96%, bbpt5=94%, bbpt6=92%
-- Latest deployment: `deployment-01MAN8WTX1RVEE22F5K0557QH6`
-- Latest backup: `backups/stable-2025-12-24c/`
+- Latest deployment: `deployment-01MANAR63W3PERXQZS0YJEECAS`
+- Latest backup: `backups/stable-2025-12-25b/`
 
 ## SPR Answer Recovery — Process for Missing Equations/Figures
 When OCR fails to capture equations, graphs, or figures for SPR questions:
@@ -311,6 +314,14 @@ Run `node _full_audit.js` + `node _deep_audit.js` + `node _answer_audit.js` + `n
 - **Frontend abort timeout** increased 25s → 30s to give server's 20s LLM timeout room to complete
 - **Duplicate graph block** in `buildGeminiPrompt` removed
 - **Wrong Gemini rate limit comment** fixed (was "20 req/day", is "15 req/min")
+
+### Session 7 (mobile explain close button — 4 bugs fixed, fully hardened):
+- **`w.document.open()` crash on mobile** — was called unconditionally; `w=null` on mobile → `TypeError` crashed entire `askHint()` before fetch started; wrapped in `if (!isMobile && w)`
+- **Close button did nothing** — `closeExplainOverlay` was a local function inside `askHint()`; `onclick="closeExplainOverlay()"` calls it as a global which didn't exist; moved to global scope just before `openChat()`
+- **`overflow:hidden` reset while overlay still open** — fetch success and catch paths both called `document.body.style.overflow = ''` while overlay was still visible; removed both — only `closeExplainOverlay()` resets overflow
+- **`AbortController` leak on cached path** — timer created before the `if (q.explanation) { return; }` check, so it fired 30s later on every cached explain; moved `AbortController` + `fetch` into the else branch after the cached check
+- **Extra `{` brace** in catch block removed (cosmetic)
+- **Final `askHint` invariants**: `overflow=hidden` set once on overlay open; `overflow=''` only in `closeExplainOverlay()`; all `w.document.*` calls guarded by `if (!isMobile && w)` or `else if (w && !w.closed)`; `AbortController` only created when fetch is actually needed
 
 ### Session 5 (comprehensive RW passage sweep — 140+ fixes across all 11 tests):
 - **Stray punctuation** (`, ` mid-sentence, `. ` artifacts): bbpt1_RW_1/3/4/17/18/19/21/22/23/24, bbpt2_RW_4/11/16/19/23/24, bbpt3_RW_3/8

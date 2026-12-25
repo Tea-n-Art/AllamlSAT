@@ -1,0 +1,19 @@
+{
+  "name": "allaml-sat",
+  "version": "1.0.0",
+  "description": "SAT Practice Platform — Bluebook Replica",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "pdf2json": "^4.0.3"
+  }
+}
